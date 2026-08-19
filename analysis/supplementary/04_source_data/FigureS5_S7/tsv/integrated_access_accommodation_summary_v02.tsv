@@ -1,0 +1,7 @@
+receptor_id	display_label	strict_consensus_count_of_8	geometry_consensus_count_of_8	refinement_status	consensus_bottleneck_median_A	conditions_open_at_probe1_0A_consensus	median_connected_volume_probe1_0A_A3
+REP01	paired MCRI	0	1	GEOMETRY_ONLY_NO_DUAL_SCORE_SUPPORT	0.0	0	0.0
+REP02	paired MCRII	2	6	PASS_LOCAL_REFINEMENT	1.2	4	113.53125
+REP03	C452A MCRII	1	6	LIMITED_SINGLE_CONFORMER_SUPPORT	1.15	4	125.484375
+REP04	HAP0127 dual-background MCRII	5	7	PASS_LOCAL_REFINEMENT	1.375	4	136.015625
+REP05	MCRI-only	2	6	PASS_LOCAL_REFINEMENT	1.1	4	105.6796875
+REP06	MCRII-only	4	5	PASS_LOCAL_REFINEMENT	0.825	0	0.0

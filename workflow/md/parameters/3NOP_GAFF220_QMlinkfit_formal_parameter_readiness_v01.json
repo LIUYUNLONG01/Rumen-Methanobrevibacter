@@ -1,0 +1,11 @@
+{
+  "QA": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_formal_parameter_certificate_QA_v01.tsv",
+  "QA_sha256": "d30ed2826d701c5448b824f7df23204dfa76d1f678c3359e32e3467417aac97b",
+  "authorization": "AUTHORIZED_FORMAL_BUILD_QA",
+  "certificate": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_formal_parameter_certificate_v01.json",
+  "certificate_content_sha256": "a67f6105438b7c7a25ffce16fdf73171578de657f989fc14eff6becd0951df22",
+  "certificate_file_sha256": "6421332f3ca1cefad34c048689fc1c25569d60583166282a768dcd91c146576f",
+  "forcefield_policy": "CHARMM36m Jul-2024 protein/F430 + CHARMM TIP3P/ions + GAFF 2.2.20 3-NOP with frozen AmberTools 24.8 AM1-BCC charges and preregistered relaxed-QM C1-C4-O5-N6 torsion correction",
+  "next_gate": "formal runner static QA, 12-cell dry builds, target-GPU benchmark and 36-run preflight",
+  "production_authorization": "REQUIRES_36_RUN_PREFLIGHT_GO"
+}

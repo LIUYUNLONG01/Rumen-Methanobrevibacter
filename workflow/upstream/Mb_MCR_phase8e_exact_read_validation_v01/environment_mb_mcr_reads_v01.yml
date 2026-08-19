@@ -1,0 +1,11 @@
+name: mb_mcr_reads
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - minimap2=2.28
+  - samtools=1.21
+  - curl
+  - pandas>=2.2
+  - biopython>=1.83

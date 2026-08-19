@@ -1,0 +1,9 @@
+file	panel	description
+Figure5a_PTM_parent_site_conservation_v01.tsv	a	PTM parent residue conservation across 69 haplotypes
+Figure5b_PTM_proximal_matrix_long_v01.tsv	b	Long-format residue-state matrix
+Figure5c_fixed_differences_structure_map_v01.tsv	c	MCRI–MCRII fixed differences and 1MRO mapping
+Figure5d_C452A_evidence_v01.tsv	d	C452A candidate quality and validation hierarchy
+Figure5e_raw_read_validation_summary_v01.tsv	e	Whole-contig and focal-codon read support
+Figure5e_competitive_remap_summary_v01.tsv	e	Corrected competitive-remap summary
+Figure5e_focal_template_assignments_v01.tsv	e	Per-template focal competitive assignments
+Figure5e_kmer_mappability_v01.tsv	e	31-mer and 51-mer uniqueness audit

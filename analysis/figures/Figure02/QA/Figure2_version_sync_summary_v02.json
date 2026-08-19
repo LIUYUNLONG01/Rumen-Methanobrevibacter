@@ -1,0 +1,10 @@
+{
+  "figure_version": "v02",
+  "status": "PASS",
+  "error_failures": 0,
+  "warning_failures": 1,
+  "tested_render_engine": "Python/Matplotlib reference renderer",
+  "r_renderer_runtime_tested_here": false,
+  "primary_pdf_sha256": "7fec36716e84bc133ee3183aed211513f7783a9e98ea4907092840092b5de9ab",
+  "primary_png_sha256": "b981c310c0c0b62b5b74df8cb031511ee3344e154b7d2250357ca41cd0f939a1"
+}

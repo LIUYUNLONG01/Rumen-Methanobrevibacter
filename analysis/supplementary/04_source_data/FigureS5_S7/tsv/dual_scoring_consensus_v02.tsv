@@ -1,0 +1,49 @@
+receptor_id	display_label	pose_family	conformer_rank	geometry_consensus	strict_consensus	vina_vinardo_pose_RMSD_A	vina_after_total_kcal_mol	vinardo_after_total_kcal_mol	vina_F430_penalty_kcal_mol	vinardo_F430_penalty_kcal_mol	vina_refined_pose_pdbqt	vinardo_refined_pose_pdbqt
+REP01	paired MCRI	hydroxyl_toward_Ni	1	False	False	11.200134457898264	45.485	16.931	49.088	19.404	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP01	paired MCRI	hydroxyl_toward_Ni	2	False	False	5.618790583835635	11.772	15.6	15.07	17.721	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP01	paired MCRI	hydroxyl_toward_Ni	3	False	False	7.119662369101501	0.17	28.225	2.969	30.770000000000003	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP01	paired MCRI	hydroxyl_toward_Ni	4	False	False	7.459068834311692	23.329	31.625	26.82	33.719	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP01	paired MCRI	nitrate_toward_Ni	1	False	False	5.254302962810575	27.777	35.643	30.835	38.024	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP01	paired MCRI	nitrate_toward_Ni	2	True	False	9.158280208368817	25.505	72.008	28.730999999999998	53.613	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP01	paired MCRI	nitrate_toward_Ni	3	False	False	13.652536252469721	6.485	14.908	10.178	16.338	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP01	paired MCRI	nitrate_toward_Ni	4	False	False	7.362074529302187	5.964	27.685	9.63	31.028	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP02	paired MCRII	hydroxyl_toward_Ni	1	False	False	4.835592181935941	-0.219	-0.198	2.678	2.228	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP02	paired MCRII	hydroxyl_toward_Ni	2	True	False	0.22938014299411338	1.174	2.313	4.572	5.406000000000001	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP02	paired MCRII	hydroxyl_toward_Ni	3	True	False	0.8802169476896026	1.252	2.143	4.881	4.608	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP02	paired MCRII	hydroxyl_toward_Ni	4	True	False	0.14182207162497776	-0.469	1.131	2.968	3.7750000000000004	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP02	paired MCRII	nitrate_toward_Ni	1	True	False	1.4038713438203652	-0.812	1.656	2.588	4.575	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP02	paired MCRII	nitrate_toward_Ni	2	True	True	0.773117471669087	-1.72	-0.015	1.743	2.2809999999999997	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP02	paired MCRII	nitrate_toward_Ni	3	True	True	0.682854669750454	-1.67	-0.561	1.7189999999999999	1.499	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP02	paired MCRII	nitrate_toward_Ni	4	False	False	6.565598449494151	-1.492	2.269	1.698	3.992	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP03	C452A MCRII	hydroxyl_toward_Ni	1	False	False	0.2382850184128232	-1.372	-0.117	1.332	1.843	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP03	C452A MCRII	hydroxyl_toward_Ni	2	True	False	0.8782389338898616	1.118	2.037	3.987	4.095	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP03	C452A MCRII	hydroxyl_toward_Ni	3	True	False	0.17406105250744666	-0.686	0.574	2.142	2.675	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP03	C452A MCRII	hydroxyl_toward_Ni	4	True	False	1.7694151576156452	-0.449	2.903	2.49	4.74	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP03	C452A MCRII	nitrate_toward_Ni	1	True	True	0.2469901313818004	-1.488	-0.105	1.2850000000000001	2.1350000000000002	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP03	C452A MCRII	nitrate_toward_Ni	2	True	False	1.0233761527415024	-1.35	0.283	2.036	2.439	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP03	C452A MCRII	nitrate_toward_Ni	3	False	False	0.08647109343589919	-0.425	1.599	2.612	4.214	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP03	C452A MCRII	nitrate_toward_Ni	4	True	False	0.09993622966672201	-0.434	1.19	2.532	3.54	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP04	HAP0127 dual-background MCRII	hydroxyl_toward_Ni	1	False	False	8.915122166857838	-2.563	-1.601	0.3839999999999999	1.193	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP04	HAP0127 dual-background MCRII	hydroxyl_toward_Ni	2	True	True	0.3054335034013134	-1.592	-1.208	1.621	0.736	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP04	HAP0127 dual-background MCRII	hydroxyl_toward_Ni	3	True	True	0.07611750784149456	-1.668	-1.349	1.4200000000000002	1.4200000000000002	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP04	HAP0127 dual-background MCRII	hydroxyl_toward_Ni	4	True	True	0.8178610059172635	-1.915	-0.846	1.028	1.8399999999999999	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP04	HAP0127 dual-background MCRII	nitrate_toward_Ni	1	True	True	0.3212137139039997	-2.618	-0.76	0.6510000000000002	1.2489999999999999	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP04	HAP0127 dual-background MCRII	nitrate_toward_Ni	2	True	True	1.0036005181345813	-2.993	-0.9	0.133	1.6960000000000002	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP04	HAP0127 dual-background MCRII	nitrate_toward_Ni	3	True	False	1.0403247690024486	-2.462	1.012	0.5189999999999997	3.166	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP04	HAP0127 dual-background MCRII	nitrate_toward_Ni	4	True	False	0.11337548235840123	-1.269	0.696	1.981	3.2430000000000003	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP05	MCRI-only	hydroxyl_toward_Ni	1	False	False	2.9654482376193987	-1.941	-0.934	1.559	-5.594	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP05	MCRI-only	hydroxyl_toward_Ni	2	True	False	0.5436559113998485	-0.644	0.248	2.9179999999999997	2.742	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP05	MCRI-only	hydroxyl_toward_Ni	3	True	False	0.6286486498832236	-1.275	0.094	2.0340000000000003	2.416	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP05	MCRI-only	hydroxyl_toward_Ni	4	True	False	0.3351533231224174	-1.085	0.31	0.20799999999999996	3.8080000000000003	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP05	MCRI-only	nitrate_toward_Ni	1	True	False	0.22174957722620287	-0.803	1.064	2.77	3.533	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP05	MCRI-only	nitrate_toward_Ni	2	True	True	0.8399887648058152	-2.536	-1.367	0.3889999999999998	1.222	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP05	MCRI-only	nitrate_toward_Ni	3	True	True	0.4766935598474137	-3.015	-0.471	0.15300000000000002	1.975	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP05	MCRI-only	nitrate_toward_Ni	4	False	False	0.2329283688175398	1.093	3.576	4.329000000000001	6.155	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP06	MCRII-only	hydroxyl_toward_Ni	1	True	False	1.048382027220995	-1.463	0.772	1.786	3.0490000000000004	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP06	MCRII-only	hydroxyl_toward_Ni	2	True	True	0.3683235669896774	-1.399	-0.271	1.87	-2.524	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP06	MCRII-only	hydroxyl_toward_Ni	3	True	True	0.17300180634895054	-1.417	-0.283	1.82	1.687	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP06	MCRII-only	hydroxyl_toward_Ni	4	True	True	0.09627499675408914	-1.782	-0.33	1.3889999999999998	2.463	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP06	MCRII-only	nitrate_toward_Ni	1	True	True	0.17550605402663502	-1.645	-0.382	1.81	1.9569999999999999	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP06	MCRII-only	nitrate_toward_Ni	2	False	False	6.374411364981084	-2.536	1.891	0.923	4.5169999999999995	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP06	MCRII-only	nitrate_toward_Ni	3	False	False	5.423348124083499	-2.537	1.273	0.73	3.659	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt
+REP06	MCRII-only	nitrate_toward_Ni	4	False	False	0.46882206112767383	-1.038	1.627	2.1710000000000003	3.9320000000000004	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt

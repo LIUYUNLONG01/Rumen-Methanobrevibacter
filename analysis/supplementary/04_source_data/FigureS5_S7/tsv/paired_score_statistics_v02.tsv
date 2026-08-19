@@ -1,0 +1,13 @@
+analysis	receptor_id	scoring_function	n_paired_initializations	median_F430_penalty_kcal_mol	wilcoxon_statistic	p_value_one_sided	p_value_holm
+paired steric-F430 vs protein-only score	REP01	vina	8	20.945	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP01	vinardo	8	30.899	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP02	vina	8	2.633	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP02	vinardo	8	3.8835	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP03	vina	8	2.316	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP03	vinardo	8	3.1075	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP04	vina	8	0.8395000000000001	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP04	vinardo	8	1.5580000000000003	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP05	vina	8	1.7965	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP05	vinardo	8	2.5789999999999997	29.0	0.07421875	0.07421875
+paired steric-F430 vs protein-only score	REP06	vina	8	1.798	36.0	0.00390625	0.0234375
+paired steric-F430 vs protein-only score	REP06	vinardo	8	2.7560000000000002	32.0	0.02734375	0.0546875

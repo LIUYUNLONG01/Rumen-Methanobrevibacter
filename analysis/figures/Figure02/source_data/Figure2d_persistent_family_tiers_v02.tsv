@@ -1,0 +1,5 @@
+set_id	display_label	family_count	incremental_count	definition	interpretation
+Tier_A	Tier A	248	248	Observed prevalence >=95% in both the 85-cluster and 263-genome HQ/MQ cohorts	Conservative observed persistent set
+Tier_B	Tier B	683	435	Completeness-adjusted prevalence >=95% plus observed prevalence >=90% in both HQ/MQ cohorts	Preferred persistent set
+Tier_C	Tier C	1147	464	Completeness-adjusted cluster prevalence MLE >=95%	Model-dependent sensitivity set
+Tier_B_stable_single_copy	Stable single-copy subset	162	162	Single-copy in >=95% of family-positive units in both HQ/MQ cohorts	Subset of Tier B

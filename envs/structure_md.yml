@@ -1,0 +1,27 @@
+name: mb-mcr-structure-md
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - openmm=8.4
+  - ambertools=24.8
+  - parmed
+  - mdanalysis
+  - mdtraj
+  - rdkit
+  - vina=1.2.7
+  - meeko=0.7.1
+  - pymol-open-source=3.1
+  - gemmi
+  - biopython
+  - numpy=1.26.4
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - matplotlib=3.10.9
+  - pillow
+  - pyarrow
+
+# The production server used the frozen OpenMM development build recorded in
+# methods/Methods_parameter_registry_v01.tsv. A container lock should be added
+# when the corrected 200-ns trajectory release is frozen.

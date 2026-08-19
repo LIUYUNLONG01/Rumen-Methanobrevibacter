@@ -1,0 +1,3 @@
+paralog_class	queries	median_query_pTM	median_query_mean_pLDDT	median_query_Cys_SASA	median_query_quartet_max_distance_A	median_query_intermodel_core_RMSD_A
+CANONICAL	8	0.755	89.28342519685042	21.942049251864127	3.896592140197754	0.6062758266925812
+LINKED	7	0.77	89.85272727272728	28.937511525110324	3.831822156906128	0.6614328324794769

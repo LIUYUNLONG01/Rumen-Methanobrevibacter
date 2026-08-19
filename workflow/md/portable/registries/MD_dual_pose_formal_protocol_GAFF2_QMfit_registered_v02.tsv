@@ -1,0 +1,38 @@
+field	registered_value
+protocol_version	dual-F430-two-pose-GAFF2-QMfit-formal-production-v02
+registration_date	2026-08-05
+scientific_question	Do six MCR structures differ in dynamic accommodation of the same inhibitor across two registered 3-NOP orientations?
+design	6 receptors x 2 registered pose families x 3 independent replicates
+minimum_total_sampling	36 x 100 ns = 3.6 us
+extension_total_sampling	36 x 200 ns = 7.2 us after the registered 100 ns audit
+statistical_unit	independent trajectory; frames and blocks are not biological or technical replicates
+pose_policy	retain both registered pose families in every receptor; no post hoc best-pose selection
+short_qualification_policy	52 ps explicit-solvent parameter-integration QA informs hypotheses but never excludes a receptor-pose cell
+initial_coordinates	fresh rebuild from registered receptor and ligand-pose sources; never extend QA endpoints
+occupancy_design	one 3-NOP at site1; both F430 cofactors retained; site2 is an unoccupied integrity control
+forcefield_protein	CHARMM36m Jul-2024
+forcefield_water_ions	CHARMM TIP3P and matching ions; 0.15 M; neutralized
+forcefield_F430	OpenMM charmm36_2024 Ni(I)-F430 implementation audited against the published source, including explicit published 1-4 values
+forcefield_3NOP	GAFF 2.2.20 with frozen AmberTools 24.8 AM1-BCC charges and a molecule-specific relaxed-QM C1-C4-O5-N6 torsion correction
+QM_validation	B3LYP-D3(BJ)/def2-SVP constrained optimizations followed by B3LYP-D3(BJ)/def2-TZVP single-point energies; preregistered 12-point 30-degree scan
+QM_fit_acceptance	corrected profile RMSE <=1.0 kcal/mol; maximum absolute error <=1.5 kcal/mol; leave-one-out RMSE <=1.0 kcal/mol
+GAFF2_CHARMM_bridge	unique 3-NOP atom classes; GAFF2 Lennard-Jones and 1-4 Lennard-Jones retained in LennardJonesForce; 63 intraligand Coulomb exceptions restored after createSystem
+formal_parameter_precondition	3NOP_GAFF220_QMlinkfit_formal_parameter_certificate_v01.json authorization=AUTHORIZED_FORMAL_BUILD_QA
+production_authorization	independent GAFF2-QMfit v02 preflight decision must be GO
+box_policy	per-system rectangular box with at least 1.0 nm padding on every side; preserve biologically present REP04 fusion subunits
+nonbonded	PME; 1.0 nm real-space cutoff; periodic boundary conditions
+temperature_K	310
+pressure_atm	1
+production_time_step_fs	2 after constrained-H equilibration passes
+production_restraints	none on protein or 3-NOP
+chunking	1 ns restartable chunks with atomic checkpoint and manifest updates
+primary_analysis_window	20-100 ns; sensitivity 10-100 and 30-100 ns
+primary_model	trajectory-level endpoint ~ receptor * pose_family; effect sizes and 95% block-bootstrap intervals
+multiplicity	Holm-adjusted receptor pairwise contrasts within endpoint family; report unadjusted effect sizes and adjusted intervals
+convergence_within_trajectory	last two 20 ns blocks differ <=0.75 A for target O-Ni and ligand RMSD and <=0.20 for pose-retained occupancy
+convergence_between_replicates	within-cell range <=2.0 A for final-half target O-Ni/ligand RMSD medians and <=0.35 for pose-retained occupancy
+integrity_rule	F430 Ni-N integrity occupancy >=0.99 in every trajectory; integrity failure triggers HOLD_AND_REBUILD, never mere extension
+extension_rule	if any receptor-pose cell fails a non-integrity convergence criterion, extend all 36 trajectories symmetrically to 200 ns
+claim_boundary	dynamic pre-reactive accommodation only; no absolute binding free energy, physical off-rate, Ni redox, N-O cleavage, or in vivo efficacy claim
+cost_policy	no paid CGenFF submission; all ligand parameter generation and QM validation use locally available open tools
+authorization_state	NO_GO until all machine-readable v02 preflight blockers pass

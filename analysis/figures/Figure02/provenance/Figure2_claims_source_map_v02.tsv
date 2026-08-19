@@ -1,0 +1,12 @@
+claim_id	claim	source_table	source_field_or_rule
+F2-C01	447 genomes were analysed	Figure2c_completeness_family_richness_v02.tsv	row count
+F2-C02	The complete family universe contains 17,673 families	Figure2b_family_universe_audit_v02.tsv	denominator
+F2-C03	The primary QC family universe contains 6,777 families	Figure2b_family_universe_audit_v02.tsv	family_count for assigned, non-short-dominated category
+F2-C04	Completeness correlates with observed family richness (rho=0.923)	Figure2c_correlation_summary_v02.tsv	Spearman_rho
+F2-C05	Tier A/B/C contain 248/683/1,147 families	Figure2d_persistent_family_tiers_v02.tsv	family_count
+F2-C06	The pangenome remains open (gamma=0.328)	Figure2a_heaps_summary_v02.tsv	heaps_gamma_median
+F2-C07	The final ANI cluster adds 10.6 families on average	Figure2a_heaps_summary_v02.tsv	mean_families_added_by_final_unit
+F2-C08	Twelve Tier-1 families collapse into nine presence patterns	Figure2e_MCRII_accessory_modules_v02.tsv	Tier 1 family_count sum and row count
+F2-C09	No non-MCR candidate reaches phylogenetic-bootstrap q<0.05	Figure2e_MCRII_accessory_modules_v02.tsv	minimum_phylo_bootstrap_q
+F2-C10	OG0002535 occurs in 8/17 MCRII-positive and 0/59 MCRI-only clusters	Figure2e_MCRII_accessory_modules_v02.tsv	case_count/control_count
+F2-C11	OG0002535 is MCRII-neighbourhood linked in all eight positive clusters	Figure2e_MCRII_accessory_modules_v02.tsv	MCRII_clusters_within20kb_from_annotation

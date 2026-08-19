@@ -1,0 +1,7 @@
+site_code	modification	PDB_auth_position	reference_sequence_index	expected_parent_aa	functional_region	priority	reference_haplotype	reference_haplotype_raw_position	alignment_column	reference_haplotype_residue	all_haplotype_counts	all_haplotypes_expected_parent_aa	all_haplotypes_variant	MCRI_LIKE_counts	MCRI_LIKE_variant_haplotypes	MCRII_MrtA_LIKE_counts	MCRII_MrtA_LIKE_variant_haplotypes	MIXED_OR_UNRESOLVED_counts	MIXED_OR_UNRESOLVED_variant_haplotypes
+MHS257	1-N-methylhistidine	257	256	H	active_site_PTM	core_conserved	MCRA_HAP0112	257	267	H	H:69	69	0	H:49	0	H:14	0	H:6	0
+AGM271	5-(S)-methylarginine	271	270	R	active_site_PTM	core_conserved	MCRA_HAP0112	271	281	R	R:69	69	0	R:49	0	R:14	0	R:6	0
+MGN400	2-(S)-methylglutamine	400	399	Q	active_site_PTM	variable_PTM	MCRA_HAP0112	400	417	Q	Q:69	69	0	Q:49	0	Q:14	0	Q:6	0
+GL3_445	thioglycine	445	444	G	active_site_PTM	core_conserved	MCRA_HAP0112	445	462	G	G:69	69	0	G:49	0	G:14	0	G:6	0
+DYA450	didehydroaspartate	450	449	D	active_site_PTM	variable_PTM	MCRA_HAP0112	450	467	D	D:69	69	0	D:49	0	D:14	0	D:6	0
+SMC452	S-methylcysteine	452	451	C	active_site_PTM	variable_PTM	MCRA_HAP0112	452	469	C	C:66;A:3	66	3	C:49	0	C:11;A:3	3	C:6	0

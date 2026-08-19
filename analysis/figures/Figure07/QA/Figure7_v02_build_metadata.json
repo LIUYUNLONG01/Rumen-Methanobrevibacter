@@ -1,0 +1,28 @@
+{
+  "schema_version": "Figure7-refined-static-accommodation-v02",
+  "main_figure_base": "outputs/Figure7_3NOP_structure_dependent_accommodation_v02",
+  "shared_structure_crop_box_pixels": [
+    283,
+    173,
+    1865,
+    1511
+  ],
+  "structure_source_dimensions_pixels": [
+    2200,
+    1700
+  ],
+  "main_figure_inches": [
+    7.2,
+    9.35
+  ],
+  "raster_dpi": 600,
+  "formal_strict_retention_totals_REP01_to_REP06": [
+    0,
+    2,
+    1,
+    5,
+    2,
+    4
+  ],
+  "interpretation_boundary": "Local accommodation of pre-positioned poses; not binding affinity, kinetics, Ni-coordination chemistry, MD or biological replication."
+}

@@ -1,0 +1,75 @@
+check_id	passed	severity	detail
+required::source_data/Figure2a_open_pangenome_curve_v02.tsv	True	error	exists=True, bytes=40857
+required::source_data/Figure2a_heaps_summary_v02.tsv	True	error	exists=True, bytes=717
+required::source_data/Figure2b_family_universe_audit_v02.tsv	True	error	exists=True, bytes=462
+required::source_data/Figure2b_quality_aware_frequency_spectrum_v02.tsv	True	error	exists=True, bytes=3073
+required::source_data/Figure2c_completeness_family_richness_v02.tsv	True	error	exists=True, bytes=54160
+required::source_data/Figure2c_correlation_summary_v02.tsv	True	error	exists=True, bytes=121
+required::source_data/Figure2c_quality_tier_summary_v02.tsv	True	error	exists=True, bytes=313
+required::source_data/Figure2d_persistent_family_tiers_v02.tsv	True	error	exists=True, bytes=605
+required::source_data/Figure2e_MCRII_accessory_modules_v02.tsv	True	error	exists=True, bytes=4505
+required::QA/Figure2_key_metrics_v02.tsv	True	error	exists=True, bytes=947
+required::QA/Figure2_expected_checks_v02.tsv	True	error	exists=True, bytes=456
+required::outputs/Figure2_pangenome_integration_v02.pdf	True	error	exists=True, bytes=48993
+required::outputs/Figure2_pangenome_integration_v02.png	True	error	exists=True, bytes=1294586
+required::outputs/Figure2_pangenome_integration_v02.svg	True	error	exists=True, bytes=131229
+required::outputs/Figure2_pangenome_integration_preview_v02.png	True	error	exists=True, bytes=386554
+required::manuscript/Figure2_legend_v02.md	True	error	exists=True, bytes=3040
+required::manuscript/Figure2_results_v02.md	True	error	exists=True, bytes=3384
+required::manuscript/Figure2_methods_v02.md	True	error	exists=True, bytes=4502
+required::manuscript/Figure2_version_sync_note_v02.md	True	error	exists=True, bytes=1777
+all_upstream_expected_checks_pass	True	error	failed=none
+metric::input_genomes	True	error	observed=447; expected=447
+metric::ANI_clusters_all	True	error	observed=146; expected=146
+metric::ANI_clusters_HQMQ_supported	True	error	observed=85; expected=85
+metric::complete_family_universe	True	error	observed=17673; expected=17673
+metric::assigned_orthogroups	True	error	observed=7782; expected=7782
+metric::unassigned_singleton_families	True	error	observed=9891; expected=9891
+metric::assigned_non_short_dominated_families	True	error	observed=6777; expected=6777
+metric::Tier_A_families	True	error	observed=248; expected=248
+metric::Tier_B_families	True	error	observed=683; expected=683
+metric::Tier_C_families	True	error	observed=1147; expected=1147
+metric::Tier_B_stable_single_copy	True	error	observed=162; expected=162
+metric::MCRII_case_clusters	True	error	observed=17; expected=17
+metric::MCRI_only_control_clusters	True	error	observed=59; expected=59
+metric::Tier1_non_MCR_candidates	True	error	observed=12; expected=12
+metric::Tier2_non_MCR_candidates	True	error	observed=3; expected=3
+metric::Tier1_presence_patterns	True	error	observed=9; expected=9
+metric::Tier2_presence_patterns	True	error	observed=3; expected=3
+metric::nonMCR_candidates_q_lt_0.05	True	error	observed=0; expected=0
+metric::HypA_case_clusters	True	error	observed=8; expected=8
+metric::HypA_control_clusters	True	error	observed=0; expected=0
+metric::HypA_linked_positive_clusters	True	error	observed=8; expected=8
+metric::primary_heaps_gamma	True	error	observed=0.327539748351
+metric::completeness_richness_rho	True	error	observed=0.922600257949
+metric::minimum_nonMCR_phylo_q	True	error	observed=0.069315342329; must not be described as q<0.05
+panel_b_total::R146_ALL_MEMBER_CLUSTER	True	error	summed=6777; expected=6777
+panel_b_total::R85_HQMQ_CLUSTER	True	error	summed=6777; expected=6777
+panel_e_tier1_12_families_9_patterns	True	error	families=12; patterns=9
+panel_e_tier2_3_families_3_patterns	True	error	families=3; patterns=3
+panel_e_HypA_specific_family_lock	True	error	"[{""contrast_id"": ""MCRII_PRESENT_vs_MCRI_ONLY"", ""pattern_module_id"": ""MCRII_PRESENT_vs_MCRI_ONLY__PATTERN_94af396e35d1509a"", ""family_count"": ""1"", ""family_ids"": ""OG0002535"", ""candidate_tiers"": ""Tier1_robust_phylogeny_supported"", ""contains_curated_MCR_family"": ""False"", ""MCR_subunits"": """", ""case_prevalence"": ""0.4705882352941176"", ""control_prevalence"": ""0.0"", ""prevalence_difference"": ""0.4705882352941176"", ""minimum_fisher_q"": ""0.0035802549231639"", ""minimum_phylo_bootstrap_q"": ""0.0693153423288355"", ""ti"
+render_png_dimensions	True	error	pixels=4322x4015; expected approximately 4323x4016 for 183x170 mm at 600 dpi
+render_png_dpi	True	error	dpi=(599.9988, 599.9988)
+render_pdf_one_page	True	error	pages=1
+render_pdf_dimensions	True	error	size_mm=183.00x170.00
+text_lock::17,673	True	error	present=True
+text_lock::6,777	True	error	present=True
+text_lock::γ = 0.328	True	error	present=True
+text_lock::248	True	error	present=True
+text_lock::683	True	error	present=True
+text_lock::1,147	True	error	present=True
+text_lock::162	True	error	present=True
+text_lock::17 MCRII-positive	True	error	present=True
+text_lock::59 MCRI-only	True	error	present=True
+text_lock::8 of 17	True	error	present=True
+text_lock::0 of 59	True	error	present=True
+text_lock::q < 0.05	True	error	present=True
+text_lock::candidate	True	error	present=True
+text_lock::within 20 kb	True	error	present=True
+anti_overclaim::proves coevolution	True	error	forbidden phrase absent
+anti_overclaim::proved coevolution	True	error	forbidden phrase absent
+anti_overclaim::direct HypA–MCR interaction was demonstrated	True	error	forbidden phrase absent
+anti_overclaim::HypA delivers nickel to MCR	True	error	forbidden phrase absent
+anti_overclaim::MCRII dependency was established	True	error	forbidden phrase absent
+anti_overclaim::Tier C definitive core	True	error	forbidden phrase absent
+runtime::Rscript_available	False	warning	Rscript=not available; Python reference renderer is the tested frozen output

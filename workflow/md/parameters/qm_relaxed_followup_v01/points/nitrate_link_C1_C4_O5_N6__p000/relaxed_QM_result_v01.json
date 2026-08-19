@@ -1,0 +1,43 @@
+{
+  "point_id": "nitrate_link_C1_C4_O5_N6__p000",
+  "scan_id": "nitrate_link_C1_C4_O5_N6",
+  "target_angle_deg": 0.0,
+  "selection_reason": "QM_MAXIMUM;GAFF2_MAX_ERROR",
+  "atom_indices_0based": [
+    0,
+    3,
+    4,
+    5
+  ],
+  "atom_names": [
+    "C1",
+    "C4",
+    "O5",
+    "N6"
+  ],
+  "input_xyz": "<HOST_PATH_REDACTED>/input_mmff_constrained_v01.xyz",
+  "screen_result_json": "<HOST_PATH_REDACTED>/qm_result_v01.json",
+  "stage": "CONSTRAINED_RELAXED_DFT_WITH_LARGER_BASIS_FINAL_ENERGY",
+  "optimization_method": "B3LYP-D3(BJ)/def2-SVP",
+  "final_single_point_method": "B3LYP-D3(BJ)/def2-TZVP",
+  "optimization_converged": true,
+  "final_scf_converged": true,
+  "final_energy_hartree": -474.2428989556766,
+  "final_d3_energy_hartree": -0.018556668272693578,
+  "final_dipole_D": [
+    -1.678520456764911,
+    4.315932369207824,
+    1.5542659065330569
+  ],
+  "final_dipole_magnitude_D": 4.884715513473141,
+  "observed_optimized_angle_deg": -6.644160033232024e-05,
+  "constraint_error_deg": 6.644160032465152e-05,
+  "optimized_xyz": "<HOST_PATH_REDACTED>/optimized_constrained_B3LYPD3_def2SVP_v01.xyz",
+  "optimized_xyz_sha256": "032381d6c1b76ceca08919f60d255a55bcbcf40e22ffc953004adda92a15e0d5",
+  "constraint_file": "<HOST_PATH_REDACTED>/geometric_constraint_v01.txt",
+  "optimization_log": "<HOST_PATH_REDACTED>/pyscf_optimization_v01.log",
+  "final_single_point_log": "<HOST_PATH_REDACTED>/pyscf_final_def2TZVP_v01.log",
+  "wall_time_s": 134.66114783287048,
+  "threads": 2,
+  "result_json": "<HOST_PATH_REDACTED>/relaxed_QM_result_v01.json"
+}

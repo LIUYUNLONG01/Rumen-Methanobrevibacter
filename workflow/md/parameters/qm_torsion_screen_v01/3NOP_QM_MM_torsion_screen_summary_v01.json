@@ -1,0 +1,112 @@
+{
+  "stage": "NON_AUTHORIZING_QM_TORSION_SCREEN",
+  "authorization": "BLOCKED_RELAXED_QM_AND_COMPLEX_VALIDATION",
+  "screen_points": 24,
+  "relaxed_qm_followup_points": 15,
+  "metrics": [
+    {
+      "scan_id": "chain_C2_C1_C4_O5",
+      "model": "OpenFF 2.2.1",
+      "rmse_kcal_mol": 0.8173570509156389,
+      "mae_kcal_mol": 0.6174374156430626,
+      "max_abs_error_kcal_mol": 1.341212600084436,
+      "spearman_rho": 1.0,
+      "pearson_r": 0.9858063992470946,
+      "barrier_qm_kcal_mol": 6.872882405703422,
+      "barrier_mm_kcal_mol": 7.664178105592529,
+      "barrier_error_kcal_mol": 0.7912956998891074
+    },
+    {
+      "scan_id": "chain_C2_C1_C4_O5",
+      "model": "GAFF 2.2.20",
+      "rmse_kcal_mol": 0.8579221217541596,
+      "mae_kcal_mol": 0.6487205319648006,
+      "max_abs_error_kcal_mol": 1.5891158080814218,
+      "spearman_rho": 0.8857142857142858,
+      "pearson_r": 0.9442848129633227,
+      "barrier_qm_kcal_mol": 6.872882405703422,
+      "barrier_mm_kcal_mol": 6.7766999600368765,
+      "barrier_error_kcal_mol": -0.09618244566654521
+    },
+    {
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "model": "OpenFF 2.2.1",
+      "rmse_kcal_mol": 1.4773441176333175,
+      "mae_kcal_mol": 1.050020312456583,
+      "max_abs_error_kcal_mol": 2.573991222880112,
+      "spearman_rho": 0.942857142857143,
+      "pearson_r": 0.9295732723657797,
+      "barrier_qm_kcal_mol": 9.60570124903461,
+      "barrier_mm_kcal_mol": 9.118812194632532,
+      "barrier_error_kcal_mol": -0.4868890544020772
+    },
+    {
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "model": "GAFF 2.2.20",
+      "rmse_kcal_mol": 3.145469448994695,
+      "mae_kcal_mol": 2.5683503516638067,
+      "max_abs_error_kcal_mol": 6.089898905296593,
+      "spearman_rho": 0.942857142857143,
+      "pearson_r": 0.9885730956935096,
+      "barrier_qm_kcal_mol": 9.60570124903461,
+      "barrier_mm_kcal_mol": 15.695600154331203,
+      "barrier_error_kcal_mol": 6.089898905296593
+    },
+    {
+      "scan_id": "nitrate_rotor_C4_O5_N6_O7",
+      "model": "OpenFF 2.2.1",
+      "rmse_kcal_mol": 5.07258729039398,
+      "mae_kcal_mol": 4.6844676689377795,
+      "max_abs_error_kcal_mol": 6.2156694657254965,
+      "spearman_rho": -0.48571428571428577,
+      "pearson_r": -0.9801073422358615,
+      "barrier_qm_kcal_mol": 6.562600597797427,
+      "barrier_mm_kcal_mol": 1.9378374036770436,
+      "barrier_error_kcal_mol": -4.6247631941203835
+    },
+    {
+      "scan_id": "nitrate_rotor_C4_O5_N6_O7",
+      "model": "GAFF 2.2.20",
+      "rmse_kcal_mol": 0.11385926074345921,
+      "mae_kcal_mol": 0.08167036879066474,
+      "max_abs_error_kcal_mol": 0.2254495843963662,
+      "spearman_rho": 0.8857142857142858,
+      "pearson_r": 0.9992606661352305,
+      "barrier_qm_kcal_mol": 6.562600597797427,
+      "barrier_mm_kcal_mol": 6.4839671900079665,
+      "barrier_error_kcal_mol": -0.07863340778946082
+    },
+    {
+      "scan_id": "hydroxyl_C1_C2_O3_H13",
+      "model": "OpenFF 2.2.1",
+      "rmse_kcal_mol": 1.1991163314984117,
+      "mae_kcal_mol": 0.9854926487528273,
+      "max_abs_error_kcal_mol": 2.223290495071171,
+      "spearman_rho": 0.8285714285714287,
+      "pearson_r": 0.8873058877126483,
+      "barrier_qm_kcal_mol": 2.801261141721625,
+      "barrier_mm_kcal_mol": 4.017201293262284,
+      "barrier_error_kcal_mol": 1.215940151540659
+    },
+    {
+      "scan_id": "hydroxyl_C1_C2_O3_H13",
+      "model": "GAFF 2.2.20",
+      "rmse_kcal_mol": 0.6967437729757398,
+      "mae_kcal_mol": 0.5729714378443997,
+      "max_abs_error_kcal_mol": 1.263398396717172,
+      "spearman_rho": 0.8285714285714287,
+      "pearson_r": 0.8638304223790786,
+      "barrier_qm_kcal_mol": 2.801261141721625,
+      "barrier_mm_kcal_mol": 3.081062077865899,
+      "barrier_error_kcal_mol": 0.2798009361442739
+    }
+  ],
+  "mean_absolute_dipole_magnitude_delta_D": 0.25352506071007036,
+  "mean_dipole_vector_angle_deg": 9.725800294809376,
+  "artifacts": {
+    "<HOST_PATH_REDACTED>/3NOP_QM_MM_torsion_screen_long_v01.tsv": "31084a659662a3bf0ee98cc9ceef30cf4ce00b8ab786effe1c6c9bdba08bde4a",
+    "<HOST_PATH_REDACTED>/3NOP_QM_MM_torsion_screen_metrics_v01.tsv": "cc70967788c83d633a8d6625abeede7cd2befacd66e7a2f2adf27caaae61c85d",
+    "<HOST_PATH_REDACTED>/relaxed_QM_followup_manifest_v01.tsv": "a308fc4625f1f6cead063ff6b4a6473306ec9e92a058f2203b43e6cc10ce5514",
+    "<HOST_PATH_REDACTED>/3NOP_QM_torsion_screen_QA_v01.tsv": "674ee7a655623f78b06a5f92a8ab66f8d4dc9bc5c9d63c0c7b873be2d77a42b3"
+  }
+}

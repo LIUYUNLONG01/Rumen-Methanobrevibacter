@@ -1,0 +1,6 @@
+metric	count	denominator	percent	note
+source_candidates	1119	1119	100.0000	frozen rumen/ruminant-foregut candidate collection from 10 public resources
+candidate_ANI99_AF50_clusters	398	1119	35.5675	all-candidate strain-level dereplication framework; not a taxonomic species count
+representatives_replaced_after_quality_review	56	398	14.0704	candidate clusters whose representative changed after unified quality assessment
+GTDB_confirmed_target_genomes	447	1119	39.9464	Methanobrevibacter sensu lato after taxonomic audit
+target_ANI99_AF50_clusters	146	447	32.6622	target dereplication framework used for the species tree

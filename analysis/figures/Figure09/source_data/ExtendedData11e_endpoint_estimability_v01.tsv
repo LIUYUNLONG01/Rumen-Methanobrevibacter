@@ -1,0 +1,8 @@
+endpoint	analysis_set	n_rows	n_animals	status	minimum_required
+P1_RNA_DNA_MCRII_MCRI_double_log2_ratio	strict_primary_gate	5	3	NOT_ESTIMABLE	>=16 rows and >=6 animals
+S1_metaG_log2_MCRII_MCRI	strict_primary_gate	10	5	NOT_ESTIMABLE	>=16 rows and >=6 animals
+S2_metaT_log2_MCRII_MCRI	strict_primary_gate	9	4	NOT_ESTIMABLE	>=16 rows and >=6 animals
+S3_total_MCR_RNA_DNA_activity_index	all_samples_sensitivity	24	8	ESTIMABLE	>=16 rows and >=6 animals
+S4_all_samples_RNA_DNA_double_log2_ratio	all_samples_sensitivity	24	8	ESTIMABLE	>=16 rows and >=6 animals
+S5_all_samples_metaG_log2_MCRII_MCRI	all_samples_sensitivity	24	8	ESTIMABLE	>=16 rows and >=6 animals
+S6_all_samples_metaT_log2_MCRII_MCRI	all_samples_sensitivity	24	8	ESTIMABLE	>=16 rows and >=6 animals

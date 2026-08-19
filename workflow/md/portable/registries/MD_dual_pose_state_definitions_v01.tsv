@@ -1,0 +1,10 @@
+state_id	definition	estimator	interpretation_boundary
+analysis_window_primary	20-100 ns after a label-blinded equilibration and integrity audit	trajectory frames; trajectory remains the replicate	10-100 and 30-100 ns are registered sensitivity windows
+pose_retained_primary	F430-aligned 3-NOP heavy-atom RMSD <=4.0 A and registered target O-Ni <=5.0 A	per-frame state and per-trajectory occupancy	initialized-pose accommodation only; not binding occupancy
+initialized_pose_loss	pose_retained_primary is false continuously for >=1.0 ns	first-passage event with right censoring	not a physical dissociation rate or residence time
+pre_reactive_like_geometry	registered target O-Ni <=4.0 A	per-frame occupancy	classical geometric label only; no Ni redox or N-O cleavage inference
+F430_Ni_N_integrity	all eight Ni-N distances across both F430 cofactors remain within 1.75-2.35 A	per-frame QA occupancy; require >=0.99 per trajectory	integrity gate, not coordination free energy
+protein_F430_integrity	minimum protein-heavy to either F430-heavy distance >=1.4 A	per-frame QA	severe-overlap detector
+residue_contact	minimum ligand-residue heavy-atom distance <=4.0 A	replicate-level contact occupancy with block-bootstrap interval	frames are autocorrelated observations, not replicates
+channel_open	dynamic connected-probe radius >=1.0 A	per-frame occupancy	registered sensitivity at 1.2 and 1.4 A; not ligand-entry kinetics
+active_site_water	water oxygen within 3.5 A of Ni or registered target oxygen	occupancy and residence episodes summarized per trajectory	descriptive hydration only

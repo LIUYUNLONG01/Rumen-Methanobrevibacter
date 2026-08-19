@@ -1,0 +1,287 @@
+{
+  "stage": "PREREGISTERED_TARGETED_RELAXED_QM_SCAN",
+  "created_before_targeted_QM_results": true,
+  "ligand": "neutral 3-NOP",
+  "force_field_target": "GAFF 2.2.20 with frozen AmberTools 24.8 AM1-BCC charges",
+  "selection_basis": "<HOST_PATH_REDACTED>/3NOP_relaxed_QM_MM_parameter_decisions_v01.tsv",
+  "selection_basis_sha256": "687bbb30bede3e7711bc557f5a127f706f541c81e7d2550121f557252ef1fee5",
+  "target": {
+    "scan_id": "nitrate_link_C1_C4_O5_N6",
+    "atom_indices_0based": [
+      0,
+      3,
+      4,
+      5
+    ],
+    "atom_names": [
+      "C1",
+      "C4",
+      "O5",
+      "N6"
+    ],
+    "angles_deg": [
+      -180.0,
+      -150.0,
+      -120.0,
+      -90.0,
+      -60.0,
+      -30.0,
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0
+    ],
+    "spacing_deg": 30
+  },
+  "initial_geometry_protocol": "independent MMFF94s constrained minimization from registered source conformer",
+  "qm_protocol": "B3LYP-D3(BJ)/def2-SVP constrained optimization followed by B3LYP-D3(BJ)/def2-TZVP final energy",
+  "fit_scope": "molecule-specific correction on exact C1-C4-O5-N6 torsion; charges and all other terms frozen",
+  "fit_validation": "leave-one-out prediction plus post-fit full-profile error",
+  "production_authorization": "PROHIBITED_UNTIL_POST_FIT_AND_REPRESENTATIVE_COMPLEX_QA_PASS",
+  "source_sdf": "<HOST_PATH_REDACTED>/3NOP_neutral_lowest_energy_v01.sdf",
+  "source_sdf_sha256": "42822d4da9d6bdad41b33edb4ea521d73e2c3215f64c2424742795ced5c379df",
+  "tasks": [
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__m180",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": -180.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__m180_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "82c838a1606c1aa778212f4d90b7971962352936c15f9d1ef40f105f7d4c778f"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__m150",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": -150.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__m150_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "72873a1b95a76178966379f06321afa549d157fb927c5d914ee0145373ef9019"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__m120",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": -120.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__m120_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "1eba9ed1a02687eb2f156537529dfb3b0e593523188dc132edd56307323926e2"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__m090",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": -90.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__m090_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "b50c8c802f20743b1ab61adfbb5ed370efd5f408cc9f00515103efb2a12eabc9"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__m060",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": -60.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__m060_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "78310cf24e019ab0c21f1aecc95bbc2874ce9066c64c13732a9c78a91655833c"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__m030",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": -30.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__m030_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "f5287607ddb82f0e8de70d3ead2c752dd554c7980011cf9fc053d5951265965b"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__p000",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": 0.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__p000_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "435c247975cb0e7ba6283f824142ca664245ae724da2c9f0958e5f40c6b7d081"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__p030",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": 30.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__p030_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "9d89ef5a5fffe40fd302eed8aa6c58d5615093e694fdee22e9eb6a1decf53f22"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__p060",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": 60.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__p060_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "3a0714a05eada30effd14bd5b9b85d0e61eb9ed2fee08a692ab97b3189e76b14"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__p090",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": 90.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__p090_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "cc4829d1acdbf79c935ca7956c9e1fc9e4e4b084702c00f04b00354b58fe8b63"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__p120",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": 120.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__p120_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "dbc00f801bd2515bdba35ccb098833ef103b2a91888005886c1e2d90b5bc55a0"
+    },
+    {
+      "point_id": "gaff2_link_C1_C4_O5_N6__p150",
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "target_angle_deg": 150.0,
+      "atom_indices_0based": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "atom_names": [
+        "C1",
+        "C4",
+        "O5",
+        "N6"
+      ],
+      "selection_reason": "GAFF2_TARGETED_TORSION_REFIT_PROFILE",
+      "input_xyz": "<HOST_PATH_REDACTED>/gaff2_link_C1_C4_O5_N6__p150_MMFF94s_constrained_v01.xyz",
+      "input_xyz_sha256": "300944a55f786ae2b000280c3a06e7e4c1c680d691e0251db0f675ad7a713d0a"
+    }
+  ]
+}

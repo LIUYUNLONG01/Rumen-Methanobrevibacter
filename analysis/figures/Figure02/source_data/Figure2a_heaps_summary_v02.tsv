@@ -1,0 +1,3 @@
+cohort_id	universe	replicates	unit_count	heaps_gamma_median	heaps_gamma_q025	heaps_gamma_q975	new_family_alpha_median_replicates	new_family_alpha_mean_curve	final_cumulative_families	mean_families_added_by_final_unit	median_families_added_by_final_unit	final_strict_core_families	open_pangenome_signal_v01	cohort_label
+R146_ALL_MEMBER_CLUSTER	assigned_non_short_dominated	500	146	0.3275397483513169	0.240704721491984	0.4151901553603263	0.8929531639169119	0.8717881235065471	6777	10.62	0.0	0	True	All 146 ANI clusters
+R85_HQMQ_CLUSTER	assigned_non_short_dominated	500	85	0.3548783866652512	0.2592269972095343	0.4524528795611675	0.9556952915452	0.7176143071319491	6505	25.29	8.0	28	True	85 HQ/MQ-supported ANI clusters

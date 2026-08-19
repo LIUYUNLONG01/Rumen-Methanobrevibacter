@@ -1,0 +1,10 @@
+<server-home>/anaconda3/lib/python3.13/site-packages/statsmodels/regression/mixed_linear_model.py:1634: UserWarning: Random effects covariance is singular
+  warnings.warn(msg)
+<server-home>/anaconda3/lib/python3.13/site-packages/statsmodels/regression/mixed_linear_model.py:1634: UserWarning: Random effects covariance is singular
+  warnings.warn(msg)
+<server-home>/anaconda3/lib/python3.13/site-packages/statsmodels/regression/mixed_linear_model.py:1634: UserWarning: Random effects covariance is singular
+  warnings.warn(msg)
+<server-home>/anaconda3/lib/python3.13/site-packages/statsmodels/regression/mixed_linear_model.py:1634: UserWarning: Random effects covariance is singular
+  warnings.warn(msg)
+scope=pitta; QA rows=4; failures=0
+[2026-08-15T11:39:47+00:00] COMMAND: python3 <server-home>/MCR_in_vivo_validation/pipeline_v01/scripts/17_fit_in_vivo_models.py --endpoint-dir <server-home>/MCR_in_vivo_validation/pitta_effect_v01/endpoints --output-dir <server-home>/MCR_in_vivo_validation/pitta_effect_v01/models --scope pitta

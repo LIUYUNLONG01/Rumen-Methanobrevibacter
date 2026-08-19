@@ -1,0 +1,67 @@
+<ForceField>
+  <Info>
+    <DateGenerated>2026-08-05</DateGenerated>
+  </Info>
+  <AtomTypes>
+    <Type element="C" name="c3" class="c3" mass="12.01"/>
+    <Type element="O" name="oh" class="oh" mass="16.0"/>
+    <Type element="O" name="os" class="os" mass="16.0"/>
+    <Type element="N" name="no" class="no" mass="14.01"/>
+    <Type element="O" name="o" class="o" mass="16.0"/>
+    <Type element="H" name="hc" class="hc" mass="1.008"/>
+    <Type element="H" name="h1" class="h1" mass="1.008"/>
+    <Type element="H" name="ho" class="ho" mass="1.008"/>
+  </AtomTypes>
+  <HarmonicBondForce>
+    <Bond class1="c3" class2="c3" length="0.1535" k="191535.15199999994"/>
+    <Bond class1="c3" class2="oh" length="0.1424" k="238613.51999999993"/>
+    <Bond class1="c3" class2="os" length="0.14270000000000002" k="236203.53599999993"/>
+    <Bond class1="os" class2="no" length="0.142" k="155092.512"/>
+    <Bond class1="no" class2="o" length="0.12310000000000001" k="302704.03199999995"/>
+    <Bond class1="c3" class2="hc" length="0.10960000000000002" k="288905.19999999995"/>
+    <Bond class1="c3" class2="h1" length="0.1097" k="288043.296"/>
+    <Bond class1="oh" class2="ho" length="0.0973" k="448114.7679999999"/>
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle class1="c3" class2="c3" class3="oh" angle="1.91392888" k="642.5787200000001"/>
+    <Angle class1="c3" class2="c3" class3="os" angle="1.87832415" k="648.01792"/>
+    <Angle class1="c3" class2="c3" class3="c3" angle="1.96576518" k="500.99216"/>
+    <Angle class1="c3" class2="os" class3="no" angle="1.98740727" k="785.67152"/>
+    <Angle class1="os" class2="no" class3="o" angle="2.00363884" k="1051.8576"/>
+    <Angle class1="o" class2="no" class3="o" angle="2.18253516" k="1096.3753600000002"/>
+    <Angle class1="c3" class2="c3" class3="h1" angle="1.9127071500000001" k="362.16704000000004"/>
+    <Angle class1="c3" class2="c3" class3="hc" angle="1.91427794" k="362.08336"/>
+    <Angle class1="c3" class2="oh" class3="ho" angle="1.8743098900000001" k="545.00784"/>
+    <Angle class1="oh" class2="c3" class3="h1" angle="1.92649525" k="471.03472"/>
+    <Angle class1="os" class2="c3" class3="h1" angle="1.9257971200000001" k="470.2816"/>
+    <Angle class1="hc" class2="c3" class3="hc" angle="1.88024401" k="299.57439999999997"/>
+    <Angle class1="h1" class2="c3" class3="h1" angle="1.89455572" k="298.23552"/>
+  </HarmonicAngleForce>
+  <PeriodicTorsionForce>
+    <Proper class1="c3" class2="c3" class3="os" class4="no" periodicity1="3" phase1="0.0" k1="1.603866665272"/>
+    <Proper class1="c3" class2="c3" class3="c3" class4="os" periodicity1="3" phase1="0.0" k1="0.6508444463040001"/>
+    <Proper class1="c3" class2="c3" class3="c3" class4="oh" periodicity1="3" phase1="0.0" k1="0.75312"/>
+    <Proper class1="c3" class2="os" class3="no" class4="o" periodicity1="2" phase1="3.141594" k1="10.606440000000001"/>
+    <Proper class1="c3" class2="c3" class3="oh" class4="ho" periodicity1="3" phase1="0.0" k1="0.25104"/>
+    <Proper class1="c3" class2="c3" class3="c3" class4="h1" periodicity1="3" phase1="0.0" k1="0.6508444463040001"/>
+    <Proper class1="hc" class2="c3" class3="c3" class4="oh" periodicity1="3" phase1="0.0" k1="0.37656"/>
+    <Proper class1="hc" class2="c3" class3="c3" class4="os" periodicity1="1" phase1="0.0" k1="1.046" periodicity2="3" phase2="0.0" k2="0.0"/>
+    <Proper class1="no" class2="os" class3="c3" class4="h1" periodicity1="3" phase1="0.0" k1="1.603866665272"/>
+    <Proper class1="hc" class2="c3" class3="c3" class4="h1" periodicity1="3" phase1="0.0" k1="0.6508444463040001"/>
+    <Proper class1="h1" class2="c3" class3="oh" class4="ho" periodicity1="3" phase1="0.0" k1="0.514632"/>
+    <Improper class1="no" class2="o" class3="os" class4="o" periodicity1="2" phase1="3.141594" k1="4.6024"/>
+    <Improper class1="no" class2="o" class3="o" class4="os" periodicity1="2" phase1="3.141594" k1="4.6024"/>
+    <Improper class1="no" class2="os" class3="o" class4="o" periodicity1="2" phase1="3.141594" k1="4.6024"/>
+  </PeriodicTorsionForce>
+  <NonbondedForce coulomb14scale="0.8333333333333334" lj14scale="0.5">
+    <UseAttributeFromResidue name="charge"/>
+    <Atom class="c3" sigma="0.33977095312572575" epsilon="0.4510352003144314"/>
+    <Atom class="oh" sigma="0.3242871333503238" epsilon="0.3891120004851147"/>
+    <Atom class="os" sigma="0.315609780033568" epsilon="0.3037583988372061"/>
+    <Atom class="no" sigma="0.336510263854662" epsilon="0.3589871995545791"/>
+    <Atom class="o" sigma="0.3048120873800651" epsilon="0.6121192008473053"/>
+    <Atom class="hc" sigma="0.2600176998083396" epsilon="0.08702720023662243"/>
+    <Atom class="h1" sigma="0.2421997255202334" epsilon="0.08702720008258066"/>
+    <Atom class="ho" sigma="0.05379246460854296" epsilon="0.019664799991173057"/>
+  </NonbondedForce>
+</ForceField>

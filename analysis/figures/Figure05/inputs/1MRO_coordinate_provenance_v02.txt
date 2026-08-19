@@ -1,0 +1,8 @@
+PDB entry: 1MRO
+Coordinate format: mmCIF
+Source: RCSB Protein Data Bank
+Download endpoint: https://files.rcsb.org/download/1MRO.cif
+Downloaded: 2026-07-31
+Bytes: 2283121
+SHA256: 8fc2a28570a2dbf07702c4700f77223fde0b5e2ec6060706e37141cec89cfcbd
+Figure use: chain A McrA coordinates; F430 residues A700 and D800 shown for spatial context.

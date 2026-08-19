@@ -1,0 +1,72 @@
+{
+  "schema_version": "mb-mcr-github-release-audit-v01",
+  "generated_utc": "2026-08-19T00:57:49.583424+00:00",
+  "decision": "PASS_RELEASE_CANDIDATE",
+  "file_count": 1158,
+  "package_bytes": 232875549,
+  "failure_count": 0,
+  "warning_count": 1,
+  "checks": [
+    {
+      "check": "required_release_files",
+      "status": "PASS",
+      "detail": "all present"
+    },
+    {
+      "check": "active_main_figure_pdfs",
+      "status": "PASS",
+      "detail": "8/8 present"
+    },
+    {
+      "check": "figure8_not_prematurely_published",
+      "status": "PASS",
+      "detail": "Figure08.pdf absent from active main figures"
+    },
+    {
+      "check": "legacy_figure8_excluded",
+      "status": "PASS",
+      "detail": "pre-correction 100-ns Figure 8 is absent from the public repository"
+    },
+    {
+      "check": "figure7_REP04_display_label",
+      "status": "PASS",
+      "detail": "corrected HAP0127 dual-background label present"
+    },
+    {
+      "check": "figure6_REP04_state",
+      "status": "PASS",
+      "detail": "corrected static state table"
+    },
+    {
+      "check": "github_file_size_limit",
+      "status": "PASS",
+      "detail": "no file exceeds 95 MiB"
+    },
+    {
+      "check": "raw_MD_files_excluded",
+      "status": "PASS",
+      "detail": "none present"
+    },
+    {
+      "check": "repository_has_no_symlinks",
+      "status": "PASS",
+      "detail": "none present"
+    },
+    {
+      "check": "portable_assets_have_no_host_paths",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "credential_scan",
+      "status": "PASS",
+      "detail": "no assignments or private keys detected"
+    },
+    {
+      "check": "submission_metadata_pending",
+      "status": "WARN",
+      "detail": "10 fields remain before public publication"
+    }
+  ],
+  "manifest": "provenance/FILE_MANIFEST_SHA256.tsv"
+}

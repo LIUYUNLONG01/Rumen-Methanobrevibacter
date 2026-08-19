@@ -1,0 +1,166 @@
+{
+  "route": "NO_FEE_OPENFF221_PRIMARY_GAFF2_SENSITIVITY",
+  "authorization": "BLOCKED_QM_AND_COMPLEX_VALIDATION",
+  "ligand": "3-NOP",
+  "net_charge_e": 0,
+  "primary_model": "OpenFF Sage 2.2.1 with frozen AmberTools 24.8 AM1-BCC charges",
+  "sensitivity_model": "GAFF 2.2.20 with the same frozen AmberTools 24.8 AM1-BCC charges",
+  "charge_comparison": {
+    "comparison": "AmberTools 24.8 full-precision charges versus legacy four-decimal gate table",
+    "max_absolute_delta_e": 0.04386666999999998,
+    "rms_delta_e": 0.014429674855817093,
+    "shared_production_charge_sum_e": -1.942890293094024e-16,
+    "ambertools_raw_table_charge_sum_e": 0.002000000000000085,
+    "legacy_rounded_table_charge_sum_e": 2.7755575615628914e-17
+  },
+  "openff_assignment_counts": {
+    "Constraints": 7,
+    "Bonds": 14,
+    "Angles": 23,
+    "ProperTorsions": 26,
+    "vdW": 15
+  },
+  "ligand_only_reference_energy_kJ_mol": {
+    "openff221": 10.167515717927579,
+    "gaff2": -19.364055509221753
+  },
+  "openff_force_classes": {
+    "NonbondedForce": 1,
+    "HarmonicBondForce": 1,
+    "PeriodicTorsionForce": 1,
+    "CMMotionRemover": 1,
+    "HarmonicAngleForce": 1
+  },
+  "gaff2_force_classes": {
+    "HarmonicBondForce": 1,
+    "PeriodicTorsionForce": 1,
+    "NonbondedForce": 1,
+    "CMMotionRemover": 1,
+    "HarmonicAngleForce": 1
+  },
+  "technical_QA": "<HOST_PATH_REDACTED>/3NOP_free_parameter_generation_QA_v01.tsv",
+  "technical_QA_pass": true,
+  "remaining_blockers": [
+    "nitrate_improper_QM_validation",
+    "key_torsion_QM_validation",
+    "representative_complex_short_validation",
+    "FORMAL_PRODUCTION_AUTHORIZATION"
+  ],
+  "artifacts": [
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_AM1BCC_charge_comparison_v01.tsv",
+      "bytes": 743,
+      "sha256": "73a59a870970a042d648744fbe89f0c3edf9cc9334dda397a2f3e7aa5f5ebaeb"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_AmberTools24_AM1BCC_normalized_charges_v01.tsv",
+      "bytes": 412,
+      "sha256": "684593a03bda3002f3110f5445df8d087476b4fea8018fcc710504d707f10c36"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_AM1BCC_ligand_system_v01.xml",
+      "bytes": 12395,
+      "sha256": "51d0679c1a09e0b16378a1f9d8e3fc5a5df4f06d5750b0ae05b5c024b95cbf6d"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_template_cache_v01.json",
+      "bytes": 6850,
+      "sha256": "8e5cb73707675c61a0c524bed79340c8477c304f376ec21f4065d9f3bec01c73"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF2_AM1BCC_ligand_v01.inpcrd",
+      "bytes": 559,
+      "sha256": "c74995a7f6e4efda54f61c9d533f7535ae788599acd22efbfd2ee2be08557747"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF2_AM1BCC_ligand_v01.prmtop",
+      "bytes": 15035,
+      "sha256": "6dd7f1b0464f4e9789d0a74439454719b15f576d567b103eb57c3250b97bb10a"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF2_AM1BCC_raw_v01.mol2",
+      "bytes": 1742,
+      "sha256": "dfd333444711309d304892cba752ba705e0a03f529416c5b17d7694d3a28352f"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF2_AM1BCC_v01.frcmod",
+      "bytes": 1793,
+      "sha256": "245efa2144237dd36433e0229a9b7e6cc0a8ee0b8f31161f4b4a72f87679dd5c"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF2_AM1BCC_v01.lib",
+      "bytes": 2835,
+      "sha256": "579661fbfe2c386c29e6e364d5ea745ab70f5164a01b289f758a0e317ad53638"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF2_AM1BCC_v01.mol2",
+      "bytes": 1243,
+      "sha256": "a96e951b1f1467a32b26b718e935f1cf6a1d1ed2fe2128abf6d9e89b40449795"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/ANTECHAMBER.FRCMOD",
+      "bytes": 4269,
+      "sha256": "91b538623722f480763ff11692aeac8d76be8b8c9752070a54a93a2a2b617f2d"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/ATOMTYPE.INF",
+      "bytes": 3308,
+      "sha256": "5f93d9954767aeadfea561a7ad1c096eccc5d27303b260c4f76ccfad5f85b137"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/antechamber_v01.log",
+      "bytes": 1396,
+      "sha256": "2a6a32b4b39811b664334e114f6508c6ab7ff35c60ebf014ca9be4f626bce3da"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/leap.log",
+      "bytes": 12585,
+      "sha256": "fa21d45375b40fa71c7a66f8dcbb49b396ef5b807ce710c37308a5dd1e9f0008"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/parmchk2_v01.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/sqm.in",
+      "bytes": 942,
+      "sha256": "a6ffdee2c6a458f414f04876963eea1bdc50c3ab8af0e0d5d747206d23709f00"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/sqm.out",
+      "bytes": 7452,
+      "sha256": "c37428d790f81537c1f6d64eaaf1e79e9ed23d4629e721a8071a7ac12ec6efb6"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/sqm.pdb",
+      "bytes": 1185,
+      "sha256": "ebd6188925e2636fda7bd42dd2e40931981d6c141f98f087a1d43cb12dc36ba3"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/tleap_ligand_v01.in",
+      "bytes": 250,
+      "sha256": "3ec9b09b9e5ac56a8886e9165e2aa7bb87da762ae595b56ff64c3e55f7cd19cb"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/tleap_ligand_v01.log",
+      "bytes": 1844,
+      "sha256": "2755a9d13f24bdac212756d9e59df702bd6a18c2601b3ed4b8918f72ee389fdd"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_OpenFF221_AM1BCC_ligand_system_v01.xml",
+      "bytes": 13331,
+      "sha256": "72bff77d5b4bac3f6d7a6abf7d43b1f611279e256113e49d778897807c506ff2"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/3NOP_OpenFF221_parameter_assignments_v01.tsv",
+      "bytes": 4419,
+      "sha256": "98a0ac316967d5b34783d5de4965bc3c33151debcbe0c83514d359350476b1aa"
+    },
+    {
+      "path": "<HOST_PATH_REDACTED>/openff-2.2.1_frozen_v01.offxml",
+      "bytes": 80643,
+      "sha256": "53854c904e69ae2a39aa50a17054087df51032a4e494e257eb577395a74785a7"
+    }
+  ]
+}

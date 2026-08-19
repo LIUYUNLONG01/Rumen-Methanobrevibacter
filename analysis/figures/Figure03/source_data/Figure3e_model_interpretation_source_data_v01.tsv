@@ -1,0 +1,5 @@
+model	status	basis
+Repeated recruitment of an extended HypA-centred segment	SUPPORTED	Linked HypA monophyly; HypA-like histories in both flanking intervals; lineage-native triple and mcrB histories.
+Transfer of a preassembled four-gene cassette	NOT_SUPPORTED	Three electron-transfer families are globally polyphyletic rather than sharing linked-HypA ancestry.
+Whole MCRII-core cotransfer with HypA	NOT_SUPPORTED	McrAB and recipient coding histories remain distinct from the linked-HypA distribution.
+Target-site duplication or demonstrated transposase insertion	NOT_SUPPORTED	True outer boundaries contain only 1-4 bp direct identity and no conserved core transposase.

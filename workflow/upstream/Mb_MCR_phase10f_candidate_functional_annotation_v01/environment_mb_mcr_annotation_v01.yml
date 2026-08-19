@@ -1,0 +1,21 @@
+name: mb_mcr_annotation
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - kofamscan=1.3.0
+  - hmmer
+  - diamond
+  - seqkit
+  - pandas
+  - biopython
+  - numpy
+  - scipy
+  - pyyaml
+  - parallel
+  - curl
+  - wget
+  - pigz
+  - gzip
+  - tar

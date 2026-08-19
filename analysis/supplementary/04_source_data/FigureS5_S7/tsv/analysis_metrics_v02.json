@@ -1,0 +1,32 @@
+{
+  "protocol": "MCR_3NOP_steric_explicit_F430_local_refinement_v02",
+  "generated_utc": "2026-08-03T12:20:24.636387+00:00",
+  "refinement_runs": 192,
+  "explicit_F430_runs": 96,
+  "protein_only_control_runs": 96,
+  "strict_consensus_total": 14,
+  "geometry_consensus_total": 31,
+  "receptor_status_counts": {
+    "GEOMETRY_ONLY_NO_DUAL_SCORE_SUPPORT": 1,
+    "PASS_LOCAL_REFINEMENT": 4,
+    "LIMITED_SINGLE_CONFORMER_SUPPORT": 1
+  },
+  "best_shared_starting_conformer": {
+    "pose_family": "nitrate_toward_Ni",
+    "conformer_rank": 2,
+    "receptor_strict_coverage": 3,
+    "receptor_geometry_coverage": 5,
+    "median_vina_score": -2.128,
+    "median_vinardo_score": 0.13399999999999998
+  },
+  "thresholds": {
+    "severe_F430_clash_A": 1.8,
+    "intended_O_Ni_window_A": [
+      1.8,
+      4.0
+    ],
+    "input_output_pose_retention_RMSD_A": 2.0,
+    "vina_vinardo_pose_consensus_RMSD_A": 2.0,
+    "nonpositive_local_score_required_both": true
+  }
+}

@@ -1,0 +1,10 @@
+dataset	quality_label	count	percent
+source candidates (n=1,119)	HQ	215	19.2136
+source candidates (n=1,119)	MQ	524	46.8275
+source candidates (n=1,119)	Below MQ	380	33.9589
+GTDB-confirmed genomes (n=447)	HQ	61	13.6465
+GTDB-confirmed genomes (n=447)	MQ	202	45.1902
+GTDB-confirmed genomes (n=447)	Below MQ	184	41.1633
+cluster representatives (n=146)	HQ	21	14.3836
+cluster representatives (n=146)	MQ	57	39.0411
+cluster representatives (n=146)	Below MQ	68	46.5753

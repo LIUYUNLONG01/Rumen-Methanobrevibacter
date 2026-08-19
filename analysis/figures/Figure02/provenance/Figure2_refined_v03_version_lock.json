@@ -1,0 +1,42 @@
+{
+  "figure_id": "Figure2",
+  "version": "refined_v03",
+  "date": "2026-08-17",
+  "status": "publication_ready",
+  "composite_size_mm": {
+    "requested": [183, 137],
+    "pdf_mediabox": [183.092, 136.878]
+  },
+  "source_data_version": "v02_frozen",
+  "source_data_reestimated": false,
+  "renderer": "scripts/207_render_Figure2_pangenome_refined_v03.R",
+  "validator": "scripts/208_validate_Figure2_refined_v03.py",
+  "validation_status": "PASS",
+  "validation_checks": 99,
+  "validation_failures": 0,
+  "claim_locks": {
+    "input_genomes": 447,
+    "ANI_clusters_all": 146,
+    "ANI_clusters_HQMQ_supported": 85,
+    "complete_family_universe": 17673,
+    "assigned_orthogroups": 7782,
+    "unassigned_singletons": 9891,
+    "display_family_universe": 6777,
+    "heaps_gamma": 0.3275397483513169,
+    "completeness_richness_rho": 0.922600257949487,
+    "Tier_A": 248,
+    "Tier_B": 683,
+    "Tier_C": 1147,
+    "Tier_B_stable_single_copy": 162,
+    "MCRII_case_clusters": 17,
+    "MCRI_only_control_clusters": 59,
+    "HypA_case_clusters": 8,
+    "HypA_control_clusters": 0,
+    "minimum_nonMCR_phylo_q": 0.0693153423288355
+  },
+  "interpretive_guardrails": [
+    "Tier C is a model-dependent sensitivity boundary, not a definitive core.",
+    "No non-MCR candidate reached phylogeny-adjusted q < 0.05.",
+    "Repeated OG0002535 linkage does not establish direct regulation, metal delivery to MCR, or causality."
+  ]
+}

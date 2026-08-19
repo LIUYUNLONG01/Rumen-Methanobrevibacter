@@ -1,0 +1,5 @@
+panel	supported_claim	boundary
+a	Six receptor models occupy distinct static pocket-channel configurations under the frozen connected-probe analysis.	The structures and channel maps are model-based static descriptors, not direct ligand-entry observations.
+b	Consensus maximum connected probe radii differ among the six registered receptor states.	REP01 is left-censored below the minimum tested radius of 0.40 A.
+c	Connectivity across four analysis conditions is robust to probe radius in a receptor-specific pattern.	Counts are technical-condition robustness summaries and are not biological replicates.
+all	Corrected REP04 reproduces the frozen 1.375-A bottleneck and 4/4 connectivity at a 1.0-A probe.	No affinity, ligand-entry kinetics or dynamic opening probability is inferred.

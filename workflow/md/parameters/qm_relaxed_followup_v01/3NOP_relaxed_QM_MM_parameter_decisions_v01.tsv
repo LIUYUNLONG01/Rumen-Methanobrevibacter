@@ -1,0 +1,9 @@
+scan_id	torsion	model	decision	parameter_action	basis
+chain_C2_C1_C4_O5	C2-C1-C4-O5	OpenFF 2.2.1	REFIT_REQUIRED	inspect registered SMIRNOFF torsion assignment	focused relaxed-QM RMSE=1.68; max=2.31; range_error=1.73 kcal/mol
+chain_C2_C1_C4_O5	C2-C1-C4-O5	GAFF 2.2.20	PASS	retain	focused relaxed-QM RMSE=0.98; max=1.50; range_error=0.84 kcal/mol
+nitrate_link_C1_C4_O5_N6	C1-C4-O5-N6	OpenFF 2.2.1	REFIT_REQUIRED	inspect registered SMIRNOFF torsion assignment	focused relaxed-QM RMSE=3.11; max=3.88; range_error=3.75 kcal/mol
+nitrate_link_C1_C4_O5_N6	C1-C4-O5-N6	GAFF 2.2.20	REFIT_REQUIRED	inspect GAFF2 dihedral types in frcmod/prmtop	focused relaxed-QM RMSE=4.15; max=6.22; range_error=6.22 kcal/mol
+nitrate_rotor_C4_O5_N6_O7	C4-O5-N6-O7	OpenFF 2.2.1	REFIT_REQUIRED	inspect registered SMIRNOFF torsion assignment	focused relaxed-QM RMSE=4.67; max=5.26; range_error=-2.80 kcal/mol
+nitrate_rotor_C4_O5_N6_O7	C4-O5-N6-O7	GAFF 2.2.20	PASS	retain	focused relaxed-QM RMSE=0.13; max=0.20; range_error=0.20 kcal/mol
+hydroxyl_C1_C2_O3_H13	C1-C2-O3-H13	OpenFF 2.2.1	REFIT_REQUIRED	inspect registered SMIRNOFF torsion assignment	focused relaxed-QM RMSE=1.58; max=1.97; range_error=1.97 kcal/mol
+hydroxyl_C1_C2_O3_H13	C1-C2-O3-H13	GAFF 2.2.20	PASS	retain	focused relaxed-QM RMSE=0.72; max=1.39; range_error=0.16 kcal/mol

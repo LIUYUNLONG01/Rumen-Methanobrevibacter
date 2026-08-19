@@ -1,0 +1,39 @@
+{
+  "point_id": "hydroxyl_C1_C2_O3_H13__p000",
+  "scan_id": "hydroxyl_C1_C2_O3_H13",
+  "atom_indices_0based": [
+    0,
+    1,
+    2,
+    12
+  ],
+  "atom_names": [
+    "C1",
+    "C2",
+    "O3",
+    "H13"
+  ],
+  "target_angle_deg": 0.0,
+  "observed_angle_deg": 8.07351654461967e-05,
+  "mmff_minimize_status": 0,
+  "input_xyz": "<HOST_PATH_REDACTED>/input_mmff_constrained_v01.xyz",
+  "input_sha256": "27e4362071210024471a70800ca950aa21f1545db49a74a8e2ea68948739f450",
+  "result_json": "<HOST_PATH_REDACTED>/qm_result_v01.json",
+  "stage": "DFT_SINGLE_POINT_ON_MMFF_CONSTRAINED_GEOMETRY",
+  "method": "B3LYP-D3(BJ)",
+  "basis": "def2-SVP",
+  "density_fitting": true,
+  "grid_level": 2,
+  "scf_converged": true,
+  "electronic_plus_nuclear_plus_d3_energy_hartree": -473.6873039764792,
+  "d3_energy_hartree": -0.018208777630927337,
+  "dipole_D": [
+    -1.6012039624104741,
+    0.8865681232124247,
+    -0.9561745682369347
+  ],
+  "dipole_magnitude_D": 2.0649762640956655,
+  "wall_time_s": 4.2192559242248535,
+  "threads": 2,
+  "pyscf_log": "<HOST_PATH_REDACTED>/pyscf_v01.log"
+}

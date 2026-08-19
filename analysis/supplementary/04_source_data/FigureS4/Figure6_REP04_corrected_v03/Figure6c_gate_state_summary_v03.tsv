@@ -1,0 +1,7 @@
+representative_id	display_label	gate_status	reported_bottleneck_A	left_censored_below_0_40A	grid_spacing_A	target_definition	gate_or_occlusion_voxel_count	open_target_component_count	gate_centroid_x	gate_centroid_y	gate_centroid_z	gate_min_clearance_A	gate_max_clearance_A	contact_residue_count	protein_contact_residue_count	F430_contact_residue_count
+REP01	paired MCRI	left_censored_no_path_at_probe_ge0_40A	0.0	True	0.25	distal_group_centroid	1	0	28.628999710083008	38.42099952697754	-59.53800010681152	0.0765489282632361	0.0765489282632361	1	1	0
+REP02	paired MCRII	measured_open_path	1.25	False	0.25	distal_group_centroid	430	1	30.432488082176032	38.982046038605446	-53.5095117347185	1.250089019415084	1.299925487986662	18	17	1
+REP03	C452A MCRII	measured_open_path	1.15	False	0.25	distal_group_centroid	842	1	30.15423723977422	38.817674111300576	-55.638950225576366	1.1501067727631205	1.199958535528103	32	31	1
+REP04	HAP0127 dual-background MCRII	measured_open_path	1.4	False	0.25	distal_group_centroid	416	1	29.44270163315993	39.09948510390062	-53.54100491450383	1.400383937785182	1.4499812013338145	22	21	1
+REP05	MCRI-only	measured_open_path	1.15	False	0.25	distal_group_centroid	625	1	28.62099971008301	37.92819952697754	-57.52240010681152	1.150033800180401	1.199909103516023	28	27	1
+REP06	MCRII-only	measured_open_path	0.85	False	0.25	distal_group_centroid	3087	1	33.02104700519153	38.169703770579744	-58.07881643334213	0.8500441240510439	0.9000002639960152	89	88	1

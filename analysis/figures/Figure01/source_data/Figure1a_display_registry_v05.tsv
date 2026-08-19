@@ -1,0 +1,20 @@
+section	item	count	denominator	percent	display_order	note
+source_composition	ruminant gut archaeome	693	1119	61.9303	1	ruminant gut/foregut archaeome MAGs
+source_composition	RGMC	126	1119	11.2601	2	global ruminant gastrointestinal MAG catalogue
+source_composition	RUG2	126	1119	11.2601	3	rumen MAG catalogue
+source_composition	CRMC	126	1119	11.2601	4	host-specific ruminant MAG catalogue
+source_composition	Other	48	1119	4.2895	5	six smaller catalogues and isolate sources
+candidate_to_target_flow	source_candidates	1119	1119	100.0	1	frozen candidate collection
+candidate_to_target_flow	GTDB_confirmed_Methanobrevibacter	447	1119	39.94638069705094	2	Methanobrevibacter sensu lato
+candidate_to_target_flow	target_ANI99_AF50_clusters	146	447	32.66219239373602	3	target population clusters
+all_candidate_dereplication	candidate_ANI99_AF50_clusters	398	1119	35.5675	1	all-candidate strain-level dereplication framework; not a taxonomic species count
+all_candidate_dereplication	representatives_replaced_after_quality_review	56	398	14.0704	2	candidate clusters whose representative changed after unified quality assessment
+CheckM2_quality	source candidates (n=1,119) | HQ	215	1119	19.2136	11	analysis tier; not a complete MIMAG classification
+CheckM2_quality	source candidates (n=1,119) | MQ	524	1119	46.8275	12	analysis tier; not a complete MIMAG classification
+CheckM2_quality	source candidates (n=1,119) | Below MQ	380	1119	33.9589	13	analysis tier; not a complete MIMAG classification
+CheckM2_quality	GTDB-confirmed genomes (n=447) | HQ	61	447	13.6465	21	analysis tier; not a complete MIMAG classification
+CheckM2_quality	GTDB-confirmed genomes (n=447) | MQ	202	447	45.1902	22	analysis tier; not a complete MIMAG classification
+CheckM2_quality	GTDB-confirmed genomes (n=447) | Below MQ	184	447	41.1633	23	analysis tier; not a complete MIMAG classification
+CheckM2_quality	cluster representatives (n=146) | HQ	21	146	14.3836	31	analysis tier; not a complete MIMAG classification
+CheckM2_quality	cluster representatives (n=146) | MQ	57	146	39.0411	32	analysis tier; not a complete MIMAG classification
+CheckM2_quality	cluster representatives (n=146) | Below MQ	68	146	46.5753	33	analysis tier; not a complete MIMAG classification

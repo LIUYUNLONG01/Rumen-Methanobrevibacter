@@ -1,0 +1,185 @@
+{
+  "stage": "FOCUSED_RELAXED_QM_FORCE_FIELD_VALIDATION",
+  "scope_note": "Preregistered selected conformers; not a complete relaxed torsion profile.",
+  "qm_protocol": "B3LYP-D3(BJ)/def2-SVP constrained optimization; B3LYP-D3(BJ)/def2-TZVP final energy",
+  "acceptance_thresholds_kcal_mol": {
+    "rmse_max": 1.5,
+    "max_abs_error_max": 3.0,
+    "absolute_selected_range_error_max": 2.0
+  },
+  "authorization": "BLOCKED_PARAMETER_REFINEMENT_AND_COMPLEX_VALIDATION",
+  "points": 15,
+  "refit_required_count": 5,
+  "refit_required": [
+    {
+      "scan_id": "chain_C2_C1_C4_O5",
+      "torsion": "C2-C1-C4-O5",
+      "model": "OpenFF 2.2.1",
+      "decision": "REFIT_REQUIRED",
+      "parameter_action": "inspect registered SMIRNOFF torsion assignment",
+      "basis": "focused relaxed-QM RMSE=1.68; max=2.31; range_error=1.73 kcal/mol"
+    },
+    {
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "torsion": "C1-C4-O5-N6",
+      "model": "OpenFF 2.2.1",
+      "decision": "REFIT_REQUIRED",
+      "parameter_action": "inspect registered SMIRNOFF torsion assignment",
+      "basis": "focused relaxed-QM RMSE=3.11; max=3.88; range_error=3.75 kcal/mol"
+    },
+    {
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "torsion": "C1-C4-O5-N6",
+      "model": "GAFF 2.2.20",
+      "decision": "REFIT_REQUIRED",
+      "parameter_action": "inspect GAFF2 dihedral types in frcmod/prmtop",
+      "basis": "focused relaxed-QM RMSE=4.15; max=6.22; range_error=6.22 kcal/mol"
+    },
+    {
+      "scan_id": "nitrate_rotor_C4_O5_N6_O7",
+      "torsion": "C4-O5-N6-O7",
+      "model": "OpenFF 2.2.1",
+      "decision": "REFIT_REQUIRED",
+      "parameter_action": "inspect registered SMIRNOFF torsion assignment",
+      "basis": "focused relaxed-QM RMSE=4.67; max=5.26; range_error=-2.80 kcal/mol"
+    },
+    {
+      "scan_id": "hydroxyl_C1_C2_O3_H13",
+      "torsion": "C1-C2-O3-H13",
+      "model": "OpenFF 2.2.1",
+      "decision": "REFIT_REQUIRED",
+      "parameter_action": "inspect registered SMIRNOFF torsion assignment",
+      "basis": "focused relaxed-QM RMSE=1.58; max=1.97; range_error=1.97 kcal/mol"
+    }
+  ],
+  "metrics": [
+    {
+      "scan_id": "chain_C2_C1_C4_O5",
+      "torsion": "C2-C1-C4-O5",
+      "model": "OpenFF 2.2.1",
+      "selected_points_n": 4,
+      "rmse_kcal_mol": 1.676792370975149,
+      "mae_kcal_mol": 1.4365610299816347,
+      "max_abs_error_kcal_mol": 2.3086429046814843,
+      "spearman_rho": 0.7999999999999999,
+      "pearson_r": 0.9905785679973153,
+      "selected_range_qm_kcal_mol": 4.113815374323167,
+      "selected_range_mm_kcal_mol": 5.84335804911084,
+      "selected_range_error_kcal_mol": 1.7295426747876732,
+      "decision": "REFIT_REQUIRED"
+    },
+    {
+      "scan_id": "chain_C2_C1_C4_O5",
+      "torsion": "C2-C1-C4-O5",
+      "model": "GAFF 2.2.20",
+      "selected_points_n": 4,
+      "rmse_kcal_mol": 0.9796518860565838,
+      "mae_kcal_mol": 0.7609985235865624,
+      "max_abs_error_kcal_mol": 1.5039492594308692,
+      "spearman_rho": 0.19999999999999998,
+      "pearson_r": 0.9283424665348509,
+      "selected_range_qm_kcal_mol": 4.113815374323167,
+      "selected_range_mm_kcal_mol": 4.950377517344664,
+      "selected_range_error_kcal_mol": 0.8365621430214967,
+      "decision": "PASS"
+    },
+    {
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "torsion": "C1-C4-O5-N6",
+      "model": "OpenFF 2.2.1",
+      "selected_points_n": 3,
+      "rmse_kcal_mol": 3.1147646171359984,
+      "mae_kcal_mol": 2.5428215010428854,
+      "max_abs_error_kcal_mol": 3.8795794884612445,
+      "spearman_rho": 1.0,
+      "pearson_r": 0.9616320273715008,
+      "selected_range_qm_kcal_mol": 8.988986322598066,
+      "selected_range_mm_kcal_mol": 12.737871337265478,
+      "selected_range_error_kcal_mol": 3.7488850146674118,
+      "decision": "REFIT_REQUIRED"
+    },
+    {
+      "scan_id": "nitrate_link_C1_C4_O5_N6",
+      "torsion": "C1-C4-O5-N6",
+      "model": "GAFF 2.2.20",
+      "selected_points_n": 3,
+      "rmse_kcal_mol": 4.154340129741287,
+      "mae_kcal_mol": 3.2796682878013876,
+      "max_abs_error_kcal_mol": 6.218081922856008,
+      "spearman_rho": 1.0,
+      "pearson_r": 0.9836401962768243,
+      "selected_range_qm_kcal_mol": 8.988986322598066,
+      "selected_range_mm_kcal_mol": 15.207068245454074,
+      "selected_range_error_kcal_mol": 6.218081922856008,
+      "decision": "REFIT_REQUIRED"
+    },
+    {
+      "scan_id": "nitrate_rotor_C4_O5_N6_O7",
+      "torsion": "C4-O5-N6-O7",
+      "model": "OpenFF 2.2.1",
+      "selected_points_n": 4,
+      "rmse_kcal_mol": 4.665163347304885,
+      "mae_kcal_mol": 4.527578292417704,
+      "max_abs_error_kcal_mol": 5.259590038913302,
+      "spearman_rho": -0.39999999999999997,
+      "pearson_r": -0.9970402550895427,
+      "selected_range_qm_kcal_mol": 5.380855783936568,
+      "selected_range_mm_kcal_mol": 2.58419984795042,
+      "selected_range_error_kcal_mol": -2.7966559359861476,
+      "decision": "REFIT_REQUIRED"
+    },
+    {
+      "scan_id": "nitrate_rotor_C4_O5_N6_O7",
+      "torsion": "C4-O5-N6-O7",
+      "model": "GAFF 2.2.20",
+      "selected_points_n": 4,
+      "rmse_kcal_mol": 0.13481274275526267,
+      "mae_kcal_mol": 0.11097259134797621,
+      "max_abs_error_kcal_mol": 0.19597372212159225,
+      "spearman_rho": 1.0,
+      "pearson_r": 0.9998566940087866,
+      "selected_range_qm_kcal_mol": 5.380855783936568,
+      "selected_range_mm_kcal_mol": 5.57682950605816,
+      "selected_range_error_kcal_mol": 0.19597372212159225,
+      "decision": "PASS"
+    },
+    {
+      "scan_id": "hydroxyl_C1_C2_O3_H13",
+      "torsion": "C1-C2-O3-H13",
+      "model": "OpenFF 2.2.1",
+      "selected_points_n": 4,
+      "rmse_kcal_mol": 1.5791419078920612,
+      "mae_kcal_mol": 1.3620614210513342,
+      "max_abs_error_kcal_mol": 1.9694498814715526,
+      "spearman_rho": 1.0,
+      "pearson_r": 0.9625254041088216,
+      "selected_range_qm_kcal_mol": 2.7967131684999913,
+      "selected_range_mm_kcal_mol": 4.766163049971544,
+      "selected_range_error_kcal_mol": 1.9694498814715526,
+      "decision": "REFIT_REQUIRED"
+    },
+    {
+      "scan_id": "hydroxyl_C1_C2_O3_H13",
+      "torsion": "C1-C2-O3-H13",
+      "model": "GAFF 2.2.20",
+      "selected_points_n": 4,
+      "rmse_kcal_mol": 0.7153696583872272,
+      "mae_kcal_mol": 0.4630178589331011,
+      "max_abs_error_kcal_mol": 1.3889574982082542,
+      "spearman_rho": 1.0,
+      "pearson_r": 0.8927970213450428,
+      "selected_range_qm_kcal_mol": 2.7967131684999913,
+      "selected_range_mm_kcal_mol": 2.9555556229931166,
+      "selected_range_error_kcal_mol": 0.15884245449312528,
+      "decision": "PASS"
+    }
+  ],
+  "mean_absolute_dipole_magnitude_delta_D": 0.22240383941844583,
+  "mean_dipole_vector_angle_deg": 11.204868190434604,
+  "artifacts": {
+    "<HOST_PATH_REDACTED>/3NOP_relaxed_QM_MM_validation_long_v01.tsv": "151e0bb30025db98881ec8d5f0125b06f2f4072db7a599191db40403c8748f43",
+    "<HOST_PATH_REDACTED>/3NOP_relaxed_QM_MM_validation_metrics_v01.tsv": "1a38ac681c3e7176f9eed8f3b47a21f341dc7b140811e8751b74d10ea24fa9cf",
+    "<HOST_PATH_REDACTED>/3NOP_relaxed_QM_MM_parameter_decisions_v01.tsv": "687bbb30bede3e7711bc557f5a127f706f541c81e7d2550121f557252ef1fee5",
+    "<HOST_PATH_REDACTED>/3NOP_relaxed_QM_followup_QA_v01.tsv": "3f6aad909c3d40c56021c2c978c3754bffd105a92cb58db9393b84a820f6c7fa"
+  }
+}

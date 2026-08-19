@@ -1,0 +1,5 @@
+endpoint	analysis_set	number_of_animal_label_permutations	overall_effect_statistic	overall_exact_p	interaction_statistic	interaction_exact_p
+S3_total_MCR_RNA_DNA_activity_index	all_8_animals	70	0.7439558258333333	0.05714285714285714	0.574927134353544	0.6285714285714286
+S4_all_samples_RNA_DNA_double_log2_ratio	all_8_animals	70	0.8679655824999998	0.02857142857142857	0.45638968217979536	0.3142857142857143
+S5_all_samples_metaG_log2_MCRII_MCRI	all_8_animals	70	0.2930282524999998	0.17142857142857143	0.06673513491903223	0.4857142857142857
+S6_all_samples_metaT_log2_MCRII_MCRI	all_8_animals	70	1.160993835	0.02857142857142857	0.34519425337148923	0.4

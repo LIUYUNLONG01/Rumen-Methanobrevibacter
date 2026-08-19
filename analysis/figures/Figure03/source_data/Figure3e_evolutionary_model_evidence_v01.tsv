@@ -1,0 +1,8 @@
+evidence_id	observation	supports	strength
+background_families_polyphyletic	OG0000155, OG0000234 and OG0001650 linked copies are polyphyletic in their global family trees	LINEAGE_NATIVE_TRIPLE_PLUS_HYPA_RECRUITMENT	HIGH
+linked_HypA_monophyletic	OG0002535 linked copies form a restricted monophyletic family	DISTINCT_HYPA_DONOR_SEGMENT	HIGH
+upstream_interval_HypA_affinity	triple-HypA interval tree is closest to the HypA CDS tree	HYPA_CARRIED_UPSTREAM_FLANK	MODERATE_TO_HIGH
+downstream_interval_HypA_topology	HypA-mcrB interval and HypA CDS trees have normalized RF = 0	HYPA_CARRIED_DOWNSTREAM_FLANK	HIGH
+recipient_coding_histories	electron-transfer triple and mcrB retain strong McrAB affinity	LINEAGE_NATIVE_RECIPIENT_BACKGROUND	HIGH
+true_boundary_repeat	true outer boundaries show only 1-4 bp direct identity and no inverted repeat	NO_TARGET_SITE_DUPLICATION_EVIDENCE	HIGH
+mobility_markers	two peripheral DDE-transposase-like proteins occur in one locus, but none in the conserved core	NO_DIRECT_TRANSPOSASE_MECHANISM	MODERATE

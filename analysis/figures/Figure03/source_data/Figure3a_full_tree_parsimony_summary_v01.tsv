@@ -1,0 +1,9 @@
+metric	value
+all_species_tree_tips	146
+MCRII_positive_clusters	17
+linked_HypA_positive_clusters	8
+linked_HypA_negative_clusters	9
+full_tree_Fitch_minimum_changes	8
+full_tree_positive_islands	8
+positive_tip_MRCA_descendants	64
+one_gain_implied_losses	56

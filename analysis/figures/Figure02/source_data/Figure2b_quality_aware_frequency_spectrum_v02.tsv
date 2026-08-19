@@ -1,0 +1,17 @@
+cohort_id	unit_type	total_units	universe	prevalence_stratum	family_count	cohort_label	stratum_label	display_stratum	display_order	family_fraction
+R146_ALL_MEMBER_CLUSTER	ANI99/AF50 cluster	146	assigned_non_short_dominated	strict_core_100	0	All 146 ANI clusters	Strict core (100%)	>=90% prevalence	1	0.0
+R146_ALL_MEMBER_CLUSTER	ANI99/AF50 cluster	146	assigned_non_short_dominated	persistent_95_100	25	All 146 ANI clusters	Persistent (95-<100%)	>=90% prevalence	1	0.0036889479120554816
+R146_ALL_MEMBER_CLUSTER	ANI99/AF50 cluster	146	assigned_non_short_dominated	near_core_90_95	103	All 146 ANI clusters	Near core (90-<95%)	>=90% prevalence	1	0.015198465397668585
+R146_ALL_MEMBER_CLUSTER	ANI99/AF50 cluster	146	assigned_non_short_dominated	shell_15_90	1707	All 146 ANI clusters	Shell (15-<90%)	Shell (15-<90%)	2	0.2518813634351483
+R146_ALL_MEMBER_CLUSTER	ANI99/AF50 cluster	146	assigned_non_short_dominated	cloud_2_15	2180	All 146 ANI clusters	Cloud (2-<15%)	Cloud (2-<15%)	3	0.321676257931238
+R146_ALL_MEMBER_CLUSTER	ANI99/AF50 cluster	146	assigned_non_short_dominated	rare_non_singleton_lt2	1378	All 146 ANI clusters	Rare (>1 cluster, <2%)	Rare/singleton (<2%)	4	0.20333480891249817
+R146_ALL_MEMBER_CLUSTER	ANI99/AF50 cluster	146	assigned_non_short_dominated	singleton_one_unit	1384	All 146 ANI clusters	Singleton (1 cluster)	Rare/singleton (<2%)	4	0.20422015641139146
+R146_ALL_MEMBER_CLUSTER	ANI99/AF50 cluster	146	assigned_non_short_dominated	absent	0	All 146 ANI clusters	Not detected	Not detected	5	0.0
+R85_HQMQ_CLUSTER	ANI99/AF50 cluster with an HQ/MQ member	85	assigned_non_short_dominated	strict_core_100	28	85 HQ/MQ-supported ANI clusters	Strict core (100%)	>=90% prevalence	1	0.00413162166150214
+R85_HQMQ_CLUSTER	ANI99/AF50 cluster with an HQ/MQ member	85	assigned_non_short_dominated	persistent_95_100	365	85 HQ/MQ-supported ANI clusters	Persistent (95-<100%)	>=90% prevalence	1	0.05385863951601003
+R85_HQMQ_CLUSTER	ANI99/AF50 cluster with an HQ/MQ member	85	assigned_non_short_dominated	near_core_90_95	509	85 HQ/MQ-supported ANI clusters	Near core (90-<95%)	>=90% prevalence	1	0.07510697948944961
+R85_HQMQ_CLUSTER	ANI99/AF50 cluster with an HQ/MQ member	85	assigned_non_short_dominated	shell_15_90	1016	85 HQ/MQ-supported ANI clusters	Shell (15-<90%)	Shell (15-<90%)	2	0.1499188431459348
+R85_HQMQ_CLUSTER	ANI99/AF50 cluster with an HQ/MQ member	85	assigned_non_short_dominated	cloud_2_15	2539	85 HQ/MQ-supported ANI clusters	Cloud (2-<15%)	Cloud (2-<15%)	3	0.37464954994835475
+R85_HQMQ_CLUSTER	ANI99/AF50 cluster with an HQ/MQ member	85	assigned_non_short_dominated	rare_non_singleton_lt2	0	85 HQ/MQ-supported ANI clusters	Rare (>1 cluster, <2%)	Rare/singleton (<2%)	4	0.0
+R85_HQMQ_CLUSTER	ANI99/AF50 cluster with an HQ/MQ member	85	assigned_non_short_dominated	singleton_one_unit	2048	85 HQ/MQ-supported ANI clusters	Singleton (1 cluster)	Rare/singleton (<2%)	4	0.3021986129555851
+R85_HQMQ_CLUSTER	ANI99/AF50 cluster with an HQ/MQ member	85	assigned_non_short_dominated	absent	272	85 HQ/MQ-supported ANI clusters	Not detected	Not detected	5	0.04013575328316364

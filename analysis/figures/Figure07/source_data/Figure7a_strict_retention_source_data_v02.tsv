@@ -1,0 +1,13 @@
+receptor_id	display_label	pose_family	conformer_count	strict_consensus_count
+REP01	paired MCRI	hydroxyl_toward_Ni	4	0
+REP01	paired MCRI	nitrate_toward_Ni	4	0
+REP02	paired MCRII	hydroxyl_toward_Ni	4	0
+REP02	paired MCRII	nitrate_toward_Ni	4	2
+REP03	C452A MCRII	hydroxyl_toward_Ni	4	0
+REP03	C452A MCRII	nitrate_toward_Ni	4	1
+REP04	HAP0127 dual-background MCRII	hydroxyl_toward_Ni	4	3
+REP04	HAP0127 dual-background MCRII	nitrate_toward_Ni	4	2
+REP05	MCRI-only	hydroxyl_toward_Ni	4	0
+REP05	MCRI-only	nitrate_toward_Ni	4	2
+REP06	MCRII-only	hydroxyl_toward_Ni	4	3
+REP06	MCRII-only	nitrate_toward_Ni	4	1

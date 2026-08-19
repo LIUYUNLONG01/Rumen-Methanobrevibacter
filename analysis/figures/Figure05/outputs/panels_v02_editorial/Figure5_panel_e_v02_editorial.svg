@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="543.83814pt" height="161.8524pt" viewBox="0 0 543.83814 161.8524" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-18T21:53:17.392418</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 161.8524 
+L 543.83814 161.8524 
+L 543.83814 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 49.25817 138.396672 
+L 198.193572 138.396672 
+Q 205.615602 138.396672 205.615602 136.238832 
+L 205.615602 28.490688 
+Q 205.615602 26.332848 198.193572 26.332848 
+L 49.25817 26.332848 
+Q 41.83614 26.332848 41.83614 28.490688 
+L 41.83614 136.238832 
+Q 41.83614 138.396672 49.25817 138.396672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #ffffff; stroke: #bfc5ca; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 214.522038 138.396672 
+L 363.45744 138.396672 
+Q 370.87947 138.396672 370.87947 136.238832 
+L 370.87947 28.490688 
+Q 370.87947 26.332848 363.45744 26.332848 
+L 214.522038 26.332848 
+Q 207.100008 26.332848 207.100008 28.490688 
+L 207.100008 136.238832 
+Q 207.100008 138.396672 214.522038 138.396672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #ffffff; stroke: #bfc5ca; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 379.785906 138.396672 
+L 528.721308 138.396672 
+Q 536.143338 138.396672 536.143338 136.238832 
+L 536.143338 28.490688 
+Q 536.143338 26.332848 528.721308 26.332848 
+L 379.785906 26.332848 
+Q 372.363876 26.332848 372.363876 28.490688 
+L 372.363876 136.238832 
+Q 372.363876 138.396672 379.785906 138.396672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #ffffff; stroke: #bfc5ca; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 60.638616 64.7424 
+L 171.969066 64.7424 
+L 171.969066 60.42672 
+L 60.638616 60.42672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 60.638616 64.7424 
+L 171.969066 64.7424 
+L 171.969066 60.42672 
+L 60.638616 60.42672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #2f628f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 60.638616 82.00512 
+L 171.969066 82.00512 
+L 171.969066 77.68944 
+L 60.638616 77.68944 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 60.638616 82.00512 
+L 168.903506 82.00512 
+L 168.903506 77.68944 
+L 60.638616 77.68944 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #2f8f8a"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 60.638616 99.26784 
+L 171.969066 99.26784 
+L 171.969066 94.95216 
+L 60.638616 94.95216 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 60.638616 99.26784 
+L 171.969066 99.26784 
+L 171.969066 94.95216 
+L 60.638616 94.95216 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #d96c32"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 225.902484 64.7424 
+L 334.758924 64.7424 
+L 334.758924 60.42672 
+L 225.902484 60.42672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 225.902484 64.7424 
+L 334.758924 64.7424 
+L 334.758924 60.42672 
+L 225.902484 60.42672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #7950a0"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 225.902484 82.00512 
+L 334.758924 82.00512 
+L 334.758924 77.68944 
+L 225.902484 77.68944 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 225.902484 82.00512 
+L 225.902484 82.00512 
+L 225.902484 77.68944 
+L 225.902484 77.68944 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #aab0b5"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 225.902484 99.26784 
+L 334.758924 99.26784 
+L 334.758924 94.95216 
+L 225.902484 94.95216 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 225.902484 99.26784 
+L 225.902484 99.26784 
+L 225.902484 94.95216 
+L 225.902484 94.95216 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #aab0b5"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 225.902484 118.6884 
+L 334.758924 118.6884 
+L 334.758924 113.65344 
+L 225.902484 113.65344 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #eceff1"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 225.902484 118.6884 
+L 289.109449 118.6884 
+L 289.109449 113.65344 
+L 225.902484 113.65344 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #2f628f"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 289.109449 118.6884 
+L 334.758924 118.6884 
+L 334.758924 113.65344 
+L 289.109449 113.65344 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #d96c32"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 391.166352 64.7424 
+L 492.600762 64.7424 
+L 492.600762 60.42672 
+L 391.166352 60.42672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 391.166352 64.7424 
+L 489.328684 64.7424 
+L 489.328684 60.42672 
+L 391.166352 60.42672 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #7950a0"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 391.166352 81.717408 
+L 492.600762 81.717408 
+L 492.600762 77.401728 
+L 391.166352 77.401728 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 391.166352 81.717408 
+L 394.43843 81.717408 
+L 394.43843 77.401728 
+L 391.166352 77.401728 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #2f8f8a"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 391.166352 98.692416 
+L 492.600762 98.692416 
+L 492.600762 94.376736 
+L 391.166352 94.376736 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #e9ecee"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 391.166352 98.692416 
+L 391.166352 98.692416 
+L 391.166352 94.376736 
+L 391.166352 94.376736 
+z
+" clip-path="url(#p6ecc30f4e6)" style="fill: #aab0b5"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #111111" x="7.2" y="15.21675" transform="rotate(-0 7.2 15.21675)">e</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #151719" x="41.83614" y="14.899091" transform="rotate(-0 41.83614 14.899091)">Raw reads and competitive remapping validate the HAP0021 C452A allele</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 6.45px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="60.143814" y="40.587989" transform="rotate(-0 60.143814 40.587989)">Whole-contig support</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 6.45px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="225.407682" y="40.587989" transform="rotate(-0 225.407682 40.587989)">Allele and strand support</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 6.45px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="390.67155" y="40.666598" transform="rotate(-0 390.67155 40.666598)">Competitive specificity</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 5.65px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="60.638616" y="47.47968" transform="rotate(-0 60.638616 47.47968)">7,917 bp candidate contig</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 5.05px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="60.638616" y="57.925293" transform="rotate(-0 60.638616 57.925293)">Contig breadth &gt;=1x</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 5.15px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="185.823522" y="63.915915" transform="rotate(-0 185.823522 63.915915)">100.0%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 5.05px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="60.638616" y="75.188013" transform="rotate(-0 60.638616 75.188013)">Contig breadth &gt;=10x</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 5.15px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="185.823522" y="81.178635" transform="rotate(-0 185.823522 81.178635)">97.2%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 5.05px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="60.638616" y="92.450733" transform="rotate(-0 60.638616 92.450733)">McrA gene breadth &gt;=5x</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 5.15px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="185.823522" y="98.441355" transform="rotate(-0 185.823522 98.441355)">100.0%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 5.15px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="60.638616" y="115.092" transform="rotate(-0 60.638616 115.092)">Mean depth 43.7x; median 34x</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 5.05px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6d747a" x="60.638616" y="125.16192" transform="rotate(-0 60.638616 125.16192)">Focal codon depth 32/34/33x</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 5.1px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="225.902484" y="57.974535" transform="rotate(-0 225.902484 57.974535)">Variant AGC</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 5.25px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="348.61338" y="63.945458" transform="rotate(-0 348.61338 63.945458)">31</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 5.1px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="225.902484" y="75.237255" transform="rotate(-0 225.902484 75.237255)">Canonical ACA</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 5.25px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="348.61338" y="81.208178" transform="rotate(-0 348.61338 81.208178)">0</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 5.1px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="225.902484" y="92.499975" transform="rotate(-0 225.902484 92.499975)">Other codons</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 5.25px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="348.61338" y="98.470898" transform="rotate(-0 348.61338 98.470898)">0</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 5.05px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="225.902484" y="111.4956" transform="rotate(-0 225.902484 111.4956)">Orientation balance</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 4.95px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f628f" x="225.902484" y="125.16192" transform="rotate(-0 225.902484 125.16192)">Forward 18</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 4.95px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #d96c32" x="334.758924" y="125.16192" transform="rotate(-0 334.758924 125.16192)">Reverse 13</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 5.05px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="391.166352" y="57.925293" transform="rotate(-0 391.166352 57.925293)">Candidate-only</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 5.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="512.392842" y="63.932497" transform="rotate(-0 512.392842 63.932497)">30</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 5.05px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="391.166352" y="74.95948" transform="rotate(-0 391.166352 74.95948)">Unique best</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 5.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="512.392842" y="80.907505" transform="rotate(-0 512.392842 80.907505)">1</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 5.05px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="391.166352" y="91.934488" transform="rotate(-0 391.166352 91.934488)">Tied/competitor</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 5.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #22272b" x="512.392842" y="97.882513" transform="rotate(-0 512.392842 97.882513)">0</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 5.35px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #7950a0" x="391.166352" y="110.77632" transform="rotate(-0 391.166352 110.77632)">31/31 candidate-specific templates</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 4.95px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="391.166352" y="120.717496" transform="rotate(-0 391.166352 120.717496)">31-mer focal uniqueness</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 5.15px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #2f8f8a" x="512.392842" y="120.742657" transform="rotate(-0 512.392842 120.742657)">100%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 4.95px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #22272b" x="391.166352" y="130.068136" transform="rotate(-0 391.166352 130.068136)">51-mer focal uniqueness</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 5.15px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #2f8f8a" x="512.392842" y="130.093297" transform="rotate(-0 512.392842 130.093297)">100%</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 5.35px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6d747a" x="47.773764" y="148.491432" transform="rotate(-0 47.773764 148.491432)">Evidence supports the genomic AGC codon and its contig assignment; PTM state and catalytic effect remain untested.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6ecc30f4e6">
+   <rect x="41.83614" y="10.7964" width="494.802" height="143.856"/>
+  </clipPath>
+ </defs>
+</svg>

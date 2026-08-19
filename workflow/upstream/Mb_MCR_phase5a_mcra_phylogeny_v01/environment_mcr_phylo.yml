@@ -1,0 +1,13 @@
+name: mb_mcr_phylo
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas>=2.2
+  - biopython>=1.83
+  - mafft>=7.5
+  - clipkit>=2.12
+  - iqtree>=2.3
+  - seqkit>=2.8

@@ -1,0 +1,15 @@
+data_source	source_group	genomes	ANI99_clusters	strict_mcrA_genomes	strict_McrABG_genomes
+RGMC_40812	global_ruminant_gastrointestinal_MAG_catalog	126	81	75	69
+ruminant_gut_archaeome	PRJEB81441_GCA	129	52	55	52
+CRMC_host_rename	host_specific_MAG_cattle	111	49	53	50
+RUG2_PRJEB31266	rumen_MAG_catalog	29	17	21	20
+ruminant_gut_archaeome	direct_ENA_WGS_like	26	16	18	17
+CRMC_host_rename	host_specific_MAG_yak	7	7	0	0
+RMAG2809_Figshare	rumen_BGC_MAG_catalog	5	5	4	3
+CRMC_host_rename	host_specific_MAG_goat	5	4	3	2
+CRMC_host_rename	host_specific_MAG_buffalo	2	2	0	0
+RMAG5514_Figshare	goat_rumen_milk_fat_MAG_catalog	2	2	0	0
+JapaneseBlackCattle_Figshare	Japanese_Black_cattle_rumen_MAG	2	1	0	0
+CRMC_host_rename	host_specific_MAG_moose	1	1	0	0
+Hungate1000_JGI_reference	cultured_isolate_reference	1	1	1	1
+RMAG1200_PRJEB39057	Bos_indicus_feed_restricted_rumen_MAG	1	1	1	1

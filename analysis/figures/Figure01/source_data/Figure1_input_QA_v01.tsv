@@ -1,0 +1,16 @@
+metric	value
+source_genomes	1119
+target_genomes	447
+target_clusters	146
+species_tree_tips	146
+tree_table_tip_match	True
+MCR_state_count_sum	146
+quality_count_sum	146
+source_count_sum	146
+selected_tree_labels	5
+C452A_selected_labels	3
+mcrDG_fusion_selected_labels	2
+heterogeneous_clusters	35
+MCR_context_rep_changed	27
+genome_rep_misses_strict_McrA	18
+genome_rep_misses_strict_McrABG	19

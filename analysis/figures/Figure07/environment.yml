@@ -1,0 +1,9 @@
+name: figure7-static-accommodation-v02
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - matplotlib=3.11.1
+  - numpy
+  - pandas=3.0.5
+  - pillow=12.3.0

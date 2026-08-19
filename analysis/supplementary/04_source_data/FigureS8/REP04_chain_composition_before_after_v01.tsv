@@ -1,0 +1,7 @@
+chain	v01_residue_count	v02_candidate_residue_count	interpretation
+A	558	558	unchanged
+B	443	443	unchanged
+C	452	265	false McrD/spacer extension removed; retained McrG renumbered
+D	558	558	unchanged
+E	443	443	unchanged
+F	452	265	false McrD/spacer extension removed; retained McrG renumbered

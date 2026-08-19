@@ -1,0 +1,6 @@
+inference_level	reference_gate	Pitta_depth	article_use
+Broad MCRI/MCRII	PASS	24 all-sample pairs; 5 strict double-ratio pairs	Sensitivity analysis
+Strict broad MCRI/MCRII	PASS	5 animal-weeks; 3 animals	Not estimable
+Genomic-context states	No inferential class	Uneven	Detectability audit only
+Six receptor-linked states	0/6 inferential classes	Uneven; several 0/24 paired	No treatment model
+C452A allele	Not LOCO-testable	0/24 paired	Detection-limit audit only

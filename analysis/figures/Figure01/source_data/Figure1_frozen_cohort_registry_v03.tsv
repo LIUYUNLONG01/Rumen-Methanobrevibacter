@@ -1,0 +1,6 @@
+cohort	genome_count	primary_use
+R447_ALL_TARGET	447	complete target-genome audit and unified orthogroup inference
+R263_HQMQ	263	primary gene-frequency and MCR-state association analyses
+R146_CLUSTER_REP	146	one best-quality genome representative per ANI99/AF50 target cluster
+R78_CLUSTER_REP_HQMQ	78	strict core-genome sensitivity analysis
+R146_MCR_CONTEXT_REP	146	MCR-positive context-aware representative per target cluster

@@ -1,0 +1,25 @@
+representative_id	display_label	open_condition_count	probe_radius_A	condition_count	open_fraction
+REP01	paired MCRI	0	0.8	4	0.0
+REP02	paired MCRII	4	0.8	4	1.0
+REP03	C452A MCRII	4	0.8	4	1.0
+REP04	HAP0127 dual-background MCRII	4	0.8	4	1.0
+REP05	MCRI-only	4	0.8	4	1.0
+REP06	MCRII-only	4	0.8	4	1.0
+REP01	paired MCRI	0	1.0	4	0.0
+REP02	paired MCRII	4	1.0	4	1.0
+REP03	C452A MCRII	4	1.0	4	1.0
+REP04	HAP0127 dual-background MCRII	4	1.0	4	1.0
+REP05	MCRI-only	4	1.0	4	1.0
+REP06	MCRII-only	0	1.0	4	0.0
+REP01	paired MCRI	0	1.2	4	0.0
+REP02	paired MCRII	2	1.2	4	0.5
+REP03	C452A MCRII	0	1.2	4	0.0
+REP04	HAP0127 dual-background MCRII	4	1.2	4	1.0
+REP05	MCRI-only	0	1.2	4	0.0
+REP06	MCRII-only	0	1.2	4	0.0
+REP01	paired MCRI	0	1.4	4	0.0
+REP02	paired MCRII	0	1.4	4	0.0
+REP03	C452A MCRII	0	1.4	4	0.0
+REP04	HAP0127 dual-background MCRII	2	1.4	4	0.5
+REP05	MCRI-only	0	1.4	4	0.0
+REP06	MCRII-only	0	1.4	4	0.0

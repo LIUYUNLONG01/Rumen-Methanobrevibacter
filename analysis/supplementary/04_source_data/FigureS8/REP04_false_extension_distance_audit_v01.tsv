@@ -1,0 +1,7 @@
+source_selection	target_selection	minimum_heavy_atom_distance_A	source_atom	target_atom
+false_McrD_spacer_extension_C/F_1_187	site1_F430	40.266969466300786	F:ASN187:O	H:F43700:O7C
+false_McrD_spacer_extension_C/F_1_187	selected_3NOP	41.05157805736583	F:ASN187:O	_:UNL1:O3
+false_McrD_spacer_extension_C/F_1_187	F430_5A_protein_shell	35.77420369484135	F:ASN187:O	F:LEU307:N
+false_McrD_spacer_extension_C/F_1_187	McrA_chains	25.84188524469529	F:ASN160:O	D:LYS378:NZ
+false_McrD_spacer_extension_C/F_1_187	McrB_chains	4.099461671975981	F:TRP184:CZ2	E:GLU277:CG
+false_McrD_spacer_extension_C/F_1_187	retained_McrG_chains	1.3336749978911666	C:ASN187:C	C:MET188:N

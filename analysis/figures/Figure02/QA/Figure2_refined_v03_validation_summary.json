@@ -1,0 +1,12 @@
+{
+  "figure": "Figure2_pangenome_refined_v03",
+  "checks": 99,
+  "passed": 99,
+  "failed": 0,
+  "warnings": 0,
+  "status": "PASS",
+  "trim_size_mm": [
+    183.092,
+    136.878
+  ]
+}

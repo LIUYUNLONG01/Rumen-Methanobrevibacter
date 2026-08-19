@@ -1,0 +1,14 @@
+metric	value	unit
+McrA_haplotypes	69	haplotypes
+MCRI_like_haplotypes	49	haplotypes
+MCRII_like_haplotypes	14	haplotypes
+unresolved_haplotypes	6	haplotypes
+audited_PTM_parent_sites	6	sites
+fully_conserved_PTM_parent_sites	5	sites
+C452A_haplotypes	3	haplotypes
+MCRI_MCRII_fixed_differences	67	sites
+fixed_differences_within_5_alignment_columns_of_PTM	5	sites
+fixed_differences_within_10_alignment_columns_of_PTM	11	sites
+fixed_differences_mapped_to_1MRO	66	sites
+main_heatmap_sites	17	sites
+selected_representative_complexes	6	complexes

@@ -1,0 +1,18 @@
+alignment_column	site_type	display_label	site_code	modification	PDB_auth_position	nearest_PTM_site	distance_to_nearest_PTM_alignment_columns	MCRI_signature_aa	MCRII_signature_aa	expected_parent_aa	within_5_columns_of_PTM	within_10_columns_of_PTM	mapped_to_1MRO	reference_sequence_aa	reference_matches_MCRI_consensus	main_heatmap_include	site_order
+258	FIXED_DIFF_NEAR_PTM	T248I			248	MHS257	9	T	I		False	True	True	T	True	True	1
+259	FIXED_DIFF_NEAR_PTM	G249A			249	MHS257	8	G	A		False	True	True	G	True	True	2
+262	FIXED_DIFF_NEAR_PTM	A252S			252	MHS257	5	A	S		True	True	True	A	True	True	3
+265	FIXED_DIFF_NEAR_PTM	S255A			255	MHS257	2	S	A		True	True	True	A	False	True	4
+267	PTM_PARENT	MHS257	MHS257	1-N-methylhistidine	257	MHS257	0	H	H	H	True	True	True	H	True	True	5
+269	FIXED_DIFF_NEAR_PTM	E259D			259	MHS257	2	E	D		True	True	True	E	True	True	6
+274	FIXED_DIFF_NEAR_PTM	G264A			264	MHS257	7	G	A		False	True	True	G	True	True	7
+281	PTM_PARENT	AGM271	AGM271	5-(S)-methylarginine	271	AGM271	0	R	R	R	True	True	True	R	True	True	8
+284	FIXED_DIFF_NEAR_PTM	A274G			274	AGM271	3	A	G		True	True	True	G	False	True	9
+407	FIXED_DIFF_NEAR_PTM	A390T			390	MGN400	10	A	T		False	True	True	A	True	True	10
+417	PTM_PARENT	MGN400	MGN400	2-(S)-methylglutamine	400	MGN400	0	Q	Q	Q	True	True	True	Q	True	True	11
+462	PTM_PARENT	GL3_445	GL3_445	thioglycine	445	GL3_445	0	G	G	G	True	True	True	G	True	True	12
+467	PTM_PARENT	DYA450	DYA450	didehydroaspartate	450	DYA450	0	D	D	D	True	True	True	D	True	True	13
+469	PTM_PARENT	SMC452	SMC452	S-methylcysteine	452	SMC452	0	C	C	C	True	True	True	C	True	True	14
+474	FIXED_DIFF_NEAR_PTM	V457S			457	SMC452	5	V	S		True	True	True	V	True	True	15
+475	FIXED_DIFF_NEAR_PTM	F458L			458	SMC452	6	F	L		False	True	True	F	True	True	16
+479	FIXED_DIFF_NEAR_PTM	N462S			462	SMC452	10	N	S		False	True	True	G	False	True	17

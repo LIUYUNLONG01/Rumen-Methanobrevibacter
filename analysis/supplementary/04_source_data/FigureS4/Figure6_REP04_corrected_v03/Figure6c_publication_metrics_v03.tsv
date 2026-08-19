@@ -1,0 +1,7 @@
+representative_id	display_label	consensus_bottleneck_median_A	consensus_bottleneck_min_A	consensus_bottleneck_max_A	vdw_plus0_10A_median_bottleneck_A	vdw_minus0_10A_median_bottleneck_A	conditions_open_at_probe1_0A	median_connected_volume_probe1_0A_A3	median_rank	minimum_rank	maximum_rank	left_censored_below_0_40A	bottleneck_display	bottleneck_reporting_note	access_class
+REP01	paired MCRI	0.0	0.0	0.0	0.0	0.1	0	0.0	6.0	6.0	6.0	True	<0.40	No connected path detected at any tested probe radius (0.40-1.60 A); left-censored.	closed_in_all_conditions_at_1.0A
+REP02	paired MCRII	1.2	1.15	1.25	1.1	1.3	4	113.53125	2.25	2.0	2.5	False	1.20	Measured across four grid/target conditions.	open_in_all_conditions_at_1.0A
+REP03	C452A MCRII	1.15	1.15	1.15	1.0499999999999998	1.25	4	125.484375	3.0	2.5	3.5	False	1.15	Measured across four grid/target conditions.	open_in_all_conditions_at_1.0A
+REP04	HAP0127 dual-background MCRII	1.375	1.35	1.4	1.275	1.475	4	136.015625	1.0	1.0	1.0	False	1.38	Measured across four grid/target conditions.	open_in_all_conditions_at_1.0A
+REP05	MCRI-only	1.1	1.05	1.15	1.0	1.2	4	105.6796875	3.75	3.5	4.0	False	1.10	Measured across four grid/target conditions.	open_in_all_conditions_at_1.0A
+REP06	MCRII-only	0.825	0.8	0.85	0.7250000000000001	0.925	0	0.0	5.0	5.0	5.0	False	0.82	Measured across four grid/target conditions.	closed_in_all_conditions_at_1.0A

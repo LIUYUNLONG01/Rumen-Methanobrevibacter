@@ -1,0 +1,13 @@
+endpoint	week	treatment_minus_control	standard_error	CI95_low	CI95_high	asymptotic_p	model	analysis_set
+S3_total_MCR_RNA_DNA_activity_index	4	-0.30230596	0.75216184	-1.77654316	1.17193124	0.68774576	OLS_cluster_robust_fallback	all_samples_sensitivity
+S3_total_MCR_RNA_DNA_activity_index	8	-0.58905131	0.68526508	-1.93217088	0.75406825	0.39001163	OLS_cluster_robust_fallback	all_samples_sensitivity
+S3_total_MCR_RNA_DNA_activity_index	12	-1.3405102	0.52380224	-2.3671626	-0.31385781	0.010491596	OLS_cluster_robust_fallback	all_samples_sensitivity
+S4_all_samples_RNA_DNA_double_log2_ratio	4	-1.37821198	0.44573006	-2.25184291	-0.50458105	0.0019879088	OLS_cluster_robust_fallback	all_samples_sensitivity
+S4_all_samples_RNA_DNA_double_log2_ratio	8	-0.79431222	0.37996868	-1.53905084	-0.0495736	0.036575816	OLS_cluster_robust_fallback	all_samples_sensitivity
+S4_all_samples_RNA_DNA_double_log2_ratio	12	-0.43137255	0.40246301	-1.22020005	0.35745496	0.28379571	OLS_cluster_robust_fallback	all_samples_sensitivity
+S5_all_samples_metaG_log2_MCRII_MCRI	4	-0.26249927	0.26136008	-0.77476503	0.24976648	0.31520574	OLS_cluster_robust_fallback	all_samples_sensitivity
+S5_all_samples_metaG_log2_MCRII_MCRI	8	-0.1275483	0.20101659	-0.52154081	0.26644421	0.52574393	OLS_cluster_robust_fallback	all_samples_sensitivity
+S5_all_samples_metaG_log2_MCRII_MCRI	12	-0.48903718	0.29091156	-1.05922384	0.08114947	0.092752995	OLS_cluster_robust_fallback	all_samples_sensitivity
+S6_all_samples_metaT_log2_MCRII_MCRI	4	-1.64071125	0.41875453	-2.46147012	-0.81995238	8.925928e-05	OLS_cluster_robust_fallback	all_samples_sensitivity
+S6_all_samples_metaT_log2_MCRII_MCRI	8	-0.92186052	0.42722128	-1.75921423	-0.08450681	0.030942941	OLS_cluster_robust_fallback	all_samples_sensitivity
+S6_all_samples_metaT_log2_MCRII_MCRI	12	-0.92040973	0.44210017	-1.78692606	-0.0538934	0.037351317	OLS_cluster_robust_fallback	all_samples_sensitivity

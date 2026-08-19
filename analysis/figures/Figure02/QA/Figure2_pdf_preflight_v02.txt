@@ -1,0 +1,6 @@
+PDF: Figure2_pangenome_integration_v02.pdf
+Pages: 1
+Encrypted: False
+Openable (PyMuPDF): True
+Likely scanned: False
+XFA present: False

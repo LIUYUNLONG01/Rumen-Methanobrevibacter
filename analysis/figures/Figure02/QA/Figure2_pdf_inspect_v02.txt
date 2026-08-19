@@ -1,0 +1,20 @@
+PDF: Figure2_pangenome_integration_v02.pdf
+Pages: 1
+Encrypted: False
+Page sizes (pt, rounded):
+  - 519 x 482 (1 page(s))
+Metadata:
+  /CreationDate: D:20260731025610Z
+  /Creator: Matplotlib v3.10.8, https://matplotlib.org
+  /Producer: Matplotlib pdf backend v3.10.8
+Outline items: 0
+Form fields: 0
+Attachments: 0
+Annotations: 0
+
+Fonts (pdffonts, first 25 lines):
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     18  0
+ENXENQ+Arimo-Bold                    CID TrueType      Identity-H       yes yes yes     25  0
+ENXENQ+Arimo                         CID TrueType      Identity-H       yes yes yes     32  0

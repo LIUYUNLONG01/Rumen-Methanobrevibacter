@@ -1,0 +1,8 @@
+metric	value
+canonical_proteins	382.0
+linked_proteins	16.0
+linked_haplotypes	7.0
+linked_genomes_with_paired_canonical_copy	16.0
+linked_clade_SH_aLRT	100.0
+linked_clade_UFBoot	100.0
+median_same_genome_sequence_identity	0.43336342801583444

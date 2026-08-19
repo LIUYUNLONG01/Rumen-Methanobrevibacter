@@ -1,0 +1,125 @@
+section	parameter	frozen_value	unit_or_rule	status
+Study design	Genome-level independent unit	ANI99/AF50 cluster	unless explicitly genome-level	FROZEN
+Study design	MD independent unit	trajectory	frames are repeated measures	FROZEN
+Study design	Pitta biological replicate	animal	8 animals	FROZEN
+Genome collection	Source candidates	1119	genomes	FROZEN
+Genome collection	Public source groups	10	catalogues/groups	FROZEN
+Genome collection	Ruminant gut archaeome	693	genomes	FROZEN
+Genome collection	RGMC	126	genomes	FROZEN
+Genome collection	RUG2	126	genomes	FROZEN
+Genome collection	CRMC	126	genomes	FROZEN
+Genome quality	CheckM2	1.1.0	software version	FROZEN
+Genome quality	HQ	completeness >=90; contamination <=5	percent	FROZEN
+Genome quality	MQ	completeness >=70; contamination <=10; not HQ	percent	FROZEN
+Genome quality	HQ/MQ/below counts	215/524/380	genomes	FROZEN
+Taxonomy	GTDB-Tk	2.7.2	GTDB R232	FROZEN
+Taxonomy	Target genomes	447	Methanobrevibacter sensu lato	FROZEN
+Dereplication	skani	0.3.2	software version	FROZEN
+Dereplication	Cluster threshold	ANI >=99; AF >=50	percent	FROZEN
+Dereplication	All-candidate clusters	398	clusters	FROZEN
+Dereplication	Representatives changed after QC	56	14.1% of 398	FROZEN
+Dereplication	Target clusters	146	clusters	FROZEN
+Gene prediction	Prodigal	2.6.3	-p meta -g 11	FROZEN
+MCR search	HMMER	3.4	official KOfam profile thresholds	FROZEN
+MCR search	KOfam profiles	K00399/K00401/K00402/K03421/K03422	McrA/B/G/C/D	FROZEN
+MCR search	KOfam download	2026-07-15	date	FROZEN
+MCR loci	Maximum same-contig span	25	kb	FROZEN
+McrA phylogeny	Alignment	MAFFT --localpair --maxiterate 1000	command	FROZEN
+McrA phylogeny	Trimming	ClipKIT smart-gap	mode	FROZEN
+McrA phylogeny	Support	1000 UFBoot; 1000 SH-aLRT; BNNI	replicates	FROZEN
+McrA phylogeny	Trimmed length/model	569; LG+I+G4	aa; model	FROZEN
+McrABG phylogeny	Strict loci	464	strand-corrected loci	FROZEN
+McrABG phylogeny	Exact locus haplotypes	170	haplotypes	FROZEN
+McrABG phylogeny	Concatenated length	1302	aa	FROZEN
+McrABG phylogeny	Model workflow	MFP+MERGE; 1000 UFBoot; 1000 SH-aLRT; BNNI	partitioned	FROZEN
+Pangenome	OrthoFinder	2.5.5	software version	FROZEN
+Pangenome	Complete family universe	17673	families	FROZEN
+Pangenome	Primary family universe	6777	assigned non-short-dominated families	FROZEN
+Pangenome	Short-protein threshold	<50	aa	FROZEN
+Pangenome	Cluster permutations	500	per universe/cohort	FROZEN
+Pangenome	Quality-supported cohorts	85 clusters; 263 genomes	HQ/MQ	FROZEN
+Persistent families	Tier A	observed >=95% in both HQ/MQ cohorts	rule	FROZEN
+Persistent families	Tier B	adjusted >=95% and observed >=90% in both HQ/MQ cohorts	preferred rule	FROZEN
+Persistent families	Tier C	adjusted cluster prevalence >=95%	sensitivity rule	FROZEN
+Persistent families	Stable single-copy	one copy in >=95% positive units in both HQ/MQ cohorts	rule	FROZEN
+MCRII association	Formal groups	17 MCRII-positive vs 59 MCRI-only	clusters	FROZEN
+MCRII association	Tier 1	Fisher + phylo-PC bootstrap q<0.10 + nearest-neighbour support	rule	FROZEN
+MCRII linkage	Window	20	kb around locus	FROZEN
+Linked HypA	MCRII clusters	17	8 linked; 9 unlinked	FROZEN
+Linked HypA	Complete loci	15	architecture analysis	FROZEN
+Linked HypA	Linked haplotypes	7	haplotypes	FROZEN
+Linked HypA	Mosaic concatenation	8142	bp	FROZEN
+Linked HypA	Sliding windows	300 bp window; 50 bp step; 157 windows	parameters	FROZEN
+HypA structure	ColabFold	1.6.2	5 models; 3 recycles	FROZEN
+HypA structure	Model universe	8 canonical + 7 linked	15 rank-1 models	FROZEN
+HypA structure	Robust core	4.0 A cutoff; minimum 20 CA pairs	rule	FROZEN
+HypA structure	SASA	Shrake-Rupley; 1.4 A probe; 100 points	parameters	FROZEN
+HypA structure	Genome-paired SASA	n=8	exact paired Wilcoxon; exploratory	FROZEN
+McrA PTM	Parent positions	257/271/400/445/450/452	1MRO-equivalent	FROZEN
+McrA PTM	Target haplotypes	69	McrA haplotypes	FROZEN
+C452A validation	Focal haplotype/run	HAP0021 / ERR3525315	public paired reads	FROZEN
+C452A validation	Aligner	minimap2 2.28 -ax sr	not BWA	CORRECTED
+C452A validation	Filtering	-F 3844; MAPQ >=20; identity >=0.95; base Q >=20	rules	FROZEN
+C452A validation	Candidate contig	7917	bp	FROZEN
+C452A validation	Competition panel	205 unique references from 242 source contigs	McrA-containing	FROZEN
+C452A validation	Competitive mapping	-ax sr -N 100 -p 0.20 --secondary=yes	minimap2	FROZEN
+MCR receptors	Registered identities	REP01 paired MCRI; REP02 paired MCRII; REP03 C452A MCRII; REP04 HAP0127 dual-background MCRII; REP05 MCRI-only; REP06 MCRII-only	6 backgrounds	CORRECTED
+MCR modelling	AlphaFold model	alphafold2_multimer_v3	paired+unpaired MSA	FROZEN
+MCR modelling	Prediction settings	5 models; 6 recycles; no relaxation; multimer rank	settings	FROZEN
+MCR modelling	Working QA	pTM >=0.70; ipTM >=0.65; pLDDT >=75; inter-chain PAE <=15 A	project thresholds	FROZEN
+MCR assembly	Template	PDB 1MRO	A2B2G2; two F430	FROZEN
+MCR assembly	Assembly QA	fit RMSD <=5 A; >=700 CA pairs/half; no CA clash <2.5 A	rules	FROZEN
+REP04 correction	McrG chain length	265	aa after removal of false residues 1-187	CORRECTED
+Static channel	Grid	40 A cube; 0.50 and 0.25 A spacing	4-condition design with two targets	FROZEN
+Static channel	Probe radii	0.40-1.60 in 0.05 steps	A	FROZEN
+Static channel	Target sphere	1.0	A	FROZEN
+Static channel	Connectivity	26-neighbour to boundary	rule	FROZEN
+Static channel	Local volume radius	12	A from Ni	FROZEN
+Static channel	vdW sensitivity	+/-0.10	A	FROZEN
+Local refinement	Meeko	0.7.1	Gasteiger charges	FROZEN
+Local refinement	Vina	1.2.7	Vina and Vinardo	FROZEN
+Local refinement	Grid	18 x 18 x 18; spacing 0.375	A	FROZEN
+Local refinement	Grid centre	34.400, 36.399, -58.175	A	FROZEN
+Local refinement	Optimization	BFGS <=200 steps; 1 CPU; seed 83101	no global search	FROZEN
+Local refinement	Design	6 x 2 contexts x 2 scores x 2 poses x 4 conformers	192 runs	FROZEN
+Local refinement	Strict geometry	F430 clash >=1.8 A; O-Ni 1.8-4.0 A; pose RMSD <=2 A; score agreement <=2 A	rules	FROZEN
+MD	Design	6 receptors x 2 poses x 3 seeds	36 x 100 ns; 3.60 microseconds	FROZEN_CHECKPOINT
+MD	OpenMM	8.4.0.dev-4768436	CUDA mixed production	FROZEN
+MD	Protein/F430	CHARMM36m July 2024	CHARMM TIP3P water/ions	FROZEN
+MD	3-NOP	GAFF 2.2.20; AmberTools 24.8 AM1-BCC	QM torsion correction	FROZEN
+MD	QM scan	12 points; 30-degree interval	B3LYP-D3(BJ)/def2-SVP opt; def2-TZVP SP	FROZEN
+MD	Box/ions	>=1.0 nm padding; 0.15 M	periodic box	FROZEN
+MD	Nonbonded	PME; 1.0 nm cutoff; tolerance 5e-4	constraints to H; rigid water	FROZEN
+MD	Integrator	Langevin-middle; 310 K; 1 ps-1	1 fs equilibration; 2 fs production	FROZEN
+MD	Barostat	1 atm; every 25 steps	Monte Carlo	FROZEN
+MD	Minimization	50 kJ mol-1 nm-1; <=5000 iterations	criterion	FROZEN
+MD	Heating	50/100/150/200/250/310 K; 10 ps each	1000 kJ mol-1 nm-2 initial restraint	FROZEN
+MD	NPT release	250/100/25/0; 25 ps each	kJ mol-1 nm-2	FROZEN
+MD	Outputs	10 ps metrics; 50 ps solute; 1 ns full; 100 ps checkpoint	intervals	FROZEN
+MD	DCD audit	3600 chunks; 72000 frames	whole/unwrapped/aligned	FROZEN
+MD	Primary window	20-100	10-100 and 30-100 ns sensitivities	FROZEN
+MD	Pose retention	ligand RMSD <=4 A and target O-Ni <=5 A	primary state	FROZEN
+MD	Pre-reactive label	target O-Ni <=4	A; geometric label only	FROZEN
+MD	Pose loss	>=1 ns continuous primary-state failure	initialized-pose survival	FROZEN
+MD	Contact	4 A	5 A sensitivity	FROZEN
+MD	F430 integrity	all 8 Ni-N in 1.75-2.35 A with occupancy >=0.99	per trajectory	FROZEN
+MD	Within convergence	block differences <=0.75 A RMSD/O-Ni and <=0.20 occupancy	60-80 vs 80-100 ns	FROZEN
+MD	Between convergence	replicate ranges <=2 A RMSD/O-Ni and <=0.35 occupancy	final half	FROZEN
+MD	Permutation tests	99999	Freedman-Lane; BH by family	FROZEN
+MD	100-ns decision	0/12 cells passed complete gate	EXTEND_ALL_36_TO_200_NS	FROZEN_CHECKPOINT
+Pitta	Project	PRJNA666417	public secondary analysis	FROZEN
+Pitta	Design	8 animals; 4 control; 4 3-NOP; weeks 4/8/12	24 matched metaG/metaT pairs	FROZEN
+Pitta	Dose	60	mg kg-1 dry matter	VERIFY_ORIGINAL_CITATION
+Pitta	Broad reference	464 strand-corrected McrABG loci	linked to 146 clusters	FROZEN
+Pitta	Marker length	23	class-specific k-mers	FROZEN
+Pitta	Base quality	Phred >=20	marker-contributing bases	FROZEN
+Pitta	Assignment	leading class >=1 distinct hit and margin >=1	paired read	FROZEN
+Pitta	Normalization	per million observed read pairs	counts	FROZEN
+Pitta	Strict quantification	>=20 assigned pairs and best-locus breadth >=0.50	per class	FROZEN
+Pitta	Pseudocount	0.5	read pair	FROZEN
+Pitta	Estimability	>=16 animal-week cells and >=6 animals	rule	FROZEN
+Pitta	Model	treatment + categorical week + interaction	animal-cluster-robust OLS fallback	FROZEN
+Pitta	Exact labels	70	all 4-of-8 treatment allocations	FROZEN
+Pitta	Fine-state gate	LOCO + precision + recall + decoy specificity + depth + replication	all required	FROZEN
+Pitta	Fine-state models	0	no six-receptor/C452A model passed	FROZEN
+

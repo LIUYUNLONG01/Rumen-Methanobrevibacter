@@ -1,0 +1,35 @@
+{
+  "title": "Genome-resolved Methanobrevibacter cohort for MCR population-genomic and structural analyses",
+  "description": "A GTDB-confirmed cohort of 447 rumen and foregut Methanobrevibacter sensu lato genomes, including the nested set of 146 ANI99/AF50 cluster representatives used for population-genomic, MCR-state and structural analyses. The deposit includes sanitized metadata, representative membership, analysis tables and cryptographic checksums. Sequence redistribution is conditional on the accompanying source-rights audit.",
+  "item_type": "dataset",
+  "keywords": [
+    "Methanobrevibacter",
+    "rumen microbiome",
+    "methyl-coenzyme M reductase",
+    "MCR",
+    "methanogenesis",
+    "population genomics",
+    "3-nitrooxypropanol",
+    "3-NOP"
+  ],
+  "categories": [
+    "Microbiology",
+    "Genomics",
+    "Bioinformatics"
+  ],
+  "authors": [
+    {
+      "name": "TODO",
+      "orcid": "0000-0000-0000-0000",
+      "affiliation": "TODO"
+    }
+  ],
+  "licence": "SELECT_AFTER_RIGHTS_REVIEW",
+  "related_materials": {
+    "article_doi": "TODO",
+    "github_url": "https://github.com/TODO/TODO",
+    "code_archive_doi": "TODO"
+  },
+  "reserved_doi": "10.6084/m9.figshare.TODO",
+  "version": "1.0.0"
+}

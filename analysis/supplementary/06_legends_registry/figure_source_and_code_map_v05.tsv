@@ -1,0 +1,11 @@
+figure	primary_source_data	primary_render_code	correction_or_QA_dependency
+S1	04_source_data/FigureS1_S2	05_code/provenance/301_render_Figure2_supp_pangenome_robustness_v01.py	Pangenome permutation and QC strata source tables
+S2	04_source_data/FigureS1_S2	05_code/render_S2_MCRII_diagnostics_v05.py	Corrected Dual-background display label; legacy machine ID retained in source table
+S3	04_source_data/FigureS3	05_code/assemble_supplementary_figures_v05.py; 05_code/render_corrected_REP04_complex_v05.pml	Corrected REP04 six-chain PDB and false-extension distance audit
+S4	04_source_data/FigureS4/Figure6_REP04_corrected_v03	05_code/provenance/31_assemble_Figure6_REP04_corrected_v03.py	Correction-aware static-channel revalidation
+S5	04_source_data/FigureS5_S7/tsv; 04_source_data/FigureS5_S7/REP04_static_refinement_results	05_code/provenance/make_publication_figures_v02.py; 05_code/provenance/29_revalidate_REP04_static_refinement_v01.py	Corrected REP04 reproduces 5/8 strict and 7/8 geometry calls
+S6	04_source_data/FigureS5_S7/tsv	05_code/provenance/render_cofactor_refinement_structures_v02.py; 05_code/assemble_supplementary_figures_v05.py	REP04 label corrected; remote truncation does not alter registered local site
+S7	04_source_data/FigureS5_S7/tsv	05_code/provenance/map_pocket_residue_differences_v02.py	Residue homology and diagnostic-only REP01 boundary
+S8	04_source_data/FigureS8	05_code/assemble_supplementary_figures_v05.py	Translation-table, chain-length, proximity and release-state QA
+S9	04_source_data/FigureS9_S10/source_data	05_code/provenance/render_figure9_and_extended_data.py	Frozen broad-reference gates, strict estimability and exact-label tests
+S10	04_source_data/FigureS9_S10/source_data	05_code/provenance/render_figure9_and_extended_data.py	Fine-state LOCO/depth/detectability resolution ledger

@@ -1,0 +1,54 @@
+check	observed	expected	status
+representative_count	6	6	PASS
+representative_order_membership	['REP01', 'REP02', 'REP03', 'REP04', 'REP05', 'REP06']	['REP01', 'REP02', 'REP03', 'REP04', 'REP05', 'REP06']	PASS
+metrics::REP01	(0.0, 0.0, 0.0, 0)	(0.0, 0.0, 0.0, 0)	PASS
+metrics::REP02	(1.2, 1.15, 1.25, 4)	(1.2, 1.15, 1.25, 4)	PASS
+metrics::REP03	(1.15, 1.15, 1.15, 4)	(1.15, 1.15, 1.15, 4)	PASS
+metrics::REP04	(1.375, 1.35, 1.4, 4)	(1.375, 1.35, 1.4, 4)	PASS
+metrics::REP05	(1.1, 1.05, 1.15, 4)	(1.1, 1.05, 1.15, 4)	PASS
+metrics::REP06	(0.825, 0.8, 0.85, 0)	(0.825, 0.8, 0.85, 0)	PASS
+connectivity::REP04	[4, 4, 4, 2]	[4, 4, 4, 2]	PASS
+connectivity::REP02	[4, 4, 2, 0]	[4, 4, 2, 0]	PASS
+connectivity::REP03	[4, 4, 0, 0]	[4, 4, 0, 0]	PASS
+connectivity::REP05	[4, 4, 0, 0]	[4, 4, 0, 0]	PASS
+connectivity::REP06	[4, 0, 0, 0]	[4, 0, 0, 0]	PASS
+connectivity::REP01	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS
+REP04_revalidation_failures	0	0	PASS
+REP04::corrected_bottleneck_median_A	1.375	1.375	PASS
+REP04::corrected_bottleneck_range_A	1.35-1.40	1.35-1.40	PASS
+REP04::corrected_open_at_probe_1p0_all_conditions	4	4	PASS
+REP04::corrected_McrG_gate_labels	120,123	120,123	PASS
+render_dimensions::REP01	2200x2050	2200x2050	PASS
+active_site_crop_nonblank::REP01	47.012	>10	PASS
+active_site_locator::REP01	mode=fixed_aligned_view_fallback; center=(1056.0,1025.0); gold_pixels=88	gold-pixel median or frozen aligned-view fallback	PASS
+render_dimensions::REP02	2200x2050	2200x2050	PASS
+active_site_crop_nonblank::REP02	51.685	>10	PASS
+active_site_locator::REP02	mode=gold_pixel_median; center=(1105.0,1010.0); gold_pixels=20483	gold-pixel median or frozen aligned-view fallback	PASS
+render_dimensions::REP03	2200x2050	2200x2050	PASS
+active_site_crop_nonblank::REP03	51.618	>10	PASS
+active_site_locator::REP03	mode=gold_pixel_median; center=(1113.0,1003.0); gold_pixels=18995	gold-pixel median or frozen aligned-view fallback	PASS
+render_dimensions::REP04	2200x2050	2200x2050	PASS
+active_site_crop_nonblank::REP04	51.682	>10	PASS
+active_site_locator::REP04	mode=gold_pixel_median; center=(1118.0,1037.0); gold_pixels=19849	gold-pixel median or frozen aligned-view fallback	PASS
+render_dimensions::REP05	2200x2050	2200x2050	PASS
+active_site_crop_nonblank::REP05	48.359	>10	PASS
+active_site_locator::REP05	mode=gold_pixel_median; center=(1104.0,1035.0); gold_pixels=20595	gold-pixel median or frozen aligned-view fallback	PASS
+render_dimensions::REP06	2200x2050	2200x2050	PASS
+active_site_crop_nonblank::REP06	54.393	>10	PASS
+active_site_locator::REP06	mode=gold_pixel_median; center=(1112.0,1022.0); gold_pixels=15893	gold-pixel median or frozen aligned-view fallback	PASS
+legacy_fusion_label_absent_from_active_sources	False	False	PASS
+output::Figure6_MCR_pocket_channel_states_v04_editorial.pdf	5775588	>1000 bytes	PASS
+output::Figure6_MCR_pocket_channel_states_v04_editorial.svg	8364086	>1000 bytes	PASS
+output::Figure6_MCR_pocket_channel_states_v04_editorial.png	6638203	>1000 bytes	PASS
+output::Figure6_panel_a_v04_editorial.pdf	6608633	>1000 bytes	PASS
+output::Figure6_panel_a_v04_editorial.svg	9553826	>1000 bytes	PASS
+output::Figure6_panel_a_v04_editorial.png	7122779	>1000 bytes	PASS
+output::Figure6_panel_b_v04_editorial.pdf	43040	>1000 bytes	PASS
+output::Figure6_panel_b_v04_editorial.svg	19472	>1000 bytes	PASS
+output::Figure6_panel_b_v04_editorial.png	193247	>1000 bytes	PASS
+output::Figure6_panel_c_v04_editorial.pdf	40479	>1000 bytes	PASS
+output::Figure6_panel_c_v04_editorial.svg	31914	>1000 bytes	PASS
+output::Figure6_panel_c_v04_editorial.png	159450	>1000 bytes	PASS
+main_preview	1113710	>1000 bytes	PASS
+main_png_dimensions	4320x3870	4320x3870	PASS
+main_png_nonblank	41.587	>10	PASS

@@ -1,0 +1,24 @@
+name: mb-mcr-figures
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - statsmodels
+  - matplotlib=3.10.9
+  - pillow=12.3.0
+  - biopython
+  - gemmi
+  - pymupdf
+  - pypdf
+  - pyyaml
+  - python-docx
+  - r-base=4.4
+  - r-data.table
+  - r-ggplot2
+  - r-patchwork
+  - r-scales
+  - r-svglite
+  - r-ragg

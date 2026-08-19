@@ -1,0 +1,16 @@
+{
+  "schema_version": "figshare-genome-release-audit-v01",
+  "generated_utc": "2026-08-18T13:54:31.083269+00:00",
+  "decision": "PASS",
+  "all_genomes": 447,
+  "ani99_af50_representatives": 146,
+  "missing_genomes": 0,
+  "broken_symlinks": 0,
+  "absolute_path_hits_in_public_tables": 0,
+  "sequence_archives_built": true,
+  "archive_files": [
+    "archives_REVIEW_RIGHTS_BEFORE_PUBLICATION/Methanobrevibacter_all447_v01.tar.gz",
+    "archives_REVIEW_RIGHTS_BEFORE_PUBLICATION/Methanobrevibacter_ANI99_reps146_v01.tar.gz"
+  ],
+  "rights_boundary": "Sequence archives are technical candidates only until every source resource has passed redistribution and attribution review."
+}

@@ -1,0 +1,25 @@
+check	observed	expected	status
+formal_retention_totals	[0, 2, 1, 5, 2, 4]	[0, 2, 1, 5, 2, 4]	PASS
+all_source_data_checks_pass	True	True	PASS
+main_output_count	4	4	PASS
+main_png_dimensions	[4320, 5610]	[4320, 5610]	PASS
+main_png_600dpi	True	True	PASS
+main_png_nonblank	True	True	PASS
+main_tiff_dimensions	[4320, 5610]	[4320, 5610]	PASS
+main_tiff_lzw	tiff_lzw	tiff_lzw	PASS
+main_pdf_header	b'%PDF-'	b'%PDF-'	PASS
+main_pdf_pages	1	1	PASS
+svg_contains_Strict retention v	True	True	PASS
+svg_contains_Access and accommo	True	True	PASS
+svg_contains_Matched pocket vie	True	True	PASS
+svg_contains_Side-chain displac	True	True	PASS
+svg_contains_Gate and anchor va	True	True	PASS
+single_panel_output_count	10	10	PASS
+Figure7a_strict_pose_retention_v02_nonblank	True	True	PASS
+Figure7b_access_accommodation_v02_nonblank	True	True	PASS
+Figure7c_matched_pocket_views_v02_nonblank	True	True	PASS
+Figure7d_sidechain_displacement_v02_nonblank	True	True	PASS
+Figure7e_gate_anchor_variability_v02_nonblank	True	True	PASS
+structure_panel_count	6	6	PASS
+structure_source_dimensions	True	True	PASS
+shared_structure_crop	[283, 173, 1865, 1511]	[283, 173, 1865, 1511]	PASS

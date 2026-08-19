@@ -1,0 +1,8 @@
+asset_or_analysis	impact	required_action	status
+Figure 3 MCRII synteny	INVALID_LABEL_AND_GENE_MODEL	Use Figure 3 v02 with separate mcrD and mcrG arrows.	CORRECTED
+Figure 1 fusion call-outs	INVALID_FEATURE_LABEL	Remove CL0002/CL0029 fusion call-outs and retain valid MCR-state tracks.	PENDING_RENDER
+REP04 full-enzyme structure	MATERIAL_MODEL_COMPOSITION_ERROR	Rebuild or relax McrA2B2G2 without C/F residues 1-187 and revalidate F430 placement.	CORRECTED_CANDIDATE_BUILT_REVALIDATION_PENDING
+REP04 static pocket/channel and local docking	DIRECT_ACTIVE_SITE_CONTACT_UNLIKELY_BUT_PROVENANCE_INVALID	Recompute with corrected receptor; compare against frozen metrics before reuse.	PENDING_REVALIDATION
+REP04 100-ns MD (six trajectories)	INFERENTIAL_REUSE_NOT_ALLOWED	Rebuild corrected solvated systems and rerun 3 x 100 ns per pose with registered seeds.	RERUN_REQUIRED
+REP01/02/03/05/06 structures and MD	UNAFFECTED	Retain frozen results.	READY
+Pitta fine-state marker analysis	REP04_STATE_RENAMED	Use HAP0127 dual-background MCRII; reject fusion-junction endpoint.	CORRECTED

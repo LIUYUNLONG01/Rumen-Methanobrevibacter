@@ -1,0 +1,20 @@
+check	status	detail
+reference_rows	PASS	observed=2; expected=2
+sequence_identity	PASS	observed=0.478991596639
+reference_core_RMSD	PASS	observed=1.590218424797
+reference_core_fraction	PASS	observed=0.924369747899
+RMSD_group_counts	PASS	observed={'BETWEEN_PARALOGS': 56, 'WITHIN_CANONICAL': 28, 'WITHIN_LINKED': 21}
+RMSD_medians	PASS	observed={'BETWEEN_PARALOGS': 1.4112541675567627, 'WITHIN_CANONICAL': 0.772825688123703, 'WITHIN_LINKED': 0.9165766835212708}
+within_class_rank_sum_P	PASS	observed=0.0141013703635; displayed_as_P=0.014
+between_paralog_rank_sum_P	PASS	observed=[1.3985685658876441e-13, 1.6015722069233936e-06]
+paired_count	PASS	observed=8; expected=8
+median_Cys_SASA_delta	PASS	observed=7.246305880265
+median_quartet_delta	PASS	observed=-0.071500778198
+fixed_shift_count	PASS	observed=16; expected=16
+priority_shift_count	PASS	observed=7; expected=7
+priority_display_classes	PASS	observed={'Charge change': 3, 'Hydrophobic/aromatic': 2, 'Cys change': 1, 'Other polar': 1}
+rank1_PDB_count	PASS	observed=15; expected=15
+output_files	PASS	observed=19; expected=19
+main_png_dimensions	PASS	4591x4194 pixels at 600 dpi
+statistical_guardrail	PASS	P=0.014 displayed; pairwise-distance non-independence stated
+structural_guardrail	PASS	apo prediction and no-metal/direct-interaction boundary stated

@@ -1,0 +1,34 @@
+{
+  "artifact_sha256": {
+    "3NOP_GAFF2_CHARMM_bridge": "2baf1d2a9892d3791832cb125cec381ccd4f89902566fdbd74876bcc9e12b308",
+    "3NOP_standalone_GAFF2_system": "51d0679c1a09e0b16378a1f9d8e3fc5a5df4f06d5750b0ae05b5c024b95cbf6d",
+    "GAFF2_CHARMM_runtime_helper": "ed535f41550871d448cd4c5f5221ba52c2442632386c88c91d45ff0fd206df82",
+    "formal_runner": "406c652fc6f831b315aef07c2e84044f8618cf775ae43ab4a72bb92f5239a776",
+    "installed_package_table": "45a021214db17efebcc0f1cac59fe7876e661cb1448d0bcaf95725055a4032aa",
+    "openmm_charmm36_2024": "f44552e8bd76c1b40b16e6f6e3e65ef674e32100a5a9e9c2210dc5f5463ac97b",
+    "openmm_charmm36_2024_water": "0ba7d58e5f23550bc98197c4f8e3c1ba0507cf9b8863f7631200f4088aeefe98",
+    "qualified_setup_helper": "a1ce3ab618f0bde531087da7762a81170e61ee48ce418c325e7cad82b1cfdcdd"
+  },
+  "authorization": "LOCKED_FOR_FORMAL_PRODUCTION",
+  "available_openmm_platforms": [
+    "Reference",
+    "CPU"
+  ],
+  "environment_prefix": "<HOST_PATH_REDACTED>/mb_mcr_formal_c36_v01",
+  "finalization_prerequisites": {
+    "formal_12_cell_dry_build_QA": true,
+    "formal_forcefield_CUDA_benchmark": true,
+    "parameter_authorized": true
+  },
+  "host_platform": "Linux-5.14.0-284.11.1.el9_2.x86_64-x86_64-with-glibc2.34",
+  "hostname": "ln01",
+  "machine": "x86_64",
+  "openmm_version": "8.4.0.dev-4768436",
+  "python_executable": "<HOST_PATH_REDACTED>/python3.11",
+  "python_implementation": "CPython",
+  "python_version": "3.11.14",
+  "runtime_environment_sha256": "c0adcfa71c5f88c8510e9e3c67bed1e21c2952b26068bbe695b37e1badf99e87",
+  "scope": "dual-F430 two-pose formal MCR/3-NOP GAFF2/QM production",
+  "shell_CONDA_PREFIX": "<HOST_PATH_REDACTED>/anaconda3",
+  "timestamp_utc": "2026-08-05T12:30:32.809070+00:00"
+}

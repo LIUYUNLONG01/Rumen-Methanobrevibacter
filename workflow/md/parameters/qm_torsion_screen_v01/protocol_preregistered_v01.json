@@ -1,0 +1,44 @@
+{
+  "stage": "NON_AUTHORIZING_QM_TORSION_SCREEN",
+  "purpose": "select torsion points for relaxed QM validation",
+  "ligand": "3-NOP",
+  "method": "B3LYP-D3(BJ)",
+  "basis": "def2-SVP",
+  "geometry_source": "MMFF94s constrained relaxation",
+  "scans": {
+    "chain_C2_C1_C4_O5": [
+      1,
+      0,
+      3,
+      4
+    ],
+    "nitrate_link_C1_C4_O5_N6": [
+      0,
+      3,
+      4,
+      5
+    ],
+    "nitrate_rotor_C4_O5_N6_O7": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "hydroxyl_C1_C2_O3_H13": [
+      0,
+      1,
+      2,
+      12
+    ]
+  },
+  "angles_deg": [
+    -180.0,
+    -120.0,
+    -60.0,
+    0.0,
+    60.0,
+    120.0
+  ],
+  "production_authorization": "PROHIBITED_FROM_THIS_STAGE_ALONE",
+  "next_stage": "relaxed DFT scans at disagreement extrema and profile minima/maxima"
+}

@@ -1,0 +1,5 @@
+metric	value	expected	status
+Pitta_paired_samples	24	24	PASS
+Pitta_all_sample_sensitivity_models	4	4	PASS
+Pitta_animal_label_permutations	[70]	70 for complete 4-of-8 allocation	PASS
+Pitta_strict_primary_estimability	NOT_ESTIMABLE	ESTIMABLE or transparently NOT_ESTIMABLE	PASS

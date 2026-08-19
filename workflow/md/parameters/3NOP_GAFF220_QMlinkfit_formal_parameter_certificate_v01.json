@@ -1,0 +1,78 @@
+{
+  "QA_table": {
+    "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_formal_parameter_certificate_QA_v01.tsv",
+    "sha256": "d30ed2826d701c5448b824f7df23204dfa76d1f678c3359e32e3467417aac97b"
+  },
+  "artifacts": {
+    "3NOP_GAFF220_AM1BCC_QMlinkfit_CHARMM_bridge_v01.xml": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_AM1BCC_QMlinkfit_CHARMM_bridge_v01.xml",
+      "sha256": "2baf1d2a9892d3791832cb125cec381ccd4f89902566fdbd74876bcc9e12b308"
+    },
+    "3NOP_GAFF220_AM1BCC_QMlinkfit_ligand_system_v01.xml": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_AM1BCC_QMlinkfit_ligand_system_v01.xml",
+      "sha256": "d474ad2d9817e49d51950f1ec0b9addc5f23c3d4a2ba4c858e345a8a271c1290"
+    },
+    "3NOP_GAFF220_AM1BCC_ligand_system_v01.xml": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_AM1BCC_ligand_system_v01.xml",
+      "sha256": "51d0679c1a09e0b16378a1f9d8e3fc5a5df4f06d5750b0ae05b5c024b95cbf6d"
+    },
+    "3NOP_GAFF220_QMlinkfit_CHARMM_bridge_QA_v01.tsv": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_CHARMM_bridge_QA_v01.tsv",
+      "sha256": "b76d445f2dd7eb5442cc782913ceaf9dc5a9610978d465db08f204bc8fab776d"
+    },
+    "3NOP_GAFF220_QMlinkfit_CHARMM_bridge_summary_v01.json": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_CHARMM_bridge_summary_v01.json",
+      "sha256": "f34ff611e77e2b3678da5347217cc0777a30e779937edde11724ded11b7c3d77"
+    },
+    "3NOP_GAFF220_QMlinkfit_QA_v01.tsv": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_QA_v01.tsv",
+      "sha256": "936bf7a4f8dcd47c88b8ccd777907b57c5e4721545310c23bbf2d22787ba9210"
+    },
+    "3NOP_GAFF220_QMlinkfit_representative_dry_complex_QA_v01.tsv": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_representative_dry_complex_QA_v01.tsv",
+      "sha256": "a1eb92412f68d9aa9cf376eb8060623bbbf245700fe49c4725ce426142720249"
+    },
+    "3NOP_GAFF220_QMlinkfit_solvated_short_MD_QA_v01.tsv": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_solvated_short_MD_QA_v01.tsv",
+      "sha256": "8a3aba1292fc465e736159e839e7b2f177290428971e6d69a79e61e105899af7"
+    },
+    "3NOP_GAFF220_QMlinkfit_summary_v01.json": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_summary_v01.json",
+      "sha256": "05a0a3d93d1ea7541537d33b3950b4e5d6a3c4d8b992b321f165bb2cab3c120b"
+    },
+    "3NOP_free_parameter_generation_QA_v01.tsv": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_free_parameter_generation_QA_v01.tsv",
+      "sha256": "e8284077da2f0fdebec7bea6d81ef28512d804962232e7b422b9b52b888c60be"
+    },
+    "3NOP_relaxed_QM_followup_QA_v01.tsv": {
+      "path": "<HOST_PATH_REDACTED>/3NOP_relaxed_QM_followup_QA_v01.tsv",
+      "sha256": "3f6aad909c3d40c56021c2c978c3754bffd105a92cb58db9393b84a820f6c7fa"
+    },
+    "solvated_short_MD_gate_summary_v01.json": {
+      "path": "<HOST_PATH_REDACTED>/solvated_short_MD_gate_summary_v01.json",
+      "sha256": "48d1d88ed188ccb51e3bf06d039b00655698d934ebb9dee1896adfed7858a196"
+    }
+  },
+  "authorization": "AUTHORIZED_FORMAL_BUILD_QA",
+  "certificate_sha256": "a67f6105438b7c7a25ffce16fdf73171578de657f989fc14eff6becd0951df22",
+  "fit_metrics_kcal_mol": {
+    "corrected_RMSE": 0.3938334002901172,
+    "corrected_max_abs_error": 0.6686948396363626,
+    "leave_one_out_RMSE": 0.5786240071905154
+  },
+  "fit_protocol_sha256": "a9d3cce0115a068ff3aeaac4e70f77605e3c4f62493d81e096a900dc97d7e057",
+  "forcefield_policy": "CHARMM36m Jul-2024 protein/F430 + CHARMM TIP3P/ions + GAFF 2.2.20 3-NOP with frozen AmberTools 24.8 AM1-BCC charges and preregistered relaxed-QM C1-C4-O5-N6 torsion correction",
+  "issued_utc": "2026-08-05T11:25:09.537350+00:00",
+  "parameter_route": {
+    "base_forcefield": "GAFF 2.2.20",
+    "charge_model": "AmberTools 24.8 AM1-BCC; frozen before QM fitting",
+    "molecule_specific_correction": "C1-C4-O5-N6 periodic torsion terms, maximum periodicity 3",
+    "protein_and_cofactor": "CHARMM36m Jul-2024 with published Ni(I)-F430 parameters",
+    "qm_method": "B3LYP-D3(BJ)/def2-SVP constrained optimization with B3LYP-D3(BJ)/def2-TZVP single-point energy",
+    "runtime_requirement": "patch_ligand_coulomb14 must run after ForceField.createSystem",
+    "solvent": "CHARMM TIP3P with 0.15 M ions"
+  },
+  "production_authorization": "REQUIRES_36_RUN_PREFLIGHT_GO",
+  "schema_version": "3NOP_GAFF2_QMfit_formal_parameter_certificate_v01",
+  "scope": "3-NOP ligand parameters for dual-F430 MCR formal system construction"
+}

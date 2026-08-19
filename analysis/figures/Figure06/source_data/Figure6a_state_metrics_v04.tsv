@@ -1,0 +1,7 @@
+representative_id	display_label	consensus_bottleneck_median_A	consensus_bottleneck_min_A	consensus_bottleneck_max_A	bottleneck_display	conditions_open_at_probe1_0A	status_at_probe1_0A	interpretive_boundary
+REP01	paired MCRI	0.0	0.0	0.0	<0.40 Å	0	CLOSED	static connected-probe descriptor
+REP02	paired MCRII	1.2	1.15	1.25	1.20 Å	4	OPEN	static connected-probe descriptor
+REP03	C452A MCRII	1.15	1.15	1.15	1.15 Å	4	OPEN	static connected-probe descriptor
+REP04	HAP0127 dual-background MCRII	1.375	1.35	1.4	1.375 Å	4	OPEN	static connected-probe descriptor
+REP05	MCRI-only	1.1	1.05	1.15	1.10 Å	4	OPEN	static connected-probe descriptor
+REP06	MCRII-only	0.825	0.8	0.85	0.825 Å	0	CLOSED	static connected-probe descriptor

@@ -1,0 +1,3 @@
+cluster_id	species_tree_tip	legacy_feature_label	legacy_feature_type	corrected_feature_label	corrected_feature_type	correction_reason
+STAR_ANI99_AF50_CL0002	ruminant_gut_archaeome_GCA_964299655.1	mcrDG fusion · CL0002	mcrDG fusion			Prodigal code-4 translation artifact; canonical archaeal code-11 resolves separate mcrD and mcrG
+STAR_ANI99_AF50_CL0029	ruminant_gut_archaeome_GCA_964295695.1	mcrDG fusion · CL0029	mcrDG fusion			Prodigal code-4 translation artifact; canonical archaeal code-11 resolves separate mcrD and mcrG

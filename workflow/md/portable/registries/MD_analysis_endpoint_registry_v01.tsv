@@ -1,0 +1,14 @@
+endpoint	level	estimator	replicate_summary	figure_role	allowed_interpretation
+Protein core RMSD	system	C-alpha RMSD after domain-aware alignment	Median and 95% bootstrap CI across independent replicates	Extended Data stability	Equilibration and gross structural stability only
+F430 heavy-atom RMSD	active site	RMSD after local first-shell alignment	Per-replicate trace plus final-half distribution	Extended Data parameter QA	F430 positional stability; not redox chemistry
+Ni-pyrrole distances	active site	Four Ni-N distances	Median, 5th-95th percentile and excursion fraction	Main/Extended Data QA	Integrity of the imposed Ni(I)-F430 coordination model
+Dynamic bottleneck radius	channel	Connected-probe or CAVER bottleneck on evenly spaced frames	Replicate-level distributions with hierarchical receptor effect	Main Figure 8b	Dynamic steric accessibility; not ligand-entry rate
+Channel-open occupancy	channel	Fraction of frames above predefined probe thresholds	Beta-binomial or replicate bootstrap interval	Main Figure 8b	Relative open-state occupancy under the simulated model
+3-NOP pose RMSD	ligand	Heavy-atom RMSD after local pocket alignment	Per-replicate time series and final-half distribution	Main Figure 8c	Bound-start conformational retention; not affinity
+3-NOP functional O-Ni distance	ligand	Distance for predefined nitrate/hydroxyl functional oxygen	Per-replicate distribution and state occupancy	Main Figure 8d	Pre-reactive geometric accommodation only
+Protein-ligand contacts	ligand/pocket	Residue contact fraction at 4.0 A	Replicate mean and 95% bootstrap interval	Main Figure 8e	Interaction persistence; not energetic contribution
+Gate side-chain distances	pocket	Homologous Tyr/Phe gate distances and rotamers	Replicate distributions and state-transition matrix	Main Figure 8e	Dynamic gate architecture
+Active-site water occupancy	active site	Water count and residence near Ni/F430/3-NOP	Replicate distributions	Extended Data	Solvation differences within the fixed-charge model
+Ligand-retention survival	ligand	Time until a preregistered loss-of-pose threshold	Kaplan-Meier visualization with replicate censoring	Main Figure 8c	Relative survival of bound starts; not dissociation kinetics at three replicates
+MM/GBSA	exploratory	Snapshot endpoint estimate	Within-replicate distribution only	Extended Data optional	Qualitative decomposition only; never primary affinity ranking
+Alchemical free energy	future extension	Validated absolute or relative free-energy protocol	At least five independent transformations and cycle closure	Separate figure/extension	Affinity ranking only after 3-NOP parameter and convergence validation

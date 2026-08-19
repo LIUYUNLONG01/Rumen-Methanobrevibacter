@@ -1,0 +1,7 @@
+model_version	pose_family	geometry_consensus_count	strict_consensus_count
+corrected	hydroxyl_toward_Ni	3	3
+corrected	nitrate_toward_Ni	4	2
+legacy	hydroxyl_toward_Ni	3	3
+legacy	nitrate_toward_Ni	4	2
+corrected	TOTAL	7	5
+legacy	TOTAL	7	5

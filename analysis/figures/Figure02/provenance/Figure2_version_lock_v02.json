@@ -1,0 +1,53 @@
+{
+  "figure_version": "v02",
+  "frozen_on": "2026-07-31",
+  "journal_positioning": ["Microbiome", "ISME Journal"],
+  "title": "Figure 2 | A quality-aware open pangenome identifies candidate accessory modules associated with MCRII",
+  "panels": ["a", "b", "c", "d", "e"],
+  "panel_f": false,
+  "render": {
+    "width_mm": 183,
+    "height_mm": 170,
+    "png_dpi": 600,
+    "tested_engine": "Python/Matplotlib reference renderer",
+    "r_renderer_included": true,
+    "r_renderer_runtime_tested_in_build_environment": false
+  },
+  "counts": {
+    "genomes": 447,
+    "ani99_af50_clusters": 146,
+    "hq_mq_supported_clusters": 85,
+    "complete_family_universe": 17673,
+    "assigned_orthogroups": 7782,
+    "unassigned_singleton_families": 9891,
+    "primary_qc_families": 6777,
+    "tier_a": 248,
+    "tier_b": 683,
+    "tier_c": 1147,
+    "tier_b_stable_single_copy": 162,
+    "mcrii_positive_clusters": 17,
+    "mcri_only_clusters": 59,
+    "tier1_non_mcr_families": 12,
+    "tier1_presence_patterns": 9,
+    "tier2_non_mcr_families": 3,
+    "tier2_presence_patterns": 3,
+    "hypa_og0002535_case_clusters": 8,
+    "hypa_og0002535_control_clusters": 0,
+    "hypa_og0002535_linked_positive_clusters": 8
+  },
+  "statistics": {
+    "primary_heaps_gamma": 0.3275397483513169,
+    "primary_heaps_gamma_q025": 0.240704721491984,
+    "primary_heaps_gamma_q975": 0.4151901553603263,
+    "hqmq_heaps_gamma": 0.3548783866652512,
+    "families_added_by_final_cluster_mean": 10.62,
+    "completeness_richness_spearman_rho": 0.922600257949487,
+    "completeness_richness_p": 3.3279453494132887e-186,
+    "minimum_non_mcr_phylogenetic_bootstrap_q": 0.0693153423288355,
+    "non_mcr_candidates_q_lt_0_05": 0
+  },
+  "input_sha256": {
+    "Mb_MCR_Figure2_pangenome_inputs_20260730T143735Z.tar.gz": "e7155647c9a0511fb843e0375b5ab393a1ee84bdd11837b74a3b1db415380453",
+    "Mb_MCR_phase10f_candidate_annotation_20260729T064342Z.tar.gz": "6fdf435614fdab70d371f1518af74bfb5617d449e6122b75513cf91c511b5a7b"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "stage": "GAFF2_QMFIT_TO_CHARMM36M_BRIDGE",
+  "authorization": "AUTHORIZED_REPRESENTATIVE_COMPLEX_QA",
+  "force_field_policy": "CHARMM36m/F430 environment; GAFF 2.2.20 3-NOP intramolecular terms; frozen AM1-BCC charges; QM-fitted C1-C4-O5-N6 torsion; Lorentz-Berthelot cross LJ",
+  "runtime_requirement": "call patch_ligand_coulomb14 after ForceField.createSystem",
+  "patch_metadata": {
+    "ligand_residue_name": "3NP",
+    "ligand_global_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "reference_exception_count": 63,
+    "patched_exception_count": 63,
+    "changed_chargeprod_count": 26,
+    "nonzero_reference_exception_count": 26,
+    "max_prepatch_chargeprod_delta_e2": 0.013637886019290321,
+    "max_ligand_particle_charge_delta_e": 1.0568917963027502e-09
+  },
+  "additive_energy_offset_kcal_mol": -0.7640799954171594,
+  "centered_energy_max_delta_kcal_mol": 0.000533168331151912,
+  "centered_energy_rms_delta_kcal_mol": 0.00024326021402480786,
+  "relative_energy_max_delta_kcal_mol": 0.0006943201465245963,
+  "artifacts": {
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_AM1BCC_QMlinkfit_CHARMM_bridge_v01.xml": "2baf1d2a9892d3791832cb125cec381ccd4f89902566fdbd74876bcc9e12b308",
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_bridge_reference_system_v01.xml": "df4cff9d9a26950cad7cf4329e37df66a8bcb94937375ec95d525c56d9cfe12d",
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_embedded_terms_v01.tsv": "2fbbb4e198100191e14a642c102cabea8b36bb1c91c3585416e93c24d829db8e",
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_bridge_energy_equivalence_v01.tsv": "36aacc4c4b6e6f8a14a4383c040486d335f2c718228a0040bbf8be1e329611b8",
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_CHARMM_bridge_QA_v01.tsv": "b76d445f2dd7eb5442cc782913ceaf9dc5a9610978d465db08f204bc8fab776d"
+  }
+}

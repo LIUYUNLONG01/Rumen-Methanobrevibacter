@@ -1,0 +1,77 @@
+{
+  "stage": "QM_GUIDED_GAFF2_LINK_TORSION_CORRECTION",
+  "authorization": "BLOCKED_REPRESENTATIVE_COMPLEX_VALIDATION_ONLY",
+  "protocol": "<HOST_PATH_REDACTED>/fit_protocol_preregistered_v01.json",
+  "protocol_sha256": "a9d3cce0115a068ff3aeaac4e70f77605e3c4f62493d81e096a900dc97d7e057",
+  "selected_maximum_periodicity": 3,
+  "selected_candidate": {
+    "maximum_periodicity": 3,
+    "fitted_parameters_n": 7,
+    "training_rmse_kcal_mol": 0.24109333633168104,
+    "loo_rmse_kcal_mol": 0.5786240071905154,
+    "loo_max_abs_error_kcal_mol": 0.9235577103681862,
+    "selected": "YES"
+  },
+  "base_profile_metrics": {
+    "rmse_kcal_mol": 3.5756878530841125,
+    "mae_kcal_mol": 3.144728497202767,
+    "max_abs_error_kcal_mol": 6.218081923103609,
+    "qm_range_kcal_mol": 8.988986322656274,
+    "mm_range_kcal_mol": 15.207068245759883,
+    "range_error_kcal_mol": 6.218081923103609
+  },
+  "corrected_profile_metrics": {
+    "rmse_kcal_mol": 0.3938334002901172,
+    "mae_kcal_mol": 0.32581533032502236,
+    "max_abs_error_kcal_mol": 0.6686948396363626,
+    "qm_range_kcal_mol": 8.988986322656274,
+    "mm_range_kcal_mol": 9.231945693678373,
+    "range_error_kcal_mol": 0.2429593710220992
+  },
+  "correction_terms": [
+    {
+      "atom1_0based": 0,
+      "atom2_0based": 3,
+      "atom3_0based": 4,
+      "atom4_0based": 5,
+      "atom_names": "C1-C4-O5-N6",
+      "periodicity": 1,
+      "phase_deg": 173.3631882696882,
+      "k_kcal_mol": 2.0602075891804925,
+      "cosine_coefficient_kcal_mol": -2.046401551133055,
+      "sine_coefficient_kcal_mol": 0.23810922291486783
+    },
+    {
+      "atom1_0based": 0,
+      "atom2_0based": 3,
+      "atom3_0based": 4,
+      "atom4_0based": 5,
+      "atom_names": "C1-C4-O5-N6",
+      "periodicity": 2,
+      "phase_deg": 75.17028707659715,
+      "k_kcal_mol": 0.2620742394292754,
+      "cosine_coefficient_kcal_mol": 0.0670771433760226,
+      "sine_coefficient_kcal_mol": 0.2533447528743109
+    },
+    {
+      "atom1_0based": 0,
+      "atom2_0based": 3,
+      "atom3_0based": 4,
+      "atom4_0based": 5,
+      "atom_names": "C1-C4-O5-N6",
+      "periodicity": 3,
+      "phase_deg": 174.68574263935042,
+      "k_kcal_mol": 1.1675026302955553,
+      "cosine_coefficient_kcal_mol": -1.1624843327893064,
+      "sine_coefficient_kcal_mol": 0.10813217729446456
+    }
+  ],
+  "charge_max_delta_e": 0.0,
+  "artifacts": {
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_AM1BCC_QMlinkfit_ligand_system_v01.xml": "d474ad2d9817e49d51950f1ec0b9addc5f23c3d4a2ba4c858e345a8a271c1290",
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_torsion_terms_v01.tsv": "6fde6c08d94c87b2b202a0a8009ab82c117c47a924bc873e06b53c9d8d5624b7",
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_profile_v01.tsv": "6513b2aa375b4e67f8a031cd48d47d56e49ed7d191fe2343d37ba5782dd5da6c",
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_candidate_models_v01.tsv": "b18bf80d58550938263cca7089a5ad9d0a1449602bab993b98664fb221513f0c",
+    "<HOST_PATH_REDACTED>/3NOP_GAFF220_QMlinkfit_QA_v01.tsv": "936bf7a4f8dcd47c88b8ccd777907b57c5e4721545310c23bbf2d22787ba9210"
+  }
+}

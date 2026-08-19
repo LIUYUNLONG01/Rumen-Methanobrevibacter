@@ -1,0 +1,4 @@
+group_1	group_2	n_1	n_2	U	two_sided_asymptotic_P	interpretation_guardrail
+WITHIN_CANONICAL	WITHIN_LINKED	28	21	172.0	0.014101370363452673	descriptive_pairwise_distances_not_independent
+WITHIN_CANONICAL	BETWEEN_PARALOGS	28	56	4.0	1.3985685658876441e-13	descriptive_pairwise_distances_not_independent
+WITHIN_LINKED	BETWEEN_PARALOGS	21	56	168.0	1.6015722069233936e-06	descriptive_pairwise_distances_not_independent

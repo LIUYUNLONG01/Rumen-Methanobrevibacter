@@ -1,0 +1,7 @@
+receptor_id	display_label	pose_family	conformer_rank	geometry_consensus	strict_consensus	vina_vinardo_pose_RMSD_A	vina_after_total_kcal_mol	vinardo_after_total_kcal_mol	vina_F430_penalty_kcal_mol	vinardo_F430_penalty_kcal_mol	vina_refined_pose_pdbqt	vinardo_refined_pose_pdbqt	selection_status
+REP01	paired MCRI	nitrate_toward_Ni	2	True	False	9.158280208368817	25.505	72.008	28.730999999999998	53.613	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt	DIAGNOSTIC_BEST_AVAILABLE_NOT_VALIDATED
+REP02	paired MCRII	nitrate_toward_Ni	2	True	True	0.773117471669087	-1.72	-0.015	1.743	2.2809999999999997	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt	SELECTED_STRICT_CONSENSUS
+REP03	C452A MCRII	nitrate_toward_Ni	1	True	True	0.2469901313818004	-1.488	-0.105	1.2850000000000001	2.1350000000000002	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt	SELECTED_STRICT_CONSENSUS
+REP04	HAP0127 dual-background MCRII	nitrate_toward_Ni	2	True	True	1.0036005181345813	-2.993	-0.9	0.133	1.6960000000000002	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt	SELECTED_STRICT_CONSENSUS
+REP05	MCRI-only	nitrate_toward_Ni	3	True	True	0.4766935598474137	-3.015	-0.471	0.15300000000000002	1.975	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt	SELECTED_STRICT_CONSENSUS
+REP06	MCRII-only	hydroxyl_toward_Ni	4	True	True	0.09627499675408914	-1.782	-0.33	1.3889999999999998	2.463	refined_pose_v02.pdbqt	refined_pose_v02.pdbqt	SELECTED_STRICT_CONSENSUS

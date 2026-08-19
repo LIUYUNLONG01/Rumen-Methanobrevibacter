@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated article and software release."
+title: "Methanobrevibacter MCR population-genomic and structural analysis"
+type: software
+version: "1.0.0"
+date-released: "YYYY-MM-DD"
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/LIUYUNLONG01/Rumen-Methanobrevibacter"
+doi: "10.5281/zenodo.TODO"
+identifiers:
+  - type: doi
+    value: "10.6084/m9.figshare.TODO"
+    description: "Genome and metadata release"
+license: MIT

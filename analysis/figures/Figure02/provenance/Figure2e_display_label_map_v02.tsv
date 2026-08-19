@@ -1,0 +1,13 @@
+family_ids	display_label	functional_group	display_order	annotation_evidence
+OG0001484;OG0001522	FeGP biosynthesis: HcgC/HcgE	Hmd/FeGP metabolism	1	"""FeGP 6-carboxymethyl-5-methyl-4-hydroxypyridin-2-ol 3-C-methyltransferase [EC:2.1.1.400]"" | ""guanylylpyridinol adenylase [EC:2.7.7.110]"""
+OG0001523	FeGP biosynthesis: HcgG	Hmd/FeGP metabolism	2	"""FeGP cofactor biosynthesis protein HcgG"""
+OG0001480	Hmd hydrogenase	Hmd/FeGP metabolism	3	"""5,10-methenyltetrahydromethanopterin hydrogenase [EC:1.12.98.2]"""
+OG0001508	FeGP biosynthesis: HcgA	Hmd/FeGP metabolism	4	"""FeGP cofactor biosynthesis 6-carboxymethyl-5-methyl-4-hydroxy-2-pyridinol synthase"""
+OG0002535	HypA-like metallochaperone*	MCRII-linked locus	5	"""hydrogenase nickel incorporation protein HypA/HybF"""
+OG0002163	ClpC-family AAA+ ATPase	Protein homeostasis	6	sp|Q2FJB5|CLPC_STAA3 ATP-dependent Clp protease ATP-binding subunit ClpC OS=Staphylococcus aureus (strain USA300) OX=367830 GN=clpC PE=3 SV=1
+OG0002344;OG0002376	Type III-A CRISPR: Csm1/Csm2	CRISPR/defence	7	"""CRISPR-associated protein Csm1"" | ""CRISPR-associated protein Csm2"""
+OG0002312;OG0002343	Type III-A CRISPR: Csm3/Csm4	CRISPR/defence	8	"""CRISPR-associated protein Csm3"" | ""CRISPR-associated protein Csm4"""
+OG0002490	CRISPR Cas6b-like protein	CRISPR/defence	9	Cas6b C-terminal domain
+OG0001739	Sulfoacetaldehyde sulfurtransferase	Other Tier 2	10	"""sulfoacetaldehyde sulfurtransferase [EC:2.8.1.17]"""
+OG0002205	BREX BrxZ/PglZ	Other Tier 2	11	sp|P0DUG0|PGLZ_ECOHS Alkaline phosphatase-like protein BrxZ OS=Escherichia coli O9:H4 (strain HS) OX=331112 GN=pglZ PE=1 SV=1
+OG0002543	DUF4314 protein	Other Tier 2	12	Domain of unknown function (DUF4314)

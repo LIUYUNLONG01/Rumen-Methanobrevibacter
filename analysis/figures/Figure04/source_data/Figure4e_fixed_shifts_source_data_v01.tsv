@@ -1,0 +1,17 @@
+alignment_position_1based	canonical_consensus	canonical_frequency	linked_consensus	linked_frequency	canonical_nongap_genomes	linked_nongap_genomes	reference_HAP0041_residue	category	priority	shift_label
+3	E	1.0	S	0.875	16	16	3	Charge change	False	E3S
+7	A	1.0	V	0.875	16	16	7	Other shift	False	A7V
+14	V	1.0	A	0.875	16	16	14	Other shift	False	V14A
+21	N	1.0	Y	1.0	16	16	21	Other shift	False	N21Y
+26	V	1.0	I	0.875	16	16	26	Other shift	False	V26I
+37	A	1.0	N	1.0	16	16	37	Other shift	False	A37N
+42	E	1.0	D	1.0	16	16	42	Other shift	False	E42D
+43	Q	1.0	K	0.875	16	16	43	Charge change	True	Q43K
+46	F	1.0	Y	0.875	16	16	46	Priority shift	True	F46Y
+48	L	1.0	F	1.0	16	16	48	Priority shift	True	L48F
+52	C	0.875	S	1.0	16	16	52	Cys change	True	C52S
+68	I	0.875	T	0.875	16	16	67	Priority shift	True	I68T
+71	E	1.0	K	0.875	16	16	70	Priority shift	True	E71K
+101	E	1.0	G	1.0	16	16	100	Charge change	True	E101G
+115	V	1.0	I	0.875	16	16	114	Other shift	False	V115I
+119	S	1.0	T	1.0	16	16	118	Other shift	False	S119T

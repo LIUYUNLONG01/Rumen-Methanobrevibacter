@@ -1,0 +1,100 @@
+check_id	passed	severity	detail
+panel_a::gamma	True	error	0.3275397483513169
+panel_a::gamma_q025	True	error	0.240704721491984
+panel_a::gamma_q975	True	error	0.4151901553603263
+panel_a::final_increment	True	error	10.62
+panel_b::complete_universe	True	error	17673
+panel_b::assigned	True	error	7782
+panel_b::unassigned	True	error	9891
+panel_b::display_universe	True	error	6777
+panel_b::spectrum::R146_ALL_MEMBER_CLUSTER::>=90% prevalence	True	error	observed=128; expected=128
+panel_b::spectrum::R146_ALL_MEMBER_CLUSTER::Shell (15-<90%)	True	error	observed=1707; expected=1707
+panel_b::spectrum::R146_ALL_MEMBER_CLUSTER::Cloud (2-<15%)	True	error	observed=2180; expected=2180
+panel_b::spectrum::R146_ALL_MEMBER_CLUSTER::Rare/singleton (<2%)	True	error	observed=2762; expected=2762
+panel_b::spectrum::R146_ALL_MEMBER_CLUSTER::Not detected	True	error	observed=0; expected=0
+panel_b::spectrum::R85_HQMQ_CLUSTER::>=90% prevalence	True	error	observed=902; expected=902
+panel_b::spectrum::R85_HQMQ_CLUSTER::Shell (15-<90%)	True	error	observed=1016; expected=1016
+panel_b::spectrum::R85_HQMQ_CLUSTER::Cloud (2-<15%)	True	error	observed=2539; expected=2539
+panel_b::spectrum::R85_HQMQ_CLUSTER::Rare/singleton (<2%)	True	error	observed=2048; expected=2048
+panel_b::spectrum::R85_HQMQ_CLUSTER::Not detected	True	error	observed=272; expected=272
+panel_c::n	True	error	447
+panel_c::rho	True	error	0.922600257949487
+panel_c::p	True	error	3.3279453494132887e-186
+panel_d::Tier_A	True	error	observed=248; expected=248
+panel_d::Tier_B	True	error	observed=683; expected=683
+panel_d::Tier_C	True	error	observed=1147; expected=1147
+panel_d::Tier_B_stable_single_copy	True	error	observed=162; expected=162
+panel_e::display_rows	True	error	rows=12
+panel_e::tier1_families	True	error	observed=12; expected=12
+panel_e::tier2_families	True	error	observed=3; expected=3
+panel_e::HypA_lock	True	error	"[{""contrast_id"": ""MCRII_PRESENT_vs_MCRI_ONLY"", ""pattern_module_id"": ""MCRII_PRESENT_vs_MCRI_ONLY__PATTERN_94af396e35d1509a"", ""family_count"": ""1"", ""family_ids"": ""OG0002535"", ""candidate_tiers"": ""Tier1_robust_phylogeny_supported"", ""contains_curated_MCR_family"": ""False"", ""MCR_subunits"": """", ""case_prevalence"": ""0.4705882352941176"", ""control_prevalence"": ""0.0"", ""prevalence_difference"": ""0.4705882352941176"", ""minimum_fisher_q"": ""0.0035802549231639"", ""minimum_phylo_bootstrap_q"": ""0.0693153423288355"", ""tier_label"": ""Tier 1"", ""module_label"": ""HypA-like metallochaperone*"", ""functional_group"": ""MCRII-linked locus"", ""display_order"": ""5"", ""case_count"": ""8"", ""case_total"": ""17"", ""control_count"": ""0"", ""control_total"": ""59"", ""phylo_q_label"": ""0.069"", ""repeated_MCRII_neighborhood_linkage"": ""True"", ""MCRII_posi"
+panel_e::no_q_below_0.05	True	error	minimum q=0.069315342329
+file::outputs/Figure2_pangenome_refined_v03.pdf	True	error	bytes=88505
+file::outputs/Figure2_pangenome_refined_v03.svg	True	error	bytes=125369
+file::outputs/Figure2_pangenome_refined_v03.png	True	error	bytes=991903
+file::outputs/Figure2_pangenome_refined_v03.tiff	True	error	bytes=1313480
+file::outputs/Figure2_pangenome_refined_v03_preview.png	True	error	bytes=220114
+file::outputs/single_panels_v03/Figure2a_refined_v03.pdf	True	error	bytes=41297
+file::outputs/single_panels_v03/Figure2a_refined_v03.svg	True	error	bytes=21990
+file::outputs/single_panels_v03/Figure2a_refined_v03.png	True	error	bytes=184828
+file::outputs/single_panels_v03/Figure2a_refined_v03.tiff	True	error	bytes=207840
+file::outputs/single_panels_v03/Figure2b_refined_v03.pdf	True	error	bytes=39936
+file::outputs/single_panels_v03/Figure2b_refined_v03.svg	True	error	bytes=9301
+file::outputs/single_panels_v03/Figure2b_refined_v03.png	True	error	bytes=149000
+file::outputs/single_panels_v03/Figure2b_refined_v03.tiff	True	error	bytes=195190
+file::outputs/single_panels_v03/Figure2c_refined_v03.pdf	True	error	bytes=54213
+file::outputs/single_panels_v03/Figure2c_refined_v03.svg	True	error	bytes=72634
+file::outputs/single_panels_v03/Figure2c_refined_v03.png	True	error	bytes=273875
+file::outputs/single_panels_v03/Figure2c_refined_v03.tiff	True	error	bytes=258060
+file::outputs/single_panels_v03/Figure2d_refined_v03.pdf	True	error	bytes=41339
+file::outputs/single_panels_v03/Figure2d_refined_v03.svg	True	error	bytes=6556
+file::outputs/single_panels_v03/Figure2d_refined_v03.png	True	error	bytes=128702
+file::outputs/single_panels_v03/Figure2d_refined_v03.tiff	True	error	bytes=186382
+file::outputs/single_panels_v03/Figure2e_refined_v03.pdf	True	error	bytes=41213
+file::outputs/single_panels_v03/Figure2e_refined_v03.svg	True	error	bytes=15550
+file::outputs/single_panels_v03/Figure2e_refined_v03.png	True	error	bytes=304057
+file::outputs/single_panels_v03/Figure2e_refined_v03.tiff	True	error	bytes=370740
+raster_size::outputs/Figure2_pangenome_refined_v03.png	True	error	observed=(4322, 3236); expected=(4323, 3236)
+raster_dpi::outputs/Figure2_pangenome_refined_v03.png	True	error	dpi=(599.9988, 599.9988)
+raster_size::outputs/Figure2_pangenome_refined_v03.tiff	True	error	observed=(4322, 3236); expected=(4323, 3236)
+raster_dpi::outputs/Figure2_pangenome_refined_v03.tiff	True	error	dpi=(600.0, 600.0)
+raster_size::outputs/single_panels_v03/Figure2a_refined_v03.png	True	error	observed=(1606, 1464); expected=(1606, 1465)
+raster_dpi::outputs/single_panels_v03/Figure2a_refined_v03.png	True	error	dpi=(599.9988, 599.9988)
+raster_size::outputs/single_panels_v03/Figure2a_refined_v03.tiff	True	error	observed=(1606, 1464); expected=(1606, 1465)
+raster_dpi::outputs/single_panels_v03/Figure2a_refined_v03.tiff	True	error	dpi=(600.0, 600.0)
+raster_size::outputs/single_panels_v03/Figure2b_refined_v03.png	True	error	observed=(1700, 1559); expected=(1701, 1559)
+raster_dpi::outputs/single_panels_v03/Figure2b_refined_v03.png	True	error	dpi=(599.9988, 599.9988)
+raster_size::outputs/single_panels_v03/Figure2b_refined_v03.tiff	True	error	observed=(1700, 1559); expected=(1701, 1559)
+raster_dpi::outputs/single_panels_v03/Figure2b_refined_v03.tiff	True	error	dpi=(600.0, 600.0)
+raster_size::outputs/single_panels_v03/Figure2c_refined_v03.png	True	error	observed=(1322, 1464); expected=(1323, 1465)
+raster_dpi::outputs/single_panels_v03/Figure2c_refined_v03.png	True	error	dpi=(599.9988, 599.9988)
+raster_size::outputs/single_panels_v03/Figure2c_refined_v03.tiff	True	error	observed=(1322, 1464); expected=(1323, 1465)
+raster_dpi::outputs/single_panels_v03/Figure2c_refined_v03.tiff	True	error	dpi=(600.0, 600.0)
+raster_size::outputs/single_panels_v03/Figure2d_refined_v03.png	True	error	observed=(1582, 1535); expected=(1583, 1535)
+raster_dpi::outputs/single_panels_v03/Figure2d_refined_v03.png	True	error	dpi=(599.9988, 599.9988)
+raster_size::outputs/single_panels_v03/Figure2d_refined_v03.tiff	True	error	observed=(1582, 1535); expected=(1583, 1535)
+raster_dpi::outputs/single_panels_v03/Figure2d_refined_v03.tiff	True	error	dpi=(600.0, 600.0)
+raster_size::outputs/single_panels_v03/Figure2e_refined_v03.png	True	error	observed=(2740, 1464); expected=(2740, 1465)
+raster_dpi::outputs/single_panels_v03/Figure2e_refined_v03.png	True	error	dpi=(599.9988, 599.9988)
+raster_size::outputs/single_panels_v03/Figure2e_refined_v03.tiff	True	error	observed=(2740, 1464); expected=(2740, 1465)
+raster_dpi::outputs/single_panels_v03/Figure2e_refined_v03.tiff	True	error	dpi=(600.0, 600.0)
+pdf::one_page	True	error	pages=1
+pdf::trim_size	True	error	183.092 x 136.878 mm
+pdf::fonts_subset_embedded	True	error	/RVXDBR+ArialMT, /YQKILS+ArialMT, /XFDOTW+Arial-BoldMT, /MFILMT+Arial-ItalicMT
+pdf::vector_only	True	error	embedded_raster_images=0
+pdf_text::Open pangenome across ANI clusters	True	error	present=True
+pdf_text::Quality-aware family-frequency spectrum	True	error	present=True
+pdf_text::Completeness and family richness	True	error	present=True
+pdf_text::Nested persistent-family evidence tiers	True	error	present=True
+pdf_text::MCRII-associated accessory candidate modules	True	error	present=True
+pdf_text::1,707	True	error	present=True
+pdf_text::2,180	True	error	present=True
+pdf_text::2,762	True	error	present=True
+pdf_text::902	True	error	present=True
+pdf_text::1,016	True	error	present=True
+pdf_text::2,539	True	error	present=True
+pdf_text::2,048	True	error	present=True
+pdf_text::Tier C  1,147	True	error	present=True
+pdf_text::Tier B  683	True	error	present=True
+pdf_text::Tier A  248	True	error	present=True
+pdf_text::HypA-like metallochaperone	True	error	present=True

@@ -1,0 +1,7 @@
+resource_id	resource_type	accession_or_release	role	redistributed	retrieval_note
+PITTA_2022	NCBI BioProject	PRJNA666417	Independent 3-NOP metagenome and metatranscriptome validation	no	Retrieve from NCBI SRA using the sample manifest supplied with Figure 9
+C452A_READS	NCBI SRA	ERR3525315	Raw-read validation of the HAP0021 C452A allele	no	Retrieve paired reads from ENA or NCBI SRA
+GTDB_R232	reference database	GTDB release R232	Taxonomic classification and archaeal marker alignment	no	Obtain from GTDB under provider terms
+KOFAM_2026_07_15	reference profiles	KOfam profiles downloaded 2026-07-15	MCR and accessory-protein annotation	no	Obtain from KEGG/KOfam under provider terms
+GENOME_RELEASE	Figshare DOI	10.6084/m9.figshare.TODO	447 target genomes and nested 146 representatives	pending	Replace after DOI reservation and rights audit
+MD_200NS_RELEASE	repository DOI	TODO	Corrected 200-ns trajectories checkpoints and source metrics	pending	Deposit after completion and frozen QA

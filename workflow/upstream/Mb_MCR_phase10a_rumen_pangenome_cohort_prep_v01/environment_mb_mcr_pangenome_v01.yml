@@ -1,0 +1,21 @@
+name: mb_mcr_pangenome
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - orthofinder=2.5.5
+  - diamond
+  - mcl
+  - mafft
+  - fasttree
+  - iqtree
+  - mmseqs2
+  - pandas
+  - biopython
+  - numpy
+  - scipy
+  - statsmodels
+  - scikit-learn
+  - joblib
+  - parallel

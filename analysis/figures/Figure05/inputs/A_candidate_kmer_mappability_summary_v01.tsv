@@ -1,0 +1,13 @@
+region	region_start_1based	region_end_1based	overlapping_candidate_kmers	unique_vs_competitors_kmers	unique_vs_competitors_fraction	globally_single_copy_kmers	globally_single_copy_fraction	maximum_competitor_copy_count	kmer_size
+whole_contig	1	7917	7887	7724	0.9793330797514898	7724	0.9793330797514898	6	31
+McrA_gene	2645	4300	1686	1655	0.9816132858837485	1655	0.9816132858837485	4	31
+focal_plus_minus_100bp	2842	3044	233	231	0.9914163090128756	231	0.9914163090128756	2	31
+focal_codon_overlapping_kmers	2942	2944	33	33	1.0	33	1.0	0	31
+left_500bp	1	500	500	500	1.0	500	1.0	0	31
+right_500bp	7418	7917	500	440	0.88	440	0.88	6	31
+whole_contig	1	7917	7867	7858	0.9988559806787848	7858	0.9988559806787848	2	51
+McrA_gene	2645	4300	1706	1700	0.9964830011723329	1700	0.9964830011723329	2	51
+focal_plus_minus_100bp	2842	3044	253	253	1.0	253	1.0	0	51
+focal_codon_overlapping_kmers	2942	2944	53	53	1.0	53	1.0	0	51
+left_500bp	1	500	500	500	1.0	500	1.0	0	51
+right_500bp	7418	7917	500	497	0.994	497	0.994	1	51

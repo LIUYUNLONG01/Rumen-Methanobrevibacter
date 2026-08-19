@@ -1,0 +1,39 @@
+{
+  "point_id": "nitrate_link_C1_C4_O5_N6__m120",
+  "scan_id": "nitrate_link_C1_C4_O5_N6",
+  "atom_indices_0based": [
+    0,
+    3,
+    4,
+    5
+  ],
+  "atom_names": [
+    "C1",
+    "C4",
+    "O5",
+    "N6"
+  ],
+  "target_angle_deg": -120.0,
+  "observed_angle_deg": -119.99992781741574,
+  "mmff_minimize_status": 0,
+  "input_xyz": "<HOST_PATH_REDACTED>/input_mmff_constrained_v01.xyz",
+  "input_sha256": "0d8a555b82794237c04c94a63be5f5f036632cff6a04d127e2d9803f550aeb5e",
+  "result_json": "<HOST_PATH_REDACTED>/qm_result_v01.json",
+  "stage": "DFT_SINGLE_POINT_ON_MMFF_CONSTRAINED_GEOMETRY",
+  "method": "B3LYP-D3(BJ)",
+  "basis": "def2-SVP",
+  "density_fitting": true,
+  "grid_level": 2,
+  "scf_converged": true,
+  "electronic_plus_nuclear_plus_d3_energy_hartree": -473.68849964330394,
+  "d3_energy_hartree": -0.017996100143426404,
+  "dipole_D": [
+    -1.8553890128099564,
+    3.888977187145739,
+    -0.794275327393299
+  ],
+  "dipole_magnitude_D": 4.381493494997068,
+  "wall_time_s": 3.8426852226257324,
+  "threads": 2,
+  "pyscf_log": "<HOST_PATH_REDACTED>/pyscf_v01.log"
+}

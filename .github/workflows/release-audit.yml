@@ -1,0 +1,28 @@
+name: release-audit
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lightweight-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile release utilities
+        run: |
+          python -m py_compile \
+            scripts/reproduce_figures.py \
+            scripts/reproduce_supplementary.py \
+            scripts/audit_release.py \
+            scripts/verify_figshare_release.py \
+            figshare_genomes/build_figshare_genome_release.py
+      - name: Check command registry
+        run: python scripts/reproduce_figures.py --figures all --dry-run
+      - name: Verify downloaded Figshare metadata
+        run: python scripts/verify_figshare_release.py figshare_genomes/server_release_v01
+      - name: Audit release candidate
+        run: python scripts/audit_release.py

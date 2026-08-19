@@ -1,0 +1,2 @@
+variant_haplotypes	variant_codon	variant_amino_acid	canonical_amino_acid	exact_unrooted_split	orientation	SH_aLRT	UFBoot	edge_label	support_interpretation
+MCRA_HAP0021;MCRA_HAP0025;MCRA_HAP0054	GCT	A	C	True	DESCENDANT_SIDE	83.1	92.0	83.1/92	moderate_support_below_80_95_joint_threshold

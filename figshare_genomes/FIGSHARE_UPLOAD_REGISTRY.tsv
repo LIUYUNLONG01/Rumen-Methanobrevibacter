@@ -1,0 +1,8 @@
+upload_order	artifact	bytes	sha256	local_or_server	publication_status
+1	Methanobrevibacter_all447_v01.tar.gz	205882108	6da82b4663f16ade2e16f5e06cac19f1d257513d82ab30e37784420fad66ccc4	server	HOLD_FOR_RIGHTS_REVIEW
+2	Methanobrevibacter_ANI99_reps146_v01.tar.gz	64678246	669f704010fd05e3355d8cab493abd8d1af97519b5c725dfdad18da99c466f99	server	HOLD_FOR_RIGHTS_REVIEW
+3	metadata/	NA	per-file values in MANIFEST_v01.tsv	local_and_server	READY
+4	MANIFEST_v01.tsv	3210	see GitHub release manifest	local_and_server	READY
+5	RELEASE_AUDIT_v01.json	677	see GitHub release manifest	local_and_server	READY
+6	README_FIGSHARE.md	NA	see GitHub release manifest	local	READY
+7	SOURCE_RIGHTS_AUDIT_TEMPLATE.tsv	NA	see GitHub release manifest	local	PENDING_COMPLETION

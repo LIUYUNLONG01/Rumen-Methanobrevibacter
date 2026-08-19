@@ -1,0 +1,54 @@
+{
+  "stage": "PREREGISTERED_GAFF2_MOLECULE_SPECIFIC_TORSION_FIT",
+  "target_atoms_0based": [
+    0,
+    3,
+    4,
+    5
+  ],
+  "target_atom_names": [
+    "C1",
+    "C4",
+    "O5",
+    "N6"
+  ],
+  "frozen_terms": "AM1-BCC charges and every base GAFF2 term",
+  "candidate_models": [
+    {
+      "periodicities": [
+        1
+      ],
+      "basis": "intercept plus cosine and sine Fourier terms"
+    },
+    {
+      "periodicities": [
+        1,
+        2
+      ],
+      "basis": "intercept plus cosine and sine Fourier terms"
+    },
+    {
+      "periodicities": [
+        1,
+        2,
+        3
+      ],
+      "basis": "intercept plus cosine and sine Fourier terms"
+    }
+  ],
+  "cross_validation": "leave one scan point out",
+  "selection_rule": "smallest maximum periodicity with LOO RMSE within 0.10 kcal/mol of minimum",
+  "acceptance_thresholds_kcal_mol": {
+    "loo_rmse_max": 1.5,
+    "postfit_profile_rmse_max": 1.0,
+    "postfit_profile_max_abs_error_max": 2.0,
+    "absolute_postfit_range_error_max": 1.5,
+    "sum_fourier_amplitudes_max": 10.0
+  },
+  "implementation": "separate OpenMM PeriodicTorsionForce on exact ligand atom indices",
+  "production_authorization": "PROHIBITED_UNTIL_FIT_QA_AND_REPRESENTATIVE_COMPLEX_QA_PASS",
+  "task_manifest": "<HOST_PATH_REDACTED>/targeted_scan_task_manifest_preregistered_v01.json",
+  "task_manifest_sha256": "b2a379757f509af4c3dbaf2b23a2b5008cb51524d2080bf9ce47d4e90003fdda",
+  "base_system_xml": "<HOST_PATH_REDACTED>/3NOP_GAFF220_AM1BCC_ligand_system_v01.xml",
+  "base_system_xml_sha256": "51d0679c1a09e0b16378a1f9d8e3fc5a5df4f06d5750b0ae05b5c024b95cbf6d"
+}

@@ -1,0 +1,21 @@
+check	status	detail
+haplotype_count	PASS	observed=69; expected=69
+MCRI_count	PASS	observed=49; expected=49
+MCRII_count	PASS	observed=14; expected=14
+unresolved_count	PASS	observed=6; expected=6
+heatmap_cells	PASS	observed=1173; expected=1173
+heatmap_sites	PASS	observed=17; expected=17
+PTM_sites	PASS	observed=6; expected=6
+PTM_invariant	PASS	observed=5; expected=5
+C452A_haplotypes	PASS	observed=3; expected=3
+fixed_differences	PASS	observed=67; expected=67
+fixed_mapped	PASS	observed=66; expected=66
+fixed_near5	PASS	observed=5; expected=5
+fixed_near10	PASS	observed=11; expected=11
+clade_support	PASS	SH-aLRT=83.1; UFBoot=92.0
+raw_templates	PASS	variant=31; canonical=0
+competitive_specificity	PASS	candidate_specific=31
+output_files	PASS	observed=19; expected=19
+main_png_dimensions	PASS	4552x4560 pixels at 600 dpi
+no_unsupported_fusion_claim	PASS	no fusion label rendered
+interpretation_guardrail	PASS	PTM state and catalytic effect explicitly remain untested

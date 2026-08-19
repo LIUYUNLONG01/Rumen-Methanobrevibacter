@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='189.92pt' height='184.25pt' viewBox='0 0 189.92 184.25'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHwxODkuOTJ8MC4wMHwxODQuMjU='>
+    <rect x='0.00' y='0.00' width='189.92' height='184.25' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwxODkuOTJ8MC4wMHwxODQuMjU=)'>
+<rect x='0.00' y='-0.000000000000028' width='189.92' height='184.25' style='stroke-width: 0.00; stroke: none;' />
+<polygon points='20.58,151.61 168.34,151.61 168.10,151.60 169.06,151.57 170.00,151.37 170.89,151.03 171.72,150.56 172.46,149.95 173.10,149.23 173.61,148.42 173.99,147.54 174.22,146.61 174.29,145.66 174.29,145.66 174.29,31.76 174.29,31.76 174.22,30.80 173.99,29.87 173.61,28.99 173.10,28.18 172.46,27.46 171.72,26.86 170.89,26.38 170.00,26.04 169.06,25.85 168.34,25.80 20.58,25.80 21.30,25.85 20.34,25.81 19.39,25.92 18.47,26.19 17.61,26.60 16.82,27.15 16.13,27.81 15.55,28.57 15.11,29.42 14.80,30.33 14.65,31.28 14.63,31.76 14.63,145.66 14.65,145.18 14.65,146.14 14.80,147.08 15.11,147.99 15.55,148.84 16.13,149.60 16.82,150.27 17.61,150.81 18.47,151.22 19.39,151.49 20.34,151.60 ' style='stroke-width: 0.60; stroke: #7F9F94; fill: #EEF5F1;' />
+<polygon points='38.88,132.87 153.37,132.87 153.13,132.87 154.09,132.83 155.03,132.64 155.92,132.30 156.75,131.82 157.50,131.21 158.13,130.50 158.64,129.69 159.02,128.80 159.25,127.87 159.33,126.92 159.33,126.92 159.33,54.51 159.33,54.51 159.25,53.55 159.02,52.62 158.64,51.74 158.13,50.93 157.50,50.22 156.75,49.61 155.92,49.13 155.03,48.79 154.09,48.60 153.37,48.56 38.88,48.56 39.60,48.60 38.64,48.56 37.69,48.68 36.77,48.94 35.90,49.35 35.11,49.90 34.42,50.56 33.85,51.33 33.40,52.18 33.10,53.08 32.94,54.03 32.93,54.51 32.93,126.92 32.94,126.44 32.94,127.40 33.10,128.34 33.40,129.25 33.85,130.10 34.42,130.87 35.11,131.53 35.90,132.07 36.77,132.49 37.69,132.75 38.64,132.87 ' style='stroke-width: 0.56; stroke: #4D8E83; fill: #D6E8E2;' />
+<polygon points='62.16,102.09 131.75,102.09 131.51,102.09 132.47,102.05 133.41,101.86 134.30,101.52 135.13,101.04 135.88,100.43 136.51,99.71 137.02,98.90 137.40,98.02 137.63,97.09 137.70,96.14 137.70,96.14 137.70,70.57 137.70,70.57 137.63,69.61 137.40,68.68 137.02,67.80 136.51,66.99 135.88,66.28 135.13,65.67 134.30,65.19 133.41,64.85 132.47,64.66 131.75,64.62 62.16,64.62 62.88,64.66 61.92,64.62 60.97,64.74 60.05,65.00 59.19,65.41 58.40,65.96 57.71,66.62 57.13,67.39 56.69,68.24 56.38,69.14 56.23,70.09 56.21,70.57 56.21,96.14 56.23,95.66 56.23,96.62 56.38,97.56 56.69,98.47 57.13,99.32 57.71,100.08 58.40,100.75 59.19,101.29 60.05,101.70 60.97,101.97 61.92,102.09 ' style='stroke-width: 0.60; stroke: #FFFFFF; fill: #67A096;' />
+<polygon points='93.72,127.52 150.08,127.52 149.91,127.52 150.60,127.49 151.27,127.35 151.91,127.11 152.50,126.77 153.03,126.33 153.48,125.82 153.85,125.24 154.12,124.61 154.28,123.95 154.34,123.27 154.34,123.27 154.34,113.03 154.34,113.03 154.28,112.35 154.12,111.69 153.85,111.06 153.48,110.48 153.03,109.97 152.50,109.53 151.91,109.19 151.27,108.95 150.60,108.81 150.08,108.78 93.72,108.78 94.24,108.81 93.55,108.79 92.87,108.87 92.22,109.06 91.60,109.35 91.04,109.74 90.54,110.21 90.13,110.76 89.81,111.37 89.60,112.02 89.49,112.69 89.47,113.03 89.47,123.27 89.49,122.92 89.49,123.61 89.60,124.28 89.81,124.93 90.13,125.54 90.54,126.09 91.04,126.56 91.60,126.95 92.22,127.24 92.87,127.43 93.55,127.52 ' style='stroke-width: 0.60; stroke: #30383E; fill: #FFFFFF;' />
+<text x='23.78' y='37.10' style='font-size: 7.26px; font-weight: bold;fill: #172027; font-family: "Arial";' textLength='42.59px' lengthAdjust='spacingAndGlyphs'>Tier C  1,147</text>
+<text x='23.78' y='45.96' style='font-size: 5.83px; font-style: italic;fill: #66727B; font-family: "Arial";' textLength='72.22px' lengthAdjust='spacingAndGlyphs'>model-dependent sensitivity</text>
+<text x='40.41' y='59.85' style='font-size: 7.26px; font-weight: bold;fill: #172027; font-family: "Arial";' textLength='36.55px' lengthAdjust='spacingAndGlyphs'>Tier B  683</text>
+<text x='40.41' y='68.71' style='font-size: 5.83px; font-style: italic;fill: #30383E; font-family: "Arial";' textLength='59.91px' lengthAdjust='spacingAndGlyphs'>preferred persistent set</text>
+<text x='96.96' y='83.94' text-anchor='middle' style='font-size: 7.26px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='36.02px' lengthAdjust='spacingAndGlyphs'>Tier A  248</text>
+<text x='96.96' y='92.75' text-anchor='middle' style='font-size: 5.69px; font-style: italic;fill: #FFFFFF; font-family: "Arial";' textLength='56.83px' lengthAdjust='spacingAndGlyphs'>conservative observed</text>
+<text x='121.90' y='116.88' text-anchor='middle' style='font-size: 5.83px;fill: #172027; font-family: "Arial";' textLength='26.88px' lengthAdjust='spacingAndGlyphs'>162 stable</text>
+<text x='121.90' y='123.59' text-anchor='middle' style='font-size: 5.83px;fill: #172027; font-family: "Arial";' textLength='29.47px' lengthAdjust='spacingAndGlyphs'>single-copy</text>
+<text x='15.94' y='9.85' style='font-size: 8.20px; font-weight: bold;fill: #172027; font-family: "Arial";' textLength='151.88px' lengthAdjust='spacingAndGlyphs'>Nested persistent-family evidence tiers</text>
+<text x='2.99' y='166.79' style='font-size: 5.35px;fill: #66727B; font-family: "Arial";' textLength='94.50px' lengthAdjust='spacingAndGlyphs'>Tier A is nested within Tier B and Tier C.</text>
+<text x='2.99' y='173.47' style='font-size: 5.35px;fill: #66727B; font-family: "Arial";' textLength='132.11px' lengthAdjust='spacingAndGlyphs'>The 162-family stable single-copy set is a Tier B subset.</text>
+<text x='2.99' y='180.15' style='font-size: 5.35px;fill: #66727B; font-family: "Arial";' textLength='88.27px' lengthAdjust='spacingAndGlyphs'>Tier B is the primary downstream set.</text>
+<text x='2.99' y='7.44' text-anchor='middle' style='font-size: 9.65px; font-weight: bold;fill: #172027; font-family: "Arial";' textLength='5.89px' lengthAdjust='spacingAndGlyphs'>d</text>
+</g>
+</g>
+</svg>

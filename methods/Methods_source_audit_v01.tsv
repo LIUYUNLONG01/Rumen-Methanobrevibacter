@@ -1,0 +1,24 @@
+methods_section	primary_frozen_source	secondary_source	confidence	known_correction
+Candidate genome collection	瘤胃来源_Methanobrevibacter_1119候选基因组整理报告.docx	Manuscript_Microbiome_preMD_v01.md	HIGH	None
+CheckM2 and source quality	瘤胃来源_Methanobrevibacter_1119候选基因组整理报告.docx	Figure1 frozen source tables	HIGH	Project tiers are not complete MIMAG classes
+GTDB taxonomy and species trees	README_Phase7A统一重建ar53_MSA_v02.md	GTDB-Tk execution scripts	HIGH	Use GTDB-Tk 2.7.2/R232
+ANI dereplication	瘤胃来源_Methanobrevibacter_1119候选基因组整理报告.docx	Mb_MCR_phase5b skani records	HIGH	Use representative-centred quality-aware clustering
+MCR extraction	README_Phase4_MCR提取与操纵子识别.md	12_prodigal_array.sbatch	HIGH	Standard pipeline used translation table 11
+McrA phylogeny	30_run_mcra_phylogeny_nohup.sh	README_Phase5A_McrA系统发育.md	HIGH	None
+McrABG phylogeny	43_run_mcrabg_phylogeny_nohup.sh	README_Phase5C_稳健去冗余与McrABG树.md	HIGH	None
+Pangenome	Figure2_methods_v02.md	Figure2 source data and scripts	HIGH	None
+Pangenome sensitivity	02_supplementary_evidence_v01	Figure2 supplementary source data	HIGH	None
+Linked HypA architecture	Figure03_HypA_recruitment_v02_REP04_corrected	Mb_MCR_phase10l_mosaic_promoter_freeze_v01	HIGH	Do not infer intact-cassette transfer
+HypA structure prediction	README_Phase10M_paired_HypA结构比较.md	190_run_phase10m_prediction_slurm_v01.sbatch	HIGH	Apo monomers only
+HypA structure metrics	194_finalize_phase10m_gpu_structure_v03.py	183_analyze_phase10m_paired_HypA_structures_v02.py	HIGH	Pairwise-distance P values are exploratory
+C452A allele validation	107_run_single_A_project_run_v04.sh	112_extract_and_competitively_remap_v01.sh	HIGH	Actual aligner was minimap2, not BWA
+MCR receptor prediction	Figure6_phase1_execution_v02.md	Mb_MCR_Figure6_GPU_postprocess_v05	MEDIUM_HIGH	Old REP04 fusion branch superseded
+REP04 correction	REP04_structural_impact_report_CN_EN_v01.md	MD_METHODS_REP04_CORRECTED_EN_CN_v03.md	HIGH	Use HAP0127 dual-background MCRII
+Static connected-probe analysis	381_compute_state_geometry_robustness_v02.py	Figure06 v04 editorial source tables	HIGH	Static geometry only
+3-NOP local refinement	Methods_CN_EN_v02.md	Figure07 frozen scripts	HIGH	Ni excluded from empirical scoring
+Corrected MD protocol	MD_METHODS_REP04_CORRECTED_EN_CN_v03.md	REP04 postprocessing protocol	HIGH	Old REP04 trajectories excluded
+100-ns whole/unwrapped/aligned analysis	formal_MD_convergence_decision_v01.json	formal_MD_analysis_summary_CN_v01.md	HIGH	Current local aggregate predates corrected REP04 substitution; protocol and thresholds retained
+Pitta broad in vivo validation	PITTA_METHODS_RESULTS_EN_CN_v01.md	Figure9 source data and QA	HIGH	Strict primary endpoint not estimable
+Pitta fine-state audit	fine_state	ExtendedData12 source data	HIGH	No fine-state model fitted
+Excluded paired within-genome exploration	EXCLUSION_NOTICE.md	None	EXCLUDED	Do not cite or use as ED13
+

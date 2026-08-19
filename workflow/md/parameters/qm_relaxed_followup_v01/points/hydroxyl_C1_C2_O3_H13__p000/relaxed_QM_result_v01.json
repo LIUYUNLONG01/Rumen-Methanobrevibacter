@@ -1,0 +1,43 @@
+{
+  "point_id": "hydroxyl_C1_C2_O3_H13__p000",
+  "scan_id": "hydroxyl_C1_C2_O3_H13",
+  "target_angle_deg": 0.0,
+  "selection_reason": "QM_MAXIMUM",
+  "atom_indices_0based": [
+    0,
+    1,
+    2,
+    12
+  ],
+  "atom_names": [
+    "C1",
+    "C2",
+    "O3",
+    "H13"
+  ],
+  "input_xyz": "<HOST_PATH_REDACTED>/input_mmff_constrained_v01.xyz",
+  "screen_result_json": "<HOST_PATH_REDACTED>/qm_result_v01.json",
+  "stage": "CONSTRAINED_RELAXED_DFT_WITH_LARGER_BASIS_FINAL_ENERGY",
+  "optimization_method": "B3LYP-D3(BJ)/def2-SVP",
+  "final_single_point_method": "B3LYP-D3(BJ)/def2-TZVP",
+  "optimization_converged": true,
+  "final_scf_converged": true,
+  "final_energy_hartree": -474.2527753052849,
+  "final_d3_energy_hartree": -0.018215003137012433,
+  "final_dipole_D": [
+    -1.707285844652222,
+    0.8618265731414753,
+    -0.8482586476840552
+  ],
+  "final_dipole_magnitude_D": 2.092155044659313,
+  "observed_optimized_angle_deg": -0.0003303052612539004,
+  "constraint_error_deg": 0.0003303052612579904,
+  "optimized_xyz": "<HOST_PATH_REDACTED>/optimized_constrained_B3LYPD3_def2SVP_v01.xyz",
+  "optimized_xyz_sha256": "1f5c85ec7bfb3734623b44c2c920241e12a93777b6e8e25f075e7af25ded6d1f",
+  "constraint_file": "<HOST_PATH_REDACTED>/geometric_constraint_v01.txt",
+  "optimization_log": "<HOST_PATH_REDACTED>/pyscf_optimization_v01.log",
+  "final_single_point_log": "<HOST_PATH_REDACTED>/pyscf_final_def2TZVP_v01.log",
+  "wall_time_s": 88.36530089378357,
+  "threads": 2,
+  "result_json": "<HOST_PATH_REDACTED>/relaxed_QM_result_v01.json"
+}

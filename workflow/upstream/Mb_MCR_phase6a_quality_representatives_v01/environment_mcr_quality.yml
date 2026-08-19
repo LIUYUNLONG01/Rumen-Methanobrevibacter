@@ -1,0 +1,12 @@
+name: mb_mcr_quality
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - checkm2=1.1.0
+  - pandas>=2.2
+  - numpy>=1.26
+  - biopython>=1.83
+  - seqkit>=2.8

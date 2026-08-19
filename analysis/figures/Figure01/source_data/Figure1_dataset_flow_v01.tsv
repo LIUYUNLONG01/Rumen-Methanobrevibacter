@@ -1,0 +1,4 @@
+stage_order	stage	count	unit
+1	Frozen source snapshot	1119	genomes
+2	GTDB-confirmed Methanobrevibacter	447	genomes
+3	ANI99/AF50 clustering	146	clusters

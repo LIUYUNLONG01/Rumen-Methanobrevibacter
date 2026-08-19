@@ -1,0 +1,7 @@
+receptor_id	display_label	strict_consensus_count_of_8	consensus_bottleneck_median_A	conditions_open_at_probe1_0A_consensus	refinement_status	plot_x_A	left_censored	plotting_note
+REP01	paired MCRI	0	0.0	0	GEOMETRY_ONLY_NO_DUAL_SCORE_SUPPORT	0.35	True	display coordinate only; left-censored <0.40 A
+REP02	paired MCRII	2	1.2	4	PASS_LOCAL_REFINEMENT	1.2	False	observed value
+REP03	C452A MCRII	1	1.15	4	LIMITED_SINGLE_CONFORMER_SUPPORT	1.15	False	observed value
+REP04	HAP0127 dual-background MCRII	5	1.375	4	PASS_LOCAL_REFINEMENT	1.375	False	observed value
+REP05	MCRI-only	2	1.1	4	PASS_LOCAL_REFINEMENT	1.1	False	observed value
+REP06	MCRII-only	4	0.825	0	PASS_LOCAL_REFINEMENT	0.825	False	observed value

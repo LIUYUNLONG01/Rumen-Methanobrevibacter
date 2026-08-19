@@ -1,0 +1,15 @@
+source_group	genome_count	resource_title	resource_url_or_accession	original_licence	redistribution_allowed	required_attribution	reviewer	review_date	status	notes
+PRJEB81441_GCA	129	TODO	PRJEB81441	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Includes accession-linked assemblies; verify each original record
+global_ruminant_gastrointestinal_MAG_catalog	126	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve catalog publication and repository terms
+host_specific_MAG_cattle	111	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve contributing resource terms
+rumen_MAG_catalog	29	TODO	PRJEB31266	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve catalog publication and repository terms
+direct_ENA_WGS_like	26	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Audit individual ENA/WGS accessions
+host_specific_MAG_yak	7	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve contributing resource terms
+host_specific_MAG_goat	5	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve contributing resource terms
+rumen_BGC_MAG_catalog	5	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve catalog publication and repository terms
+host_specific_MAG_buffalo	2	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve contributing resource terms
+Japanese_Black_cattle_rumen_MAG	2	TODO	Figshare record TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Verify Figshare item licence and attribution
+goat_rumen_milk_fat_MAG_catalog	2	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve catalog publication and repository terms
+host_specific_MAG_moose	1	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve contributing resource terms
+cultured_isolate_reference	1	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Audit the assembly record and culture collection citation
+Bos_indicus_feed_restricted_rumen_MAG	1	TODO	TODO	TODO	TODO	TODO	TODO	YYYY-MM-DD	PENDING	Resolve source publication and repository terms

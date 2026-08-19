@@ -1,0 +1,5 @@
+metric	value	expected	status
+Pitta_paired_metaG_metaT_samples	24	24	PASS
+aggregation_QA_failures	0	0	PASS
+model_QA_failures	0	0	PASS
+Pitta_figure_assets	12	12	PASS

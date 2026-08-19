@@ -1,0 +1,9 @@
+metric	value	expected	status
+analysis_scope	pitta	pitta	PASS
+classification_summaries	48	48	PASS
+ignored_other_scope_classifications	9	descriptive	INFO
+metadata_unmatched_runs	0	0	PASS
+missing_expected_runs	0	0	PASS
+Pitta_complete_RNA_DNA_pairs	24	24	PASS
+Choi_metaG_samples	0	not in scope	INFO_NOT_IN_SCOPE
+ratio_quantifiable_samples	19	descriptive	INFO

@@ -1,0 +1,2 @@
+project	cohort	animals_control	animals_3NOP	dose_mg_kg_DM	weeks	paired_metaG_metaT_animal_weeks	broad_state_endpoint	primary_gate_status	main_analysis_role
+PRJNA666417	Pitta2022 dairy longitudinal	4	4	60	4,8,12	24	log2(MCRII:MCRI)	NOT_ESTIMABLE	all-sample sensitivity

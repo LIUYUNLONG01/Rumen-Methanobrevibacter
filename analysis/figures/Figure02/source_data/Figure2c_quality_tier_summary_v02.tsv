@@ -1,0 +1,4 @@
+quality_tier	quality_label	genomes	completeness_median	protein_count_median	families_present_median	assigned_fraction_median
+BELOW_MQ	Below MQ	184	56.285	1179.5	1030.0	0.9916666595221704
+HQ_ANALYSIS_90_5	HQ	61	94.81	1920.0	1629.0	0.9989200863930886
+MQ_ANALYSIS_70_10	MQ	202	79.67	1764.0	1466.0	0.9942374149614683

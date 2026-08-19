@@ -1,0 +1,6 @@
+component	alignment_start_1based	alignment_end_1based	alignment_length
+triple_concat_cds	1	2682	2682
+triple_HypA_intergenic	2683	4634	1952
+HypA_cds	4635	5000	366
+HypA_mcrB_intergenic	5001	6732	1732
+mcrB_cds	6733	8142	1410

@@ -1,0 +1,7 @@
+site_code	modification	PDB_auth_position	reference_sequence_index	expected_parent_aa	functional_region	priority
+MHS257	1-N-methylhistidine	257	256	H	active_site_PTM	core_conserved
+AGM271	5-(S)-methylarginine	271	270	R	active_site_PTM	core_conserved
+MGN400	2-(S)-methylglutamine	400	399	Q	active_site_PTM	variable_PTM
+GL3_445	thioglycine	445	444	G	active_site_PTM	core_conserved
+DYA450	didehydroaspartate	450	449	D	active_site_PTM	variable_PTM
+SMC452	S-methylcysteine	452	451	C	active_site_PTM	variable_PTM

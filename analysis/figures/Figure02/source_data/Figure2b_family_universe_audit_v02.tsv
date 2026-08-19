@@ -1,0 +1,4 @@
+category	family_count	denominator	fraction_of_complete_universe	interpretation
+Assigned orthogroups	7782	17673	0.440332710914955	Orthogroup-assigned families before short-protein filtering
+Unassigned singleton families	9891	17673	0.559667289085045	One unassigned protein per family in the complete family universe
+Assigned, non-short-dominated families used for openness	6777	17673	0.3834663045323375	Primary quality-controlled family universe in panels a and b

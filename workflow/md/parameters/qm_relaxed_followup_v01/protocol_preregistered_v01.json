@@ -1,0 +1,16 @@
+{
+  "stage": "RELAXED_QM_FOLLOWUP",
+  "selection_frozen_before_results": "<HOST_PATH_REDACTED>/relaxed_QM_followup_manifest_v01.tsv",
+  "optimization_method": "B3LYP-D3(BJ)/def2-SVP",
+  "final_single_point_method": "B3LYP-D3(BJ)/def2-TZVP",
+  "constraint": "one registered dihedral fixed; all remaining coordinates relaxed",
+  "optimization_thresholds": {
+    "energy_hartree": 1e-06,
+    "gradient_rms_hartree_per_bohr": 0.0003,
+    "gradient_max_hartree_per_bohr": 0.00045,
+    "displacement_rms_A": 0.0012,
+    "displacement_max_A": 0.0018
+  },
+  "required_constraint_error_deg": "<= 0.25",
+  "production_authorization": "PROHIBITED_UNTIL_AGGREGATED_QA_AND_COMPLEX_VALIDATION"
+}

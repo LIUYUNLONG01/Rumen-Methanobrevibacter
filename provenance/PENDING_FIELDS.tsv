@@ -1,0 +1,12 @@
+field	required_for	target_file	status	note
+author_names	GitHub_and_Figshare	CITATION.cff.template	PENDING	Use final manuscript order
+author_ORCIDs	GitHub_and_Figshare	CITATION.cff.template	PENDING	Validate all ORCID identifiers
+affiliations	Figshare	figshare_item_metadata_template.json	PENDING	Use journal wording
+corresponding_email	GitHub_and_Figshare	README.md	PENDING	Do not expose until approved
+github_url	manuscript_and_release	multiple	COMPLETE	https://github.com/LIUYUNLONG01/Rumen-Methanobrevibacter
+code_archive_DOI	manuscript	DATA_AVAILABILITY_TEMPLATE.md	PENDING	Archive tagged GitHub release
+figshare_DOI	manuscript_and_release	multiple	PENDING	Reserve before manuscript submission
+MD_archive_DOI	manuscript	DATA_AVAILABILITY_TEMPLATE.md	PENDING	Create after corrected 200-ns freeze
+data_licence	GitHub_and_Figshare	LICENSE_DATA.md	PENDING	Recommended CC BY 4.0 for original derived data
+source_rights	Figshare	SOURCE_RIGHTS_AUDIT_TEMPLATE.tsv	PENDING	Must pass before genome sequence publication
+Figure08_200ns	GitHub_and_manuscript	analysis/figures/Figure08	PENDING	Replace placeholder after all formal runs and QA complete

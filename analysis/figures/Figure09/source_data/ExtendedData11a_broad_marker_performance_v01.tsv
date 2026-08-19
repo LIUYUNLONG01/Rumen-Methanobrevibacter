@@ -1,0 +1,6 @@
+metric	value	gate	group
+MCRI precision	0.988234	0.95	MCRI
+MCRI cluster recall	0.916195	0.8	MCRI
+MCRII precision	0.975199	0.95	MCRII
+MCRII cluster recall	0.826765	0.8	MCRII
+Non-MCR specificity	1.0	0.99	Negative control

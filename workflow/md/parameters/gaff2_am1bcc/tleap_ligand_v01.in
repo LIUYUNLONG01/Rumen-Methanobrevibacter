@@ -1,0 +1,7 @@
+source leaprc.gaff2
+LIG = loadmol2 3NOP_GAFF2_AM1BCC_v01.mol2
+loadamberparams 3NOP_GAFF2_AM1BCC_v01.frcmod
+check LIG
+saveoff LIG 3NOP_GAFF2_AM1BCC_v01.lib
+saveamberparm LIG 3NOP_GAFF2_AM1BCC_ligand_v01.prmtop 3NOP_GAFF2_AM1BCC_ligand_v01.inpcrd
+quit

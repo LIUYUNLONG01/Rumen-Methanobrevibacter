@@ -1,0 +1,9 @@
+audit_metric	short_label	ANI99_cluster_count	cluster_fraction
+MCR-status heterogeneous clusters	"MCR-status
+heterogeneous"	35	0.23972602739726026
+MCR-context representative differs from genome representative	"Context rep.
+changed"	27	0.18493150684931506
+Genome representative misses available strict McrA	"Genome rep. misses
+strict McrA"	18	0.1232876712328767
+Genome representative misses available strict McrABG	"Genome rep. misses
+strict McrABG"	19	0.13013698630136986

@@ -1,0 +1,12 @@
+metric	value	interpretation
+focal_codon_templates	31.0	Templates with a high-quality candidate focal-codon observation
+focal_variant_AGC_templates	31.0	Templates supporting the C452A genomic codon
+focal_canonical_ACA_templates	0.0	Templates supporting the canonical-Cys genomic codon
+focal_candidate_only_templates	30.0	No alternative competition-panel contig had a qualifying alignment
+focal_candidate_unique_best_templates	1.0	Candidate score exceeded the best alternative by at least 10
+focal_candidate_weak_best_templates	0.0	Candidate was best, but the score margin was below 10
+focal_tied_best_templates	0.0	Candidate tied with an alternative
+focal_competitor_best_templates	0.0	An alternative contig scored higher
+focal_candidate_specific_templates	31.0	Candidate-only plus candidate unique-best templates
+focal_candidate_specific_fraction	1.0	Correct specificity fraction; replaces the incomplete v01 unique-best-only fraction
+focal_candidate_supported_fraction	1.0	Candidate-only, unique-best, and weak-best templates combined

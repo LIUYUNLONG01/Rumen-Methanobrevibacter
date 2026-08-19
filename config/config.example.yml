@@ -1,0 +1,13 @@
+project_root: /absolute/path/to/Methanobrevibacter_MCR_reproducibility_v01
+external_data:
+  gtdb_r232: /absolute/path/to/GTDB_R232
+  kofam_profiles: /absolute/path/to/kofam_profiles
+  pitta_reads: /absolute/path/to/PRJNA666417
+  c452a_reads: /absolute/path/to/ERR3525315
+hpc:
+  scheduler: slurm
+  cpu_partition: AMD_9654
+  gpu_partition: NV_4090D
+  exclude_nodes: []
+release:
+  figshare_output: /absolute/path/to/figshare_genomes_v01
