@@ -1,0 +1,185 @@
+{
+  "absolute_metric_tolerance_A": 0.01,
+  "all_aligned_DCD_frames_scanned": true,
+  "all_verified_pass": true,
+  "audit_script_sha256": "a49769d0c3d941ca43edad6fdad68957870d6fa06ab80c2149dcd46273076822",
+  "homology_map_sha256": "b8c995975a037d3ab13a1b856bbe857755839dfb81e6d5d4c818cff2e332f071",
+  "manifest_sha256": "88ba0ca4b05909b5bb2ed515a8458d7855b610f517d9674f95672ad6b2b0c889",
+  "missing_aligned_DCDs": [
+    "REP01_NITRATE_PROD_R2",
+    "REP01_NITRATE_PROD_R3",
+    "REP01_HYDROXYL_PROD_R1",
+    "REP01_HYDROXYL_PROD_R2",
+    "REP01_HYDROXYL_PROD_R3",
+    "REP02_NITRATE_PROD_R1",
+    "REP02_NITRATE_PROD_R2",
+    "REP02_NITRATE_PROD_R3",
+    "REP02_HYDROXYL_PROD_R1",
+    "REP02_HYDROXYL_PROD_R2",
+    "REP02_HYDROXYL_PROD_R3",
+    "REP03_NITRATE_PROD_R1",
+    "REP03_NITRATE_PROD_R2",
+    "REP03_NITRATE_PROD_R3",
+    "REP03_HYDROXYL_PROD_R1",
+    "REP03_HYDROXYL_PROD_R2",
+    "REP03_HYDROXYL_PROD_R3",
+    "REP04_NITRATE_PROD_R1",
+    "REP04_NITRATE_PROD_R2",
+    "REP04_NITRATE_PROD_R3",
+    "REP04_HYDROXYL_PROD_R1",
+    "REP04_HYDROXYL_PROD_R2",
+    "REP04_HYDROXYL_PROD_R3",
+    "REP05_NITRATE_PROD_R1",
+    "REP05_NITRATE_PROD_R2",
+    "REP05_NITRATE_PROD_R3",
+    "REP05_HYDROXYL_PROD_R1",
+    "REP05_HYDROXYL_PROD_R2",
+    "REP05_HYDROXYL_PROD_R3",
+    "REP06_NITRATE_PROD_R1",
+    "REP06_NITRATE_PROD_R2",
+    "REP06_NITRATE_PROD_R3",
+    "REP06_HYDROXYL_PROD_R1",
+    "REP06_HYDROXYL_PROD_R2",
+    "REP06_HYDROXYL_PROD_R3"
+  ],
+  "per_run_analysis_script_sha256": "1205299d5ed065e1a79cd95d3a26b7257352bed04a0cbd62b306096d6af2e9e1",
+  "production_source_DCD_hash_verification_pass": true,
+  "protocol_sha256": "0432a20e587dd1438fd4db63f4ec5fff28cd6f4cc42c16aa12b8d67c4a9357b2",
+  "registered_trajectories": 36,
+  "runs": [
+    {
+      "aligned_DCD_bytes": 1824432276,
+      "aligned_DCD_sha256": "5fcb8d9bcf9ced8a25d34c7a20922b80332a1c2ba87c24846add71a604f5cead",
+      "all_frame_coordinates_finite": true,
+      "array_index": 0,
+      "atom_count": 38007,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 2.3225711286067963,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.3225709795951843
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.9135279059410095,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.9135279059410095
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.189226895570755,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.189226895570755
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.065397948026657,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.065398097038269
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0617851614952087,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.061784863471985
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0632675290107727,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.063267230987549
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0950284600257874,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0950283110141754
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0970749855041504,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0970749855041504
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0309963822364807,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0309963822364807
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0332209765911102,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.033221572637558
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0969824492931366,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0969824492931366
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 7.1668171882629395,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 7.166817784309387
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.219938576221466,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.219938576221466
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 8.378531336784363,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 8.378531336784363
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.031547576189041,
+            "absolute_difference_A": 1.6391277313232422e-06,
+            "frame_table_A": 2.0315492153167725
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.026721239089966,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.026721239089966
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0498736202716827,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0498739182949066
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0865146815776825,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0865148305892944
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1113871037960052,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1113871037960052
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.083631306886673,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.083631604909897
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.057884782552719,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.057884633541107
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0756207406520844,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0756205916404724
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.6391277313232422e-06,
+      "run_id": "REP01_NITRATE_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    }
+  ],
+  "schema_version": "formal-aligned-DCD-output-audit-200ns-v01",
+  "timestamp_utc": "2026-08-20T01:02:56.261125+00:00",
+  "total_verified_frames": 4000,
+  "verified_aligned_DCDs": 1,
+  "verified_source_DCD_chunks": 200
+}

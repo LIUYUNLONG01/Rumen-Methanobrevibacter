@@ -1,0 +1,86 @@
+{
+  "schema_version": "mbmcr-200ns-analysis-launch-registry-v01",
+  "timestamp_utc": "2026-08-20T01:09:29Z",
+  "server": "private_slurm_cluster",
+  "path_policy": "Host paths replaced by MBMCR_PROJECT_ROOT for public portability",
+  "project_root": "${MBMCR_PROJECT_ROOT}",
+  "production_root": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/REP04_table11_correction_v01/results/formal_production_REP04_corrected_hybrid_v02",
+  "analysis_pipeline_root": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/200ns_extension_v01/analysis_pipeline_v01",
+  "analysis_output_root": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/200ns_extension_v01/formal_DCD_analysis_whole_unwrapped_aligned_200ns_v01",
+  "production_repair": {
+    "job_id": "3343069_8",
+    "run_id": "REP02_NITRATE_PROD_R3",
+    "resume_from_completed_ns": 127,
+    "target_ns": 200,
+    "partition": "NV_4090D",
+    "excluded_node": "gpu04"
+  },
+  "interim_completion_audit": {
+    "job_id": "3343166",
+    "partition": "AMD_9654"
+  },
+  "smoke_tests": {
+    "per_run_analysis": {
+      "job_id": "3343177_0",
+      "run_id": "REP01_NITRATE_PROD_R1",
+      "status": "COMPLETED",
+      "frames": 4000,
+      "F430_QA_pass": true
+    },
+    "independent_aligned_DCD_audit": {
+      "job_id": "3343215",
+      "status": "COMPLETED",
+      "all_verified_pass": true
+    },
+    "aggregate": {
+      "job_id": "3343216",
+      "status": "COMPLETED",
+      "expected_release_status": "INTERIM_1_OF_36"
+    }
+  },
+  "formal_dependency_chain": [
+    {
+      "stage": "source_completion_audit",
+      "job_id": "3343234",
+      "dependency": "afterok:3343069",
+      "partition": "AMD_9654"
+    },
+    {
+      "stage": "whole_unwrapped_aligned_per_run_analysis",
+      "job_id": "3343235",
+      "array": "0-35%18",
+      "dependency": "afterok:3343234",
+      "partition": "AMD_9A14"
+    },
+    {
+      "stage": "independent_aligned_DCD_audit",
+      "job_id": "3343236",
+      "dependency": "afterok:3343235",
+      "partition": "AMD_9A14"
+    },
+    {
+      "stage": "final_aggregate",
+      "job_id": "3343261",
+      "dependency": "afterok:3343236",
+      "partition": "AMD_9654"
+    }
+  ],
+  "frozen_script_sha256": {
+    "audit_completed_formal_md_200ns_v01.py": "b9bbfcb7f83080b89673cf2dec891fc6e99b11e881efcd10f0d87e3c7cdf7661",
+    "analyze_formal_DCD_whole_unwrapped_aligned_200ns_v01.py": "1205299d5ed065e1a79cd95d3a26b7257352bed04a0cbd62b306096d6af2e9e1",
+    "audit_aligned_DCD_outputs_200ns_v01.py": "a49769d0c3d941ca43edad6fdad68957870d6fa06ab80c2149dcd46273076822",
+    "aggregate_formal_DCD_analysis_200ns_v01.py": "bd8a4e7ecfa7b21b120a256ca6e5c2ad1dad1208a93b5f956868ec336b3b5dd7"
+  },
+  "analysis_windows_ns": {
+    "primary": [20, 200],
+    "extension_validation": [100, 200],
+    "original_comparison": [20, 100],
+    "within_trajectory_blocks": [[160, 180], [180, 200]]
+  },
+  "policy": {
+    "registered_trajectories": 36,
+    "selective_exclusion_allowed": false,
+    "CPU_partitions": ["AMD_9A14", "AMD_9654"],
+    "SMP_used": false
+  }
+}

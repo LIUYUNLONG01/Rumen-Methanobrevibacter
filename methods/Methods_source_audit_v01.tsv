@@ -17,8 +17,7 @@ REP04 correction	REP04_structural_impact_report_CN_EN_v01.md	MD_METHODS_REP04_CO
 Static connected-probe analysis	381_compute_state_geometry_robustness_v02.py	Figure06 v04 editorial source tables	HIGH	Static geometry only
 3-NOP local refinement	Methods_CN_EN_v02.md	Figure07 frozen scripts	HIGH	Ni excluded from empirical scoring
 Corrected MD protocol	MD_METHODS_REP04_CORRECTED_EN_CN_v03.md	REP04 postprocessing protocol	HIGH	Old REP04 trajectories excluded
-100-ns whole/unwrapped/aligned analysis	formal_MD_convergence_decision_v01.json	formal_MD_analysis_summary_CN_v01.md	HIGH	Current local aggregate predates corrected REP04 substitution; protocol and thresholds retained
+Corrected 200-ns whole/unwrapped/aligned analysis	formal_MD_200ns_aggregate_summary_v01.json	Figure8_200ns_independent_audit_v01.json	HIGH	36/36 trajectories and 144000 frames verified; 0/12 cells passed all convergence gates
 Pitta broad in vivo validation	PITTA_METHODS_RESULTS_EN_CN_v01.md	Figure9 source data and QA	HIGH	Strict primary endpoint not estimable
 Pitta fine-state audit	fine_state	ExtendedData12 source data	HIGH	No fine-state model fitted
 Excluded paired within-genome exploration	EXCLUSION_NOTICE.md	None	EXCLUDED	Do not cite or use as ED13
-

@@ -2,7 +2,7 @@
 
 ## Level 1: exact figure redraw
 
-Figures 1-7 and 9 can be regenerated from the frozen compact source tables and
+Figures 1-9 can be regenerated from the frozen compact source tables and
 structure renders included in this repository. The unified command is
 `python scripts/reproduce_figures.py --figures all`. Numerical and render QA
 files are written inside each figure directory.
@@ -22,6 +22,8 @@ paths and resources before execution.
 3-NOP parameter route, run registries and the 200-ns extension controller.
 Complete reruns additionally require the deposited starting systems,
 checkpoints and trajectories. Independent MD runs are expected to be
-statistically comparable rather than byte-identical. The final Figure 8 will be
-released only after all corrected 200-ns trajectories pass whole/unwrapped/
-aligned trajectory QA and the preregistered convergence checks.
+statistically comparable rather than byte-identical. The active Figure 8 was
+frozen after all corrected 200-ns trajectories passed production and
+whole/unwrapped/aligned trajectory QA. Because the preregistered convergence
+decision remained negative, the figure reports initialized-pose dynamics and
+does not claim a converged affinity ranking.

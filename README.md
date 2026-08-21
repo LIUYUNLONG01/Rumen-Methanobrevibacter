@@ -8,12 +8,13 @@ population-genomic, structural and in vivo validation analyses of
 
 ## Release status
 
-This directory is a pre-publication release candidate. Figures 1-7 and 9 are
-frozen and reproducible from the included source tables. Figure 8 is reserved
-for the corrected 200-ns molecular-dynamics analysis and is intentionally not
-included as a final figure. The earlier 100-ns Figure 8 is retained only in
-private project provenance because it predates correction of the REP04
-annotation; it is excluded from this public repository.
+This directory is a pre-publication release candidate. Figures 1-9 are frozen
+and reproducible from the included source tables. Figure 8 uses the corrected
+36 x 200-ns molecular-dynamics release; it reports initialized-pose dynamics
+and explicitly withholds an equilibrium affinity ranking because 0/12 cells
+passed all registered convergence gates. The earlier 100-ns Figure 8 is
+retained only in private project provenance because it predates correction of
+the REP04 annotation; it is excluded from this public repository.
 
 No passwords, private keys, raw sequencing reads, GTDB databases or production
 MD trajectories are stored in this repository.

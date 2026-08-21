@@ -10,5 +10,5 @@ python scripts/audit_release.py
 
 `PENDING_FIELDS.tsv` is intentionally separate from technical QA. A release may
 pass file-integrity checks while still requiring author names, DOIs, licence
-selection, source-rights review or the corrected Figure 8 analysis before
-public publication.
+selection or source-rights review before public publication. The corrected
+Figure 8 analysis is now part of the active frozen release.

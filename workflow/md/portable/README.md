@@ -31,5 +31,8 @@ trajectories and checkpoints are deliberately not versioned in GitHub.
 
 REP04 must use the table-11-corrected receptor and corrected six-row manifest
 for array indices 18-23. Pre-correction `mcrDG-fusion` manifests and the former
-100-ns Figure 8 are not public active inputs. Figure 8 remains pending until all
-36 trajectories reach 200 ns and correction-aware postprocessing passes.
+100-ns Figure 8 are not public active inputs. The correction-aware 36 x 200-ns
+release, Figure 8 and Extended Data 8 passed the registered production,
+whole/unwrapped/aligned, integrity and render audits. Because no receptor-pose
+cell passed every convergence gate, the frozen interpretation remains limited
+to initialized-pose dynamics rather than an equilibrium affinity ranking.

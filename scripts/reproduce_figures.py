@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PYTHON = sys.executable
-ACTIVE = (1, 2, 3, 4, 5, 6, 7, 9)
+ACTIVE = (1, 2, 3, 4, 5, 6, 7, 8, 9)
 
 
 @dataclass(frozen=True)
@@ -35,6 +35,7 @@ def jobs() -> dict[int, FigureJob]:
     f5 = figure_dir(5)
     f6 = figure_dir(6)
     f7 = figure_dir(7)
+    f8 = figure_dir(8)
     f9 = figure_dir(9)
     return {
         1: FigureJob(
@@ -71,6 +72,17 @@ def jobs() -> dict[int, FigureJob]:
             ),
             ((f7 / "outputs/Figure7_3NOP_structure_dependent_accommodation_v02.pdf", ROOT / "figures/main/Figure07.pdf"),),
         ),
+        8: FigureJob(
+            (
+                (PYTHON, str(f8 / "scripts/prepare_figure8_200ns_v01.py")),
+                (PYTHON, str(f8 / "scripts/assemble_figure8_200ns_v01.py")),
+                (PYTHON, str(f8 / "scripts/validate_figure8_200ns_v01.py")),
+            ),
+            (
+                (f8 / "outputs/Figure8_same_3NOP_cross_MCR_dynamics_200ns_v01.pdf", ROOT / "figures/main/Figure08.pdf"),
+                (f8 / "outputs/ExtendedData8_MD_200ns_contacts_convergence_QA_v01.pdf", ROOT / "figures/extended_data/ExtendedData08.pdf"),
+            ),
+        ),
         9: FigureJob(
             ((PYTHON, str(f9 / "scripts/render_figure9_and_extended_data.py"), "--project-dir", str(f9)),),
             (
@@ -91,10 +103,6 @@ def parse_selection(value: str) -> list[int]:
             number = int(token.strip().removeprefix("Figure").removeprefix("figure"))
         except ValueError as exc:
             raise argparse.ArgumentTypeError(f"Invalid figure identifier: {token}") from exc
-        if number == 8:
-            raise argparse.ArgumentTypeError(
-                "Figure 8 is pending the corrected 200-ns freeze; the historical 100-ns asset is excluded."
-            )
         if number not in ACTIVE:
             raise argparse.ArgumentTypeError(f"Figure {number} is not an active reproducible asset")
         if number not in selected:

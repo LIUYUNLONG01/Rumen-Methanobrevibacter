@@ -6,5 +6,5 @@ Figure04	FROZEN	analysis/figures/Figure04/scripts	analysis/figures/Figure04/sour
 Figure05	FROZEN	analysis/figures/Figure05/scripts	analysis/figures/Figure05/source_data	figures/main/Figure05.pdf	McrA PTM and C452A
 Figure06	FROZEN_REP04_CORRECTED	analysis/figures/Figure06/scripts	analysis/figures/Figure06/source_data	figures/main/Figure06.pdf	Static channel states
 Figure07	FROZEN_REP04_LABEL_CORRECTED	analysis/figures/Figure07/scripts	analysis/figures/Figure07/source_data	figures/main/Figure07.pdf	Controlled local 3-NOP accommodation
-Figure08	PENDING_CORRECTED_200NS	analysis/figures/Figure08	analysis/figures/Figure08/source_data		Legacy 100-ns asset excluded from submission
+Figure08	FROZEN_CORRECTED_200NS	analysis/figures/Figure08/scripts	analysis/figures/Figure08/source_data/derived_200ns_v01	figures/main/Figure08.pdf	36 x 200 ns; initialized-pose dynamics; no converged affinity ranking
 Figure09	FROZEN	analysis/figures/Figure09/scripts	analysis/figures/Figure09/source_data	figures/main/Figure09.pdf	Pitta in vivo validation

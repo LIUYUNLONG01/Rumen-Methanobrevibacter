@@ -1,0 +1,49 @@
+{
+  "F430_joint_occupancy_gate": 0.99,
+  "between_replicate_window_ns": [
+    100,
+    200
+  ],
+  "between_thresholds": {
+    "ligand_RMSD_replicate_median_range_A": 2.0,
+    "pose_occupancy_replicate_range": 0.35,
+    "target_O_Ni_replicate_median_range_A": 2.0
+  },
+  "cells_passing_all_convergence_gates": 0,
+  "claim_boundary": "Initialized-pose accommodation and survival, not affinity, physical off-rate, redox chemistry, bond cleavage or in-vivo efficacy.",
+  "complete_receptor_pose_cells": 12,
+  "completed_formal_analyses": 36,
+  "convergence_decision": "200NS_CONVERGENCE_NOT_ESTABLISHED",
+  "extension_validation_window_ns": [
+    100,
+    200
+  ],
+  "missing_trajectories": [],
+  "original_comparison_window_ns": [
+    20,
+    100
+  ],
+  "primary_analysis_window_ns": [
+    20,
+    200
+  ],
+  "registered_trajectories": 36,
+  "schema_version": "formal-MD-200ns-convergence-decision-v01",
+  "timestamp_utc": "2026-08-20T15:08:35.994832+00:00",
+  "trajectories_passing_within_convergence": 26,
+  "within_thresholds": {
+    "ligand_RMSD_median_difference_A": 0.75,
+    "pose_occupancy_difference": 0.2,
+    "target_O_Ni_median_difference_A": 0.75
+  },
+  "within_trajectory_blocks_ns": [
+    [
+      160,
+      180
+    ],
+    [
+      180,
+      200
+    ]
+  ]
+}

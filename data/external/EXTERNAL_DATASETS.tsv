@@ -4,4 +4,4 @@ C452A_READS	NCBI SRA	ERR3525315	Raw-read validation of the HAP0021 C452A allele	
 GTDB_R232	reference database	GTDB release R232	Taxonomic classification and archaeal marker alignment	no	Obtain from GTDB under provider terms
 KOFAM_2026_07_15	reference profiles	KOfam profiles downloaded 2026-07-15	MCR and accessory-protein annotation	no	Obtain from KEGG/KOfam under provider terms
 GENOME_RELEASE	Figshare DOI	10.6084/m9.figshare.TODO	447 target genomes and nested 146 representatives	pending	Replace after DOI reservation and rights audit
-MD_200NS_RELEASE	repository DOI	TODO	Corrected 200-ns trajectories checkpoints and source metrics	pending	Deposit after completion and frozen QA
+MD_200NS_RELEASE	repository DOI	TODO	Corrected 200-ns trajectories checkpoints and source metrics	frozen_pending_deposit	36 x 200 ns complete; deposit DOI remains pending

@@ -1,0 +1,110 @@
+{
+  "artifacts": {
+    "extended": {
+      "pdf": {
+        "height_points": 687.6,
+        "pages": 1,
+        "render_check": {
+          "dpi_x": 179.9844,
+          "dpi_y": 179.9844,
+          "edge_ink_fraction": 0.0,
+          "grayscale_extrema": [
+            0,
+            255
+          ],
+          "height_px": 1719,
+          "width_px": 1296
+        },
+        "text_characters": 2716,
+        "width_points": 518.4
+      },
+      "png": {
+        "dpi_x": 599.9988,
+        "dpi_y": 599.9988,
+        "edge_ink_fraction": 0.0,
+        "grayscale_extrema": [
+          0,
+          255
+        ],
+        "height_px": 5730,
+        "width_px": 4320
+      },
+      "sha256": {
+        "pdf": "74ff6a046118ebd300e56e79d0c20ec1d1c7b6bb390917d86d1cf2e3a95ca9d8",
+        "png": "87b721f81239b3456b3dd8d7ae56c2ae211444f07b5a356c72db2f90859cc6c2",
+        "svg": "584b90a1a9fbdd886fdb494556de125041ee1e3220055f9c055eff060e91ba73",
+        "tiff": "2f92a5c2e4c4da5b3cf007ba786b12171dbc4426df9f242e5be995c165c20654"
+      },
+      "svg": {
+        "characters": 147800
+      },
+      "tiff": {
+        "dpi_x": 600.0,
+        "dpi_y": 600.0,
+        "edge_ink_fraction": 0.0,
+        "grayscale_extrema": [
+          0,
+          255
+        ],
+        "height_px": 5730,
+        "width_px": 4320
+      }
+    },
+    "main": {
+      "pdf": {
+        "height_points": 716.4,
+        "pages": 1,
+        "render_check": {
+          "dpi_x": 179.9844,
+          "dpi_y": 179.9844,
+          "edge_ink_fraction": 0.0008503401360544217,
+          "grayscale_extrema": [
+            0,
+            255
+          ],
+          "height_px": 1791,
+          "width_px": 1296
+        },
+        "text_characters": 2078,
+        "width_points": 518.4
+      },
+      "png": {
+        "dpi_x": 599.9988,
+        "dpi_y": 599.9988,
+        "edge_ink_fraction": 0.0008827340459993521,
+        "grayscale_extrema": [
+          0,
+          255
+        ],
+        "height_px": 5970,
+        "width_px": 4320
+      },
+      "sha256": {
+        "pdf": "8917f95479b1278f4cac6699e558ba845b9760792c11b9d11ebc05bb83994bbb",
+        "png": "ea15282828c97e19bb669c027b22dc35c130c68445adceb65d7e96c2c4858838",
+        "svg": "b6a7e79b3ec001e36084c7605961760a26e5b232b2f135349efa9196c035cde7",
+        "tiff": "6ea474904304a346c283fc029b0b09fb2b055cbe126fe95c7554ff3447dc3b5b"
+      },
+      "svg": {
+        "characters": 508484
+      },
+      "tiff": {
+        "dpi_x": 600.0,
+        "dpi_y": 600.0,
+        "edge_ink_fraction": 0.0008827340459993521,
+        "grayscale_extrema": [
+          0,
+          255
+        ],
+        "height_px": 5970,
+        "width_px": 4320
+      }
+    }
+  },
+  "schema_version": "figure8-200ns-render-QA-v01",
+  "single_panel_PDFs": {
+    "extended": 8,
+    "main": 9
+  },
+  "status": "PASS"
+}

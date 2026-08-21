@@ -152,13 +152,28 @@ def main() -> int:
     missing = [path for path in required if not (ROOT / path).is_file()]
     record("required_release_files", not missing, missing or "all present")
 
-    expected_figures = [ROOT / f"figures/main/Figure{number:02d}.pdf" for number in (*range(1, 8), 9)]
+    expected_figures = [ROOT / f"figures/main/Figure{number:02d}.pdf" for number in range(1, 10)]
     absent_figures = [str(path.relative_to(ROOT)) for path in expected_figures if not path.is_file()]
-    record("active_main_figure_pdfs", not absent_figures, absent_figures or "8/8 present")
+    record("active_main_figure_pdfs", not absent_figures, absent_figures or "9/9 present")
+
+    figure8_pdf = ROOT / "figures/main/Figure08.pdf"
+    extended8_pdf = ROOT / "figures/extended_data/ExtendedData08.pdf"
+    figure8_audit_path = (
+        ROOT / "analysis/figures/Figure08/QA/Figure8_200ns_independent_audit_v01.json"
+    )
+    figure8_audit: dict[str, object] = {}
+    if figure8_audit_path.is_file():
+        figure8_audit = json.loads(figure8_audit_path.read_text(encoding="utf-8"))
     record(
-        "figure8_not_prematurely_published",
-        not (ROOT / "figures/main/Figure08.pdf").exists(),
-        "Figure08.pdf absent from active main figures",
+        "corrected_200ns_figure8_release",
+        figure8_pdf.is_file()
+        and extended8_pdf.is_file()
+        and figure8_audit.get("status") == "PASS"
+        and figure8_audit.get("verified_trajectories") == 36
+        and figure8_audit.get("verified_frames") == 144000
+        and figure8_audit.get("convergence_decision")
+        == "200NS_CONVERGENCE_NOT_ESTABLISHED",
+        "Figure08 and ExtendedData08 present; independent 36 x 200-ns audit passed",
     )
     record(
         "legacy_figure8_excluded",

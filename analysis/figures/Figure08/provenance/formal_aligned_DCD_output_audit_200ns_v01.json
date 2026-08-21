@@ -1,0 +1,4664 @@
+{
+  "absolute_metric_tolerance_A": 0.01,
+  "all_aligned_DCD_frames_scanned": true,
+  "all_verified_pass": true,
+  "audit_script_sha256": "a49769d0c3d941ca43edad6fdad68957870d6fa06ab80c2149dcd46273076822",
+  "homology_map_sha256": "b8c995975a037d3ab13a1b856bbe857755839dfb81e6d5d4c818cff2e332f071",
+  "manifest_sha256": "88ba0ca4b05909b5bb2ed515a8458d7855b610f517d9674f95672ad6b2b0c889",
+  "missing_aligned_DCDs": [],
+  "per_run_analysis_script_sha256": "1205299d5ed065e1a79cd95d3a26b7257352bed04a0cbd62b306096d6af2e9e1",
+  "production_source_DCD_hash_verification_pass": true,
+  "protocol_sha256": "0432a20e587dd1438fd4db63f4ec5fff28cd6f4cc42c16aa12b8d67c4a9357b2",
+  "registered_trajectories": 36,
+  "runs": [
+    {
+      "aligned_DCD_bytes": 1824432276,
+      "aligned_DCD_sha256": "7e0b758a7927b5a8308476df8eee182c646076254278719928b8c0b0fdb9f50b",
+      "all_frame_coordinates_finite": true,
+      "array_index": 0,
+      "atom_count": 38007,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 2.3225711286067963,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.3225709795951843
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.9135279059410095,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.9135279059410095
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.189226895570755,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.189226895570755
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.065397948026657,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.065398097038269
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0617851614952087,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.061784863471985
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0632675290107727,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.063267230987549
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0950284600257874,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0950283110141754
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0970749855041504,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0970749855041504
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0309963822364807,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0309963822364807
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0332209765911102,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.033221572637558
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0969824492931366,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0969824492931366
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 7.1668171882629395,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 7.166817784309387
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.219938576221466,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.219938576221466
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 8.378531336784363,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 8.378531336784363
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.031547576189041,
+            "absolute_difference_A": 1.6391277313232422e-06,
+            "frame_table_A": 2.0315492153167725
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.026721239089966,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.026721239089966
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0498736202716827,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0498739182949066
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0865146815776825,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0865148305892944
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1113871037960052,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1113871037960052
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.083631306886673,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.083631604909897
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.057884782552719,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.057884633541107
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0756207406520844,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0756205916404724
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.6391277313232422e-06,
+      "run_id": "REP01_NITRATE_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1824432276,
+      "aligned_DCD_sha256": "f2cdb37fdf4a1f09e5c8cfcce391dd94518e4603939d3a0541379e9d2836a4a2",
+      "all_frame_coordinates_finite": true,
+      "array_index": 1,
+      "atom_count": 38007,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.0967686772346497,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.0967686772346497
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8513849973678589,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 0.851384848356247
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 4.3047767877578735,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 4.3047767877578735
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.091020494699478,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.091020494699478
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.036564350128174,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.036564350128174
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.090436965227127,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.090436965227127
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0721033215522766,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0721034705638885
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.110464423894882,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.110464423894882
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.1004122495651245,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1004122495651245
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0987050235271454,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0987050235271454
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.077194005250931,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.077194005250931
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 19.049736261367798,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 19.049735069274902
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.688414990901947,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 3.688414692878723
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 17.422900199890137,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 17.422900199890137
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.072785794734955,
+            "absolute_difference_A": 1.341104507446289e-06,
+            "frame_table_A": 2.0727871358394623
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.089572995901108,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.089572846889496
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.042575776576996,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.042575776576996
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1026110649108887,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1026112139225006
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0786644518375397,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0786644518375397
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0775334537029266,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0775339007377625
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0641468465328217,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0641468465328217
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1062372624874115,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1062372624874115
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.341104507446289e-06,
+      "run_id": "REP01_NITRATE_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1824432276,
+      "aligned_DCD_sha256": "cdbcab586240c314f261901673e754a900b48f380138a5944c62f83379876343",
+      "all_frame_coordinates_finite": true,
+      "array_index": 2,
+      "atom_count": 38007,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.8736608922481537,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.8736608177423477
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8350355178117752,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.8350354433059692
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 3.9355361461639404,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 3.9355358481407166
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.071114480495453,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0711147785186768
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.05082044005394,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0508207380771637
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.047113925218582,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0471130311489105
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.055943012237549,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.055943012237549
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1097223460674286,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1097223460674286
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0687387883663177,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0687387883663177
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1304628252983093,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.130463272333145
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.136259377002716,
+            "absolute_difference_A": 2.384185791015625e-06,
+            "frame_table_A": 2.136256992816925
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 11.36553168296814,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 11.365532875061035
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.442893624305725,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 3.442893326282501
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 12.95997142791748,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 12.959972620010376
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0503082871437073,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0503081381320953
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.106315791606903,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.106315791606903
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.131759375333786,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.13175967335701
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0803074538707733,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0803076028823853
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.06989124417305,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.069891095161438
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0763476192951202,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0763476192951202
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0847776532173157,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0847776532173157
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0854657888412476,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0854657888412476
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.384185791015625e-06,
+      "run_id": "REP01_NITRATE_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1824432276,
+      "aligned_DCD_sha256": "33e4b206e3233057613c22f27edd0f5a9f07e825759c51432ead11e63418d3bd",
+      "all_frame_coordinates_finite": true,
+      "array_index": 3,
+      "atom_count": 38007,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.018376648426056,
+            "absolute_difference_A": 5.21540641784668e-07,
+            "frame_table_A": 1.0183761268854141
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8021412044763565,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.8021412044763565
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.7880190908908844,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 1.788020133972168
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.137932628393173,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.137932628393173
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.071404457092285,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.071404457092285
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.054808735847473,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.054808884859085
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0960281789302826,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0960281789302826
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0735330879688263,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0735330879688263
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0702899992465973,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0702901482582092
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.098456174135208,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.098456174135208
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.106858491897583,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.106858342885971
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.5864327549934387,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.5864327549934387
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.553861379623413,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 3.553861081600189
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.999470293521881,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.999470293521881
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.055003345012665,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 2.0550015568733215
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0827995240688324,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.082800269126892
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.055445909500122,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.055446058511734
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1252161264419556,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.1252182126045227
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0471955835819244,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 2.047197073698044
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.033531367778778,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.03353151679039
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.060655951499939,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.060655951499939
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.070142477750778,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.070142477750778
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.086162567138672e-06,
+      "run_id": "REP01_HYDROXYL_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1824432276,
+      "aligned_DCD_sha256": "5119d04f57e62c97835fc81ecf23a0a12868e807c015fa38e8fb1eaba7f39c73",
+      "all_frame_coordinates_finite": true,
+      "array_index": 4,
+      "atom_count": 38007,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.9613188356161118,
+            "absolute_difference_A": 1.341104507446289e-06,
+            "frame_table_A": 0.9613174945116043
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8402185887098312,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.8402185887098312
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.883213222026825,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.883213222026825
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0532208681106567,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0532208681106567
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0772388577461243,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0772388577461243
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0559002459049225,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0559003949165344
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.100396454334259,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.100396454334259
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.094217836856842,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.094215750694275
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0603306591510773,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.060331702232361
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.099762111902237,
+            "absolute_difference_A": 1.6391277313232422e-06,
+            "frame_table_A": 2.0997604727745056
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0834487676620483,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0834487676620483
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 3.135152757167816,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 3.13515305519104
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 4.385881125926971,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 4.385880827903748
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.835644245147705,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 1.8356448411941528
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.06341490149498,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 2.0634163916110992
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0508861541748047,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0508860051631927
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.051163911819458,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.051163911819458
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0810744166374207,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0810744166374207
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0751702785491943,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0751696825027466
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0740096271038055,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0740096271038055
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.093724310398102,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.093724310398102
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.075192779302597,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.075192779302597
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.086162567138672e-06,
+      "run_id": "REP01_HYDROXYL_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1824432276,
+      "aligned_DCD_sha256": "e74ced622af311547d4b01cdf9dd5875990b371f089af3885bb7cb59c309d1f0",
+      "all_frame_coordinates_finite": true,
+      "array_index": 5,
+      "atom_count": 38007,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.4589807391166687,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 1.458979994058609
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8392508327960968,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.8392507582902908
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.74929678440094,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 1.7492958903312683
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1053415536880493,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 2.105339765548706
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.073022276163101,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.073023021221161
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0727425813674927,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.072742134332657
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.079513520002365,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.0795156061649323
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.097261995077133,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0972616970539093
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0505475997924805,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0505475997924805
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0544597506523132,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0544597506523132
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.098655551671982,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.098655551671982
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 4.106767773628235,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 4.106767773628235
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.833596408367157,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 3.8335958123207092
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.9582454860210419,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.9582454860210419
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.067260891199112,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.067260593175888
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.076834589242935,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.076834589242935
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.084786295890808,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.084786742925644
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.122618556022644,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.122618556022644
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.064158320426941,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0641587674617767
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.1110357344150543,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.1110348403453827
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.077828049659729,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.0778287947177887
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0939484238624573,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0939484238624573
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.086162567138672e-06,
+      "run_id": "REP01_HYDROXYL_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1871376276,
+      "aligned_DCD_sha256": "839a3fbf55c0fc8d7db821ded360859aeb2715a90d465ae596084f081ce22047",
+      "all_frame_coordinates_finite": true,
+      "array_index": 6,
+      "atom_count": 38985,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.3714821636676788,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 1.3714824616909027
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8455535024404526,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.8455535024404526
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 3.4993258118629456,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.4993258118629456
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.033028155565262,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.033028155565262
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.095862329006195,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.0958630740642548
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0869848132133484,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0869851112365723
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0704373717308044,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0704373717308044
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.102617621421814,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.102617621421814
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.057206481695175,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.057206481695175
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0635074377059937,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0635074377059937
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0960837602615356,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0960837602615356
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 5.454678535461426,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.454678535461426
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.394387573003769,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.394387423992157
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 3.802482783794403,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.802482783794403
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.08769828081131,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.08769828081131
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0409171283245087,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.040916532278061
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1304626762866974,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1304626762866974
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.070477157831192,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.070477157831192
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.077696919441223,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.077697217464447
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.031352072954178,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.031351327896118
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.04568549990654,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 2.0456866919994354
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.088806629180908,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.08880677819252
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.1920928955078125e-06,
+      "run_id": "REP02_NITRATE_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1871376276,
+      "aligned_DCD_sha256": "5a7facd065b4c41dcf0fdca97a84e0713a6ba9a2d924430f821ca09d6e4cf761",
+      "all_frame_coordinates_finite": true,
+      "array_index": 7,
+      "atom_count": 38985,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.4344890415668488,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 1.4344893395900726
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.756952092051506,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 0.7569519430398941
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 3.415825664997101,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.415825664997101
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0807790756225586,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0807789266109467
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0549747347831726,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0549751818180084
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.102292478084564,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.102292478084564
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0965392887592316,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0965392887592316
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.065535932779312,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0655354857444763
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0478977262973785,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.047897130250931
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.042456269264221,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.042456269264221
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.109307050704956,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.109307050704956
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 2.7828139066696167,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.782813608646393
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.4884209036827087,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.488420754671097
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 6.057027578353882,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 6.057025790214539
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0604772865772247,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 2.0604757964611053
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0972108840942383,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.097211182117462
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1291163563728333,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.129116952419281
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.098761647939682,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.098763883113861
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0800697803497314,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0800697803497314
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.090509384870529,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0905092358589172
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0918086171150208,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0918086171150208
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0898085832595825,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0898085832595825
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.2351741790771484e-06,
+      "run_id": "REP02_NITRATE_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1871376276,
+      "aligned_DCD_sha256": "78265ba7f50ed62b168e73bbae7b4aae736f6a049fe41dfd5dbc0510509d944d",
+      "all_frame_coordinates_finite": true,
+      "array_index": 8,
+      "atom_count": 38985,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.111099123954773,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.1110992729663849
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8823306113481522,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.8823305368423462
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 4.010034203529358,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 4.010033309459686
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0843835175037384,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0843836665153503
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.022787034511566,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0227867364883423
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.115013152360916,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 2.1150143444538116
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.053465247154236,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.053465247154236
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1136412024497986,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1136410534381866
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.047109156847,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0471088588237762
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.059258222579956,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.059258222579956
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.120620906352997,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.120620757341385
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 3.3884531259536743,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.3884531259536743
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.276500165462494,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.276500016450882
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 5.56216299533844,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.56216299533844
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0765016973018646,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0765016973018646
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.099304497241974,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.099304497241974
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0585741102695465,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0585741102695465
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0437873899936676,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0437875390052795
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0859648287296295,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0859648287296295
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.070179134607315,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.070179134607315
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.115139961242676,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.115139961242676
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0783939957618713,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0783939957618713
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.1920928955078125e-06,
+      "run_id": "REP02_NITRATE_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1871376276,
+      "aligned_DCD_sha256": "c5894819d5d8159e75768ec85e41f0d26aa5d0ac4dfa9b8a6a3e7d81bf3dceac",
+      "all_frame_coordinates_finite": true,
+      "array_index": 9,
+      "atom_count": 38985,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.7384062707424164,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 1.7384067177772522
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7636789232492447,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.7636789232492447
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 5.448631644248962,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.448631644248962
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0796044170856476,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0796044170856476
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.062966227531433,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.062966227531433
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.072761654853821,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.072761654853821
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0596903562545776,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0596903562545776
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.07104355096817,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.07104355096817
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0389996469020844,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0389996469020844
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0652540028095245,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0652541518211365
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1269214153289795,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1269212663173676
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 6.036223769187927,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 6.036223769187927
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.08821102976799,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0882107317447662
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 6.831929087638855,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 6.831929087638855
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.09123358130455,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.09123358130455
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0934057235717773,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.0934046804904938
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.071419209241867,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.0714181661605835
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1073468029499054,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1073469519615173
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0577681064605713,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.057768404483795
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.079596221446991,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.079596072435379
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0723794400691986,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0723803341388702
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.08734393119812,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.087344378232956
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.043081283569336e-06,
+      "run_id": "REP02_HYDROXYL_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1871376276,
+      "aligned_DCD_sha256": "e0e8cada34f86a89a1ba4246e857893d2a1688e5d40a1bcb474a7333375d35eb",
+      "all_frame_coordinates_finite": true,
+      "array_index": 10,
+      "atom_count": 38985,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.2498381733894348,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.2498381733894348
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7862689346075058,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.7862689346075058
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 4.98992919921875,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 4.989928603172302
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.080092579126358,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.080092430114746
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.1002981066703796,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.100297212600708
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0752762258052826,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.0752769708633423
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.13276207447052,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.132759988307953
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1219681203365326,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1219681203365326
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0847412943840027,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0847412943840027
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.057161331176758,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0571614801883698
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.109910547733307,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.109910249710083
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 8.48778247833252,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 8.487781286239624
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.512054443359375,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.512054145336151
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 5.935399532318115,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 5.935397744178772
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0940934121608734,
+            "absolute_difference_A": 1.6391277313232422e-06,
+            "frame_table_A": 2.094091773033142
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0441053807735443,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.044105976819992
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.05411359667778,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.054113745689392
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0922693610191345,
+            "absolute_difference_A": 2.384185791015625e-06,
+            "frame_table_A": 2.0922717452049255
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0975369215011597,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0975372195243835
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0914509892463684,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0914506912231445
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.063174992799759,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.0631760358810425
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0868025720119476,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0868028700351715
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.384185791015625e-06,
+      "run_id": "REP02_HYDROXYL_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1871376276,
+      "aligned_DCD_sha256": "93f4b5f9737ca90dda33ec080bf3da776f63f30ea730b6a54d778602da76541f",
+      "all_frame_coordinates_finite": true,
+      "array_index": 11,
+      "atom_count": 38985,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.1661270260810852,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 1.1661271005868912
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.764424130320549,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.764424130320549
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 5.631957054138184,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.631957054138184
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.063172310590744,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.063172310590744
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0794175565242767,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.079416960477829
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.10171639919281,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.101716548204422
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0703941583633423,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0703941583633423
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1094895899295807,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 2.1094878017902374
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0607227087020874,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 2.060724198818207
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.036135494709015,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.036135196685791
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1077457070350647,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.107747793197632
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 7.991598844528198,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 7.991599440574646
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.3592063784599304,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.3592062294483185
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 11.528102159500122,
+            "absolute_difference_A": 2.384185791015625e-06,
+            "frame_table_A": 11.528099775314331
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1006707847118378,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.1006712317466736
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.1148936450481415,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.114894539117813
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0928871631622314,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0928874611854553
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1188485622406006,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.1188507974147797
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.066367268562317,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.066367417573929
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.061646282672882,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.061646580696106
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0873673260211945,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0873673260211945
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.049812525510788,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.049812525510788
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.384185791015625e-06,
+      "run_id": "REP02_HYDROXYL_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1854672276,
+      "aligned_DCD_sha256": "549fdb442bc2b4ff98c6d6e2312bd83527689161a4cf4c76d8a48c4f6e79826c",
+      "all_frame_coordinates_finite": true,
+      "array_index": 12,
+      "atom_count": 38637,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.212010234594345,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.212010383605957
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7361138612031937,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 0.7361137121915817
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 3.3925288915634155,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.3925288915634155
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0338307321071625,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0338307321071625
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0812666416168213,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0812666416168213
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0847144722938538,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.084713876247406
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1140436828136444,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1140436828136444
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.043389081954956,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 2.0433875918388367
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0476634800434113,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.047663629055023
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0383454859256744,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.038346081972122
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1156036853790283,
+            "absolute_difference_A": 2.384185791015625e-06,
+            "frame_table_A": 2.1156060695648193
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 9.827353954315186,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 9.827353358268738
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.044234275817871,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.044233977794647
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 12.231600284576416,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 12.231600284576416
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.096770703792572,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.096770703792572
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.093091160058975,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.093091160058975
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1074408292770386,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.1074411273002625
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.092505693435669,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.092505693435669
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0836947858333588,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.083693891763687
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.04279825091362,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.04279825091362
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1342168748378754,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1342168748378754
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.017100900411606,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.017100900411606
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.384185791015625e-06,
+      "run_id": "REP03_NITRATE_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1854672276,
+      "aligned_DCD_sha256": "d224423d14d532856da7d3f65a509a2ae10ebb8a03562a69d197a8fdb169ff23",
+      "all_frame_coordinates_finite": true,
+      "array_index": 13,
+      "atom_count": 38637,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.6084884703159332,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.6084885448217392
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7168976217508316,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.7168975472450256
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.907288074493408,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.907288074493408
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0815083384513855,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0815083384513855
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0399047434329987,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0399047434329987
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0951367914676666,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0951364934444427
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0560449361801147,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0560449361801147
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.068857252597809,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0688578486442566
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.1022772789001465,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.1022775769233704
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1313270926475525,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.131327837705612
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0848889648914337,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0848889648914337
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 10.94926118850708,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 10.949262380599976
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.2932496666908264,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.2932493686676025
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 12.885973453521729,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 12.885973453521729
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0790864527225494,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0790864527225494
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.072414308786392,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0724140107631683
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0740796625614166,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0740796625614166
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0408885180950165,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0408885180950165
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1140772104263306,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1140773594379425
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0779332518577576,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.07793265581131
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0837444067001343,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0837441086769104
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1122249960899353,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1122248470783234
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.1920928955078125e-06,
+      "run_id": "REP03_NITRATE_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1854672276,
+      "aligned_DCD_sha256": "1890b9e1f628d92c7eb26b8227a2c7edac42b76ebb53e5a33ee5d149f5916a18",
+      "all_frame_coordinates_finite": true,
+      "array_index": 14,
+      "atom_count": 38637,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.0274392366409302,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.0274393856525421
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7902919501066208,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.7902920246124268
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 4.7983551025390625,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 4.7983551025390625
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.099210023880005,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.099210023880005
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.061983346939087,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.061983346939087
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0825013518333435,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0825015008449554
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0961056649684906,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0961056649684906
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1068590879440308,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.106858640909195
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.079421877861023,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.079422175884247
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.022327035665512,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.022327035665512
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.090727388858795,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.090727388858795
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 14.158886671066284,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 14.158885478973389
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.355411946773529,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.355411797761917
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 14.437699317932129,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 14.437699317932129
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.075423449277878,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.075423449277878
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0510467886924744,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0510464906692505
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.066069394350052,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.0660683512687683
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0984043180942535,
+            "absolute_difference_A": 1.9371509552001953e-06,
+            "frame_table_A": 2.0984023809432983
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.107326239347458,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.107326239347458
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0716966688632965,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0716962218284607
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.120666354894638,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.120666354894638
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1130216121673584,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1130216121673584
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.9371509552001953e-06,
+      "run_id": "REP03_NITRATE_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1854672276,
+      "aligned_DCD_sha256": "af8fd54824bd35feda8829fe7e5c7c7efada22ca9c831341e6cdb54e89d48384",
+      "all_frame_coordinates_finite": true,
+      "array_index": 15,
+      "atom_count": 38637,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.5595351159572601,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.5595349669456482
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7976637780666351,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.7976637035608292
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.9852317869663239,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 1.9852326810359955
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0890796184539795,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0890796184539795
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0252172648906708,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0252174139022827
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.088937759399414,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.088938057422638
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0875903964042664,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0875903964042664
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0754994451999664,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.0755015313625336
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.05747127532959,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.05747127532959
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.092612385749817,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.092612236738205
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0537982881069183,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0537981390953064
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 7.1772050857543945,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 7.1772050857543945
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.4904748797416687,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.4904747307300568
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 9.035000801086426,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 9.035000801086426
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.097940146923065,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.097940146923065
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.102157771587372,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1021579205989838
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1007849276065826,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.100784331560135
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.102244049310684,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.102244049310684
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.075335681438446,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.07533597946167
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.082827389240265,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.082827389240265
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.070162296295166,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.070162743330002
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1093259751796722,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.109326124191284
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.086162567138672e-06,
+      "run_id": "REP03_HYDROXYL_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1854672276,
+      "aligned_DCD_sha256": "940652a30d4f1130c5ed76626d262dde8044f740389a7fc3fa46388247f57614",
+      "all_frame_coordinates_finite": true,
+      "array_index": 16,
+      "atom_count": 38637,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.309678703546524,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 1.3096781075000763
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7826748490333557,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.7826749235391617
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.8395501375198364,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.8395499885082245
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0791853964328766,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0791849493980408
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.069719135761261,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.069719284772873
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0707017183303833,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0707014203071594
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1139511466026306,
+            "absolute_difference_A": 2.384185791015625e-06,
+            "frame_table_A": 2.1139487624168396
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0489829778671265,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0489832758903503
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0351602137088776,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0351597666740417
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0059524476528168,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.0059534907341003
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.084571421146393,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.0845691859722137
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 6.898466348648071,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 6.898466348648071
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.4977833032608032,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.4977831542491913
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 12.878916263580322,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 12.878916263580322
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.064346522092819,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0643463730812073
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.071731388568878,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.071731388568878
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0676884055137634,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0676884055137634
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.089577466249466,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.089577466249466
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0841073989868164,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0841073989868164
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.045407146215439,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.045406252145767
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.082478851079941,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0824791491031647
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.089235633611679,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.089233547449112
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.384185791015625e-06,
+      "run_id": "REP03_HYDROXYL_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1854672276,
+      "aligned_DCD_sha256": "709dd86f9e70e72b5446ebac4e5a857088f504f2e0d38ea9728655a13ebb7d04",
+      "all_frame_coordinates_finite": true,
+      "array_index": 17,
+      "atom_count": 38637,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.6975064426660538,
+            "absolute_difference_A": 3.725290298461914e-07,
+            "frame_table_A": 0.6975068151950836
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.828394889831543,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 0.828394740819931
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.9398750364780426,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 1.9398756325244904
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1045848727226257,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1045848727226257
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.092042863368988,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.092042863368988
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0649664103984833,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0649655163288116
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0871904492378235,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0871904492378235
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.113925963640213,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.113925963640213
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.070169299840927,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0701684057712555
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0821882784366608,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0821882784366608
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.119172215461731,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.119172364473343
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 11.046490669250488,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 11.046490669250488
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.6859933137893677,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.6859933137893677
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 12.110620737075806,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 12.110620737075806
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0877471566200256,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0877473056316376
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0594896376132965,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0594902336597443
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0434336364269257,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0434336364269257
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0595161616802216,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0595161616802216
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0647868514060974,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0647868514060974
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.050764411687851,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.050764411687851
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0663541555404663,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.06635445356369
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.078244984149933,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.078244984149933
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 8.940696716308594e-07,
+      "run_id": "REP03_HYDROXYL_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1862064276,
+      "aligned_DCD_sha256": "25cc3f850906cd99320e5122326e07a0177ae2f860d79c21c13761fb2c0ec838",
+      "all_frame_coordinates_finite": true,
+      "array_index": 18,
+      "atom_count": 38791,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.4989791288971901,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.49897920340299606
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7557354867458344,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.7557354867458344
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.3601044714450836,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.3601044714450836
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0705196261405945,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.0705217123031616
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.097722440958023,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.097723037004471
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.056918740272522,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.056918740272522
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.063801735639572,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.063801884651184
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0299682021141052,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0299682021141052
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.056976705789566,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.05697700381279
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0691826939582825,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0691825449466705
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0653703808784485,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0653703808784485
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 5.116950869560242,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.116950869560242
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.06467404961586,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.064673751592636
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 5.386664867401123,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.386664867401123
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0723964273929596,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.072395980358124
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.079275995492935,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.079275995492935
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.076813578605652,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.076813578605652
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.078995704650879,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.078995704650879
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0707109570503235,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0707108080387115
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0737041532993317,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.073703855276108
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0942386984825134,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0942381024360657
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.066778391599655,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.066778540611267
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.086162567138672e-06,
+      "run_id": "REP04_NITRATE_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1862064276,
+      "aligned_DCD_sha256": "d350dab2b19607306b02431059208eb38ee1357768b75088f04a4785cf11fea2",
+      "all_frame_coordinates_finite": true,
+      "array_index": 19,
+      "atom_count": 38791,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.2643183767795563,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 1.2643180787563324
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7739551365375519,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.7739551365375519
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.938814163208008,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.938814163208008
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0476824045181274,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0476824045181274
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0777173340320587,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0777176320552826
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.092212438583374,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.092212587594986
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0856215059757233,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0856215059757233
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0849472284317017,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 2.084949016571045
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.044939547777176,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.0449385046958923
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.066749632358551,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.066749632358551
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0943665504455566,
+            "absolute_difference_A": 2.5331974029541016e-06,
+            "frame_table_A": 2.0943640172481537
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 4.935523271560669,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 4.935523569583893
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.4730992317199707,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.473098933696747
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 4.571115076541901,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 4.571115076541901
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0623427629470825,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.0623448491096497
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.095029652118683,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0950300991535187
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0978304743766785,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0978303253650665
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.091330736875534,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.091330736875534
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0578180253505707,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0578178763389587
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0699462294578552,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.069946378469467
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.052789181470871,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.052789032459259
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0792992413043976,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0792992413043976
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.5331974029541016e-06,
+      "run_id": "REP04_NITRATE_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1862064276,
+      "aligned_DCD_sha256": "00e9f008fd1f7056ac5cc77ebdd37cba65ca6be0f7b3214c0cdf77b495355ee5",
+      "all_frame_coordinates_finite": true,
+      "array_index": 20,
+      "atom_count": 38791,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.7490620017051697,
+            "absolute_difference_A": 2.2351741790771484e-07,
+            "frame_table_A": 0.7490617781877518
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8037155121564865,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 0.8037153631448746
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 6.822606921195984,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 6.822606921195984
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0544448494911194,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0544447004795074
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.058362513780594,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.058362364768982
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.059687525033951,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.059686928987503
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.130567282438278,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.130565196275711
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.094014436006546,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.09401473402977
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.104952335357666,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.1049515902996063
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.084907591342926,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.084907442331314
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.071492522954941,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.071492522954941
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 5.045763850212097,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 5.045764446258545
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.291390597820282,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.291390299797058
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 6.335909366607666,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 6.335909366607666
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.072662264108658,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.072661817073822
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0769940316677094,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0769940316677094
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0794017612934113,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0794017612934113
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0828644931316376,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0828644931316376
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1020667254924774,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1020667254924774
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.032308876514435,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.032308876514435
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1040834486484528,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1040834486484528
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.121952474117279,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.121952474117279
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.086162567138672e-06,
+      "run_id": "REP04_NITRATE_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1862064276,
+      "aligned_DCD_sha256": "6d2cfbeee05560f212a53ae92e338f2ca6a454677887297e5b4d2abff154db78",
+      "all_frame_coordinates_finite": true,
+      "array_index": 21,
+      "atom_count": 38791,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.9004359692335129,
+            "absolute_difference_A": 3.725290298461914e-07,
+            "frame_table_A": 0.9004363417625427
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8626362681388855,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.8626362681388855
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 5.6643640995025635,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 5.664365887641907
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0687447488307953,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0687447488307953
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0720717310905457,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0720717310905457
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.078397423028946,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.078397423028946
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0624516904354095,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0624516904354095
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.055272161960602,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.055272161960602
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0874153077602386,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0874150097370148
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0897333323955536,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0897333323955536
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1343618631362915,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1343618631362915
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 6.119330525398254,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 6.119329929351807
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.3026548326015472,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.3026546835899353
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 7.470313906669617,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 7.470313906669617
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0788103342056274,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0788103342056274
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.105405777692795,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.1054060757160187
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.060510218143463,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.060510218143463
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1174010634422302,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.117398828268051
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0669031143188477,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0669031143188477
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0435641705989838,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0435641705989838
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0589928328990936,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0589928328990936
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1188515424728394,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1188515424728394
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.2351741790771484e-06,
+      "run_id": "REP04_HYDROXYL_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1862064276,
+      "aligned_DCD_sha256": "4c14fa97671a8505703582ae6173bc78668c59e456961d3349292538e6251921",
+      "all_frame_coordinates_finite": true,
+      "array_index": 22,
+      "atom_count": 38791,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.1540678888559341,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 1.1540678143501282
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8011133223772049,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.8011133223772049
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.8574020266532898,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 1.857401430606842
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.066093534231186,
+            "absolute_difference_A": 1.9371509552001953e-06,
+            "frame_table_A": 2.0660915970802307
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.1013908088207245,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.101391553878784
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.05630362033844,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.056303173303604
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.083248794078827,
+            "absolute_difference_A": 2.384185791015625e-06,
+            "frame_table_A": 2.083251178264618
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0901674032211304,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0901674032211304
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0991401374340057,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.09913969039917
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0521286129951477,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0521295070648193
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0769134163856506,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0769134163856506
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.6316479444503784,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 1.6316470503807068
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.667521834373474,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.667521834373474
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.9560083746910095,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.9560083746910095
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0922555029392242,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0922553539276123
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0806606113910675,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.080659866333008
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0837587118148804,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0837588608264923
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.089686542749405,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.089686542749405
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.080133855342865,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.080136090517044
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0526552200317383,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 2.0526540279388428
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0833303034305573,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.083330899477005
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1232905983924866,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1232907474040985
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.384185791015625e-06,
+      "run_id": "REP04_HYDROXYL_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1862064276,
+      "aligned_DCD_sha256": "e85d3078598d5dd2e8e09ca394930e269d20a2da4d4bbcaa8a92b555d34b7b64",
+      "all_frame_coordinates_finite": true,
+      "array_index": 23,
+      "atom_count": 38791,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.8584208786487579,
+            "absolute_difference_A": 3.725290298461914e-07,
+            "frame_table_A": 0.8584205061197281
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7718931138515472,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.7718930393457413
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.9284868240356445,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.9284868240356445
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.080576866865158,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.08057701587677
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0302526652812958,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.030252367258072
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1244773268699646,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1244773268699646
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0702189207077026,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0702189207077026
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.067788988351822,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.067788541316986
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0755259692668915,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.075526714324951
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0247264206409454,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0247264206409454
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0850324630737305,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0850323140621185
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 4.703865647315979,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 4.703865647315979
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 2.573796510696411,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.5737962126731873
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 4.336646199226379,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 4.336647689342499
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.070969194173813,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.070969343185425
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0570412278175354,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0570403337478638
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0651769638061523,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 2.065178155899048
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0576831698417664,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0576834678649902
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0569001138210297,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0569002628326416
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0563749969005585,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0563745498657227
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0630906522274017,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0630906522274017
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0463307201862335,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.0463284850120544
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.2351741790771484e-06,
+      "run_id": "REP04_HYDROXYL_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1821360276,
+      "aligned_DCD_sha256": "5f3e267f0beb498f8b1b8e3dd1794971d1f2ab325f1f64f5048f6a09aad295a0",
+      "all_frame_coordinates_finite": true,
+      "array_index": 24,
+      "atom_count": 37943,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.4302565008401871,
+            "absolute_difference_A": 9.685754776000977e-07,
+            "frame_table_A": 0.4302555322647095
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8463229984045029,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.8463229238986969
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.446909248828888,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.446909099817276
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.064291834831238,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.064291834831238
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0547841489315033,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.054784446954727
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0942755043506622,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0942753553390503
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0888058841228485,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0888058841228485
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0980723202228546,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0980723202228546
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.093754857778549,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.093754857778549
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0462551712989807,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0462551712989807
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.089795023202896,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.089795023202896
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 4.185628592967987,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 4.185628890991211
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.446188271045685,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 3.446187973022461
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 7.4330174922943115,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 7.433018684387207
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.065061777830124,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.065062075853348
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0736710727214813,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0736706256866455
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.064693421125412,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 2.0646946132183075
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.060425281524658,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.060425281524658
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1003560721874237,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1003560721874237
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.088174670934677,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0881743729114532
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0925578474998474,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0925582945346832
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0903290808200836,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.0903268456459045
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.2351741790771484e-06,
+      "run_id": "REP05_NITRATE_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1821360276,
+      "aligned_DCD_sha256": "128723cdf1ee4fb7ee53ee46d121c491198cbc9341a4446e2d0556ae57e42dae",
+      "all_frame_coordinates_finite": true,
+      "array_index": 25,
+      "atom_count": 37943,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.8027135729789734,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.8027137219905853
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8045484870672226,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.8045484125614166
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.2735950350761414,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.2735950350761414
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0802317559719086,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0802317559719086
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0781828463077545,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0781828463077545
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.080058306455612,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0800574123859406
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1032361686229706,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1032361686229706
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.104675769805908,
+            "absolute_difference_A": 1.6391277313232422e-06,
+            "frame_table_A": 2.104674130678177
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0951682329177856,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0951688289642334
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.078493982553482,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.078493982553482
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1131542325019836,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.113156318664551
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 6.290443539619446,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 6.290442943572998
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.5934585332870483,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.5934585332870483
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 6.26509428024292,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 6.265093684196472
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.106083780527115,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.1060840785503387
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.084995210170746,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0849958062171936
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0893962681293488,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 2.0893950760364532
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0997996628284454,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0997990667819977
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.055913060903549,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.055913060903549
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0850972831249237,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0850972831249237
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0941150188446045,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0941150188446045
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1042974293231964,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1042974293231964
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.086162567138672e-06,
+      "run_id": "REP05_NITRATE_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1821360276,
+      "aligned_DCD_sha256": "43054634ba888d2de83339ded9e3937f8f7993d8a5df83802d4df18606f2aff7",
+      "all_frame_coordinates_finite": true,
+      "array_index": 26,
+      "atom_count": 37943,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.6984432935714722,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.698443442583084
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7886678725481033,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.7886678725481033
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.607066333293915,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.607066333293915
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.080898731946945,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.080898731946945
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.054646462202072,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0546458661556244
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0739981532096863,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.073998302221298
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.068469077348709,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.068469077348709
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0954836905002594,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0954836905002594
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0817916095256805,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.0817923545837402
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0669372379779816,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0669373869895935
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0775873959064484,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0775873959064484
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 4.054473638534546,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 4.054472744464874
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.0393892526626587,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.0393892526626587
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 4.132877588272095,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 4.132878482341766
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0581740140914917,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0581740140914917
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0930548012256622,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0930548012256622
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.117292732000351,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.117292881011963
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1108222007751465,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1108222007751465
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0923615992069244,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0923617482185364
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0566269755363464,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.056626081466675
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0631663501262665,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.06316739320755
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.064693719148636,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 2.0646919310092926
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.7881393432617188e-06,
+      "run_id": "REP05_NITRATE_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1821360276,
+      "aligned_DCD_sha256": "0037fb3bdd53f4a69abcb649d09aa461d97a91cee9e60e097ab1d3007bb3a4ec",
+      "all_frame_coordinates_finite": true,
+      "array_index": 27,
+      "atom_count": 37943,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.8329077064990997,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 0.8329083025455475
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8346861600875854,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.8346860855817795
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.9139668345451355,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 1.9139672815799713
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0373278856277466,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0373278856277466
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0968008041381836,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0968011021614075
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0989827811717987,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0989827811717987
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.089589238166809,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.089589238166809
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.105814814567566,
+            "absolute_difference_A": 1.9371509552001953e-06,
+            "frame_table_A": 2.105816751718521
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0944666862487793,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0944662392139435
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0880451798439026,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0880454778671265
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.138929069042206,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1389292180538177
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 4.010496139526367,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 4.010495841503143
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.9728689193725586,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.9728689193725586
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.099309265613556,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.099309265613556
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0593085885047913,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0593085885047913
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0496194064617157,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0496194064617157
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.08008736371994,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.08008736371994
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0810438692569733,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0810438692569733
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.110730856657028,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.110731452703476
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.076735645532608,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.076735198497772
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0610614120960236,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.061062306165695
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0676730573177338,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0676732063293457
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.9371509552001953e-06,
+      "run_id": "REP05_HYDROXYL_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1821360276,
+      "aligned_DCD_sha256": "aa0b71fcae55e1b7b8913396c8519894b527da51f2c3793ea8822d77afc7e34a",
+      "all_frame_coordinates_finite": true,
+      "array_index": 28,
+      "atom_count": 37943,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.3773212805390358,
+            "absolute_difference_A": 1.862645149230957e-07,
+            "frame_table_A": 0.3773214668035507
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8354872465133667,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.8354872465133667
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.9432708621025085,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.9432708621025085
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.056743800640106,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.056743800640106
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.041722387075424,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.041722685098648
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1077388525009155,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1077388525009155
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.066340148448944,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.066340148448944
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.094780057668686,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.094780057668686
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0896466076374054,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0896464586257935
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0633843541145325,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.063383609056473
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0604461431503296,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0604461431503296
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 6.258351802825928,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 6.2583523988723755
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.543579578399658,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 3.543579578399658
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 5.959504246711731,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.959504246711731
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1031981706619263,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1031981706619263
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0762334764003754,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0762334764003754
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.075144350528717,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0751434564590454
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0702049136161804,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0702049136161804
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0938532054424286,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0938532054424286
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.069089412689209,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.069088965654373
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.098773717880249,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.098773717880249
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.11243137717247,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.11243137717247
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 8.940696716308594e-07,
+      "run_id": "REP05_HYDROXYL_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1821360276,
+      "aligned_DCD_sha256": "a68344be3720fbaaf6017fc78822b36b1a96f23468b60ea0525b1d577bc97bcd",
+      "all_frame_coordinates_finite": true,
+      "array_index": 29,
+      "atom_count": 37943,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.5481452643871307,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.5481452643871307
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.824672058224678,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.824672058224678
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.7962872982025146,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.7962874472141266
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1131764352321625,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1131764352321625
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0767028629779816,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0767028629779816
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.041008621454239,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.041008621454239
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0933757722377777,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0933757722377777
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.074650079011917,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.074650228023529
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.05427423119545,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.05427423119545
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.045566439628601,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.045566439628601
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0704111456871033,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0704111456871033
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 3.8500672578811646,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 3.8500675559043884
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 3.459567427635193,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 3.459567129611969
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.8963569402694702,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.8963569402694702
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.05790713429451,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.05790713429451
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.082744985818863,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.082745134830475
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0849159359931946,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0849159359931946
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1598871052265167,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1598871052265167
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0455920696258545,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0455920696258545
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0476847887039185,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0476850867271423
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0551183819770813,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0551183819770813
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1019256114959717,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1019256114959717
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.980232238769531e-07,
+      "run_id": "REP05_HYDROXYL_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1866288276,
+      "aligned_DCD_sha256": "f65cc5bac96f9acb132e0078d88893ae819843a0added28354eb98e938b6ba49",
+      "all_frame_coordinates_finite": true,
+      "array_index": 30,
+      "atom_count": 38879,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.2202400714159012,
+            "absolute_difference_A": 2.2351741790771484e-07,
+            "frame_table_A": 1.220240294933319
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8507260680198669,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.8507260680198669
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.597285211086273,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.597285509109497
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.039617896080017,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.039618194103241
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0406489074230194,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.040648013353348
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0368222892284393,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.036823332309723
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.035590261220932,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.035590261220932
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.090931087732315,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.090931534767151
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.099844068288803,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0998434722423553
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0786532759666443,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.078654319047928
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0805487036705017,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.0805464684963226
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 26.04769229888916,
+            "absolute_difference_A": 4.76837158203125e-06,
+            "frame_table_A": 26.047687530517578
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 5.928306579589844,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.928306579589844
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 23.301796913146973,
+            "absolute_difference_A": 2.384185791015625e-06,
+            "frame_table_A": 23.301799297332764
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0580102503299713,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.058010846376419
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0586997270584106,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.058700770139694
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0782628655433655,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0782624185085297
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.085060477256775,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0850609242916107
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.057313024997711,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 2.0573148131370544
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.045658826828003,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.045658826828003
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.062835842370987,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0628349483013153
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.091197222471237,
+            "absolute_difference_A": 2.682209014892578e-06,
+            "frame_table_A": 2.0911945402622223
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 4.76837158203125e-06,
+      "run_id": "REP06_NITRATE_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1866288276,
+      "aligned_DCD_sha256": "57f66bc0a55e97635ab36455252ce03fb8b21a3d333df07ef6b9574c9168ded0",
+      "all_frame_coordinates_finite": true,
+      "array_index": 31,
+      "atom_count": 38879,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.971316635608673,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.971316635608673
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.9611127525568008,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.9611127525568008
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.219155579805374,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.219155579805374
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0388439297676086,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0388440787792206
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.080666422843933,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.080666720867157
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.075391709804535,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.075391858816147
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.042151093482971,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.042151093482971
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.047279179096222,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.0472784340381622
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.049182802438736,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.049182802438736
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.039044052362442,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.039044052362442
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.061976045370102,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.061976045370102
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 162.28351593017578,
+            "absolute_difference_A": 1.9073486328125e-05,
+            "frame_table_A": 162.28349685668945
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 5.007312893867493,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.007312893867493
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 159.49610710144043,
+            "absolute_difference_A": 9.5367431640625e-06,
+            "frame_table_A": 159.49609756469727
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.063591331243515,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.063591629266739
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.034071534872055,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.034071534872055
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.095322608947754,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.09532231092453
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0788775384426117,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0788773894309998
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.129286825656891,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.129286378622055
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.073294371366501,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.073294371366501
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0697984099388123,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0697984099388123
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.03090563416481,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.03090563416481
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 1.9073486328125e-05,
+      "run_id": "REP06_NITRATE_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1866288276,
+      "aligned_DCD_sha256": "bb53abd222f705318a040c4b7e3edff31f22beda93a3fc03f05cc60fe77c165c",
+      "all_frame_coordinates_finite": true,
+      "array_index": 32,
+      "atom_count": 38879,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.5205462872982025,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 0.5205467343330383
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8300229161977768,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.8300228416919708
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.9400596618652344,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.9400596618652344
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0832468569278717,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0832468569278717
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.1136462688446045,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.1136458218097687
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1064509451389313,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.1064507961273193
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0464149117469788,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.0464128255844116
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.059203088283539,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.059202939271927
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0512185990810394,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0512190461158752
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.033867985010147,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.033867835998535
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0859982073307037,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.085998058319092
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 45.34360885620117,
+            "absolute_difference_A": 4.76837158203125e-06,
+            "frame_table_A": 45.343613624572754
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 4.344812333583832,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 4.344811737537384
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 44.731292724609375,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 44.731292724609375
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0901234447956085,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.0901256799697876
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.083544582128525,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.0835448801517487
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.084105610847473,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.084105759859085
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1271905303001404,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.1271897852420807
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.09990918636322,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.09990918636322
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.042587697505951,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.042587548494339
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0674681663513184,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0674681663513184
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0871466398239136,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0871466398239136
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 4.76837158203125e-06,
+      "run_id": "REP06_NITRATE_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1866288276,
+      "aligned_DCD_sha256": "38ec1b9eb1456f682e2ca5329761711e31b9db6cb6d3679b2b3ac8440e6ee93b",
+      "all_frame_coordinates_finite": true,
+      "array_index": 33,
+      "atom_count": 38879,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.179809495806694,
+            "absolute_difference_A": 2.2351741790771484e-07,
+            "frame_table_A": 1.1798092722892761
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.8531730622053146,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 0.8531729131937027
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.8518780171871185,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.8518780171871185
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.065453976392746,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.065453827381134
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.104540467262268,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.104540467262268
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0779405534267426,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.077939659357071
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0719370245933533,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0719370245933533
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.10808664560318,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.108086794614792
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0435306429862976,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0435306429862976
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.071535289287567,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.071535140275955
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.068502753973007,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.068502753973007
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 5.851665735244751,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 5.851665735244751
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 4.648270606994629,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 4.648270308971405
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.923072189092636,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 1.923072189092636
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0536117255687714,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 2.0536108314990997
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.044661045074463,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.044660300016403
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.013113498687744,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.013113647699356
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.01852023601532,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0185206830501556
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.073627859354019,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.0736299455165863
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0890139043331146,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0890139043331146
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0626120269298553,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0626121759414673
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.075566351413727,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.075565755367279
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.086162567138672e-06,
+      "run_id": "REP06_HYDROXYL_PROD_R1",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1866288276,
+      "aligned_DCD_sha256": "2e5b944a0124fbbf1036ba8c69a92326a293bfe7195ca30c2d54605844bfa8ac",
+      "all_frame_coordinates_finite": true,
+      "array_index": 34,
+      "atom_count": 38879,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.9002581238746643,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 0.9002584218978882
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.9126785397529602,
+            "absolute_difference_A": 7.450580596923828e-08,
+            "frame_table_A": 0.9126786142587662
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.15580478310585,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.15580478310585
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0836645364761353,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.083664685487747
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.05254465341568,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.05254465341568
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0718713104724884,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0718713104724884
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0927032828330994,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0927032828330994
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.070664018392563,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.070664018392563
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.100852280855179,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.100852131843567
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1038587391376495,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1038587391376495
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.081165760755539,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.081165760755539
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 7.805237770080566,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 7.805237770080566
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 5.082589387893677,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 5.082588791847229
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 9.930170774459839,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 9.930171966552734
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0979629456996918,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 2.0979614555835724
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.06802561879158,
+            "absolute_difference_A": 1.6391277313232422e-06,
+            "frame_table_A": 2.0680272579193115
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.046762853860855,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 2.0467613637447357
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.064775824546814,
+            "absolute_difference_A": 1.4901161193847656e-06,
+            "frame_table_A": 2.0647773146629333
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.1218910813331604,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1218910813331604
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.020905464887619,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.020905464887619
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.1053680777549744,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1053680777549744
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1294279396533966,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.1294257044792175
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.2351741790771484e-06,
+      "run_id": "REP06_HYDROXYL_PROD_R2",
+      "unit_and_metric_comparison_pass": true
+    },
+    {
+      "aligned_DCD_bytes": 1866288276,
+      "aligned_DCD_sha256": "c9dd87cf6b4faeeb196fa3618bad9afa3861d3090da04a89bf5eac354080a80b",
+      "all_frame_coordinates_finite": true,
+      "array_index": 35,
+      "atom_count": 38879,
+      "comparisons": {
+        "first": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 0.46171363443136215,
+            "absolute_difference_A": 1.1175870895385742e-07,
+            "frame_table_A": 0.4617135226726532
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 0.7975456863641739,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 0.7975456863641739
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 2.0074260234832764,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.0074258744716644
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.042991518974304,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.042991667985916
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0702150464057922,
+            "absolute_difference_A": 7.450580596923828e-07,
+            "frame_table_A": 2.070215791463852
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0351889729499817,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.0351889729499817
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0672607421875,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 2.067260891199112
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.07215815782547,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.072156071662903
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.089616358280182,
+            "absolute_difference_A": 1.1920928955078125e-06,
+            "frame_table_A": 2.0896175503730774
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.100667357444763,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.1006669104099274
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0990701019763947,
+            "absolute_difference_A": 2.086162567138672e-06,
+            "frame_table_A": 2.099072188138962
+          }
+        },
+        "last": {
+          "ligand_heavy_RMSD_site1_F430_aligned_A": {
+            "DCD_recomputed_A": 1.96242094039917,
+            "absolute_difference_A": 1.4901161193847656e-07,
+            "frame_table_A": 1.962420791387558
+          },
+          "protein_backbone_RMSD_A": {
+            "DCD_recomputed_A": 4.61134135723114,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 4.61134135723114
+          },
+          "registered_target_O_to_site1_Ni_A": {
+            "DCD_recomputed_A": 1.8953931331634521,
+            "absolute_difference_A": 8.940696716308594e-07,
+            "frame_table_A": 1.8953922390937805
+          },
+          "site1_H700_Ni_N1_A": {
+            "DCD_recomputed_A": 2.069084644317627,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.0690850913524628
+          },
+          "site1_H700_Ni_N2_A": {
+            "DCD_recomputed_A": 2.0628218352794647,
+            "absolute_difference_A": 4.470348358154297e-07,
+            "frame_table_A": 2.062821388244629
+          },
+          "site1_H700_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0852163434028625,
+            "absolute_difference_A": 1.043081283569336e-06,
+            "frame_table_A": 2.085217386484146
+          },
+          "site1_H700_Ni_N6_A": {
+            "DCD_recomputed_A": 2.1061939001083374,
+            "absolute_difference_A": 0.0,
+            "frame_table_A": 2.1061939001083374
+          },
+          "site2_I800_Ni_N1_A": {
+            "DCD_recomputed_A": 2.0900392532348633,
+            "absolute_difference_A": 2.2351741790771484e-06,
+            "frame_table_A": 2.090037018060684
+          },
+          "site2_I800_Ni_N2_A": {
+            "DCD_recomputed_A": 2.1067796647548676,
+            "absolute_difference_A": 2.980232238769531e-07,
+            "frame_table_A": 2.1067799627780914
+          },
+          "site2_I800_Ni_N3_A": {
+            "DCD_recomputed_A": 2.0587322115898132,
+            "absolute_difference_A": 5.960464477539062e-07,
+            "frame_table_A": 2.0587316155433655
+          },
+          "site2_I800_Ni_N6_A": {
+            "DCD_recomputed_A": 2.0788440108299255,
+            "absolute_difference_A": 1.7881393432617188e-06,
+            "frame_table_A": 2.078845798969269
+          }
+        }
+      },
+      "frame_count": 4000,
+      "fully_scanned_frame_count": 4000,
+      "independently_verified_source_DCD_chunks": 200,
+      "maximum_sample_metric_difference_A": 2.2351741790771484e-06,
+      "run_id": "REP06_HYDROXYL_PROD_R3",
+      "unit_and_metric_comparison_pass": true
+    }
+  ],
+  "schema_version": "formal-aligned-DCD-output-audit-200ns-v01",
+  "timestamp_utc": "2026-08-20T15:07:02.806931+00:00",
+  "total_verified_frames": 144000,
+  "verified_aligned_DCDs": 36,
+  "verified_source_DCD_chunks": 7200
+}

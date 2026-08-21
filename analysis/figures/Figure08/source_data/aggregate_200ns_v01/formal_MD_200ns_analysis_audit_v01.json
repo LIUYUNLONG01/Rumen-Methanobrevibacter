@@ -1,0 +1,314 @@
+{
+  "aggregate_artifact_sha256": {
+    "formal_MD_200ns_analysis_summary_CN_v01.md": "60c0b6e3fd3ed23b94b76313d74a08f379f7b4f29cafed60cc77a1930eb1e87a",
+    "formal_MD_200ns_convergence_decision_v01.json": "ca86b737add11fe465734fead9efec37c2e747b9e4feba1bd919d1a750b1fc05",
+    "formal_MD_F430_QA_200ns_v01.tsv": "cfea3bc9437c0638142a59a83acb3f1076b0c5440db62f9c766cb85456dba730",
+    "formal_MD_all_residue_contact_occupancy_200ns_v01.tsv": "9f3067e46a6a7f56c0eedc7104fae7b235a2ba935a4d74d47e84971b21b51883",
+    "formal_MD_cell_summary_200ns_v01.tsv": "feee5e31c56ef90a02be676947216c219d06b944ec21923f39866c1eac8acf6a",
+    "formal_MD_frame_metrics_50ps_200ns_v01.tsv": "009a122eebccfa80b1ffe3c7db197a3e1c66bb39fb62f0f28d23c873e628d4de",
+    "formal_MD_homolog_contact_cell_summary_200ns_v01.tsv": "8b9d8f89ad278bc0e34e4a5402fda6358fa62a1af762abab8c69eef895db0a46",
+    "formal_MD_homolog_contact_occupancy_200ns_v01.tsv": "f967e0e467a2ba5fe464981b26c25e7d6b724335aadeee10d16f0d865e1aef47",
+    "formal_MD_pose_survival_200ns_v01.tsv": "81f7b9bf036430c01a975fcceadb534031dd240377438edccf97be9cd27c4ae0",
+    "formal_MD_residue_contact_cell_summary_200ns_v01.tsv": "cd4fa438d1ddd575ec1deac7353dfbc6eaaada76f1325ceb2e8830f5e00c1b6f",
+    "formal_MD_source_DCD_provenance_200ns_v01.tsv": "a3b9fa11fa381d1e2c498c25efadc2eddbab191b135879057571667c752e1824",
+    "formal_MD_trajectory_summary_200ns_v01.tsv": "ff258831d7457ac280e939af3dafbb0368e35f34e16c8ebbb953fec4feb8c8eb"
+  },
+  "aggregate_script_sha256": "bd8a4e7ecfa7b21b120a256ca6e5c2ad1dad1208a93b5f956868ec336b3b5dd7",
+  "all_completed_F430_QA_pass": true,
+  "artifact_hash_verification_pass": true,
+  "contiguous_50ps_time_axis_verification_pass": true,
+  "convergence_decision": "200NS_CONVERGENCE_NOT_ESTABLISHED",
+  "external_audits": {
+    "aligned_DCD": {
+      "all_aligned_DCD_frames_scanned": true,
+      "all_verified_pass": true,
+      "missing_aligned_DCDs": [],
+      "path": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/200ns_extension_v01/analysis_pipeline_v01/QA/formal_aligned_DCD_output_audit_200ns_v01.json",
+      "production_source_DCD_hash_verification_pass": true,
+      "sha256": "86250be7c946512c55b6bca0a8c3ccda5631f013519f1bdd03d83ffd5d3f67c0",
+      "verified_aligned_DCDs": 36,
+      "verified_source_DCD_chunks": 7200
+    },
+    "production_200ns": {
+      "decision": "PASS_36_OF_36",
+      "failed_or_incomplete_trajectories": [],
+      "passing_trajectories": 36,
+      "path": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/200ns_extension_v01/analysis_pipeline_v01/QA/formal_MD_200ns_completion_audit_v01.json",
+      "sha256": "129408b0626cd8145aa650512561b2b004f0f03b02bff4919dd0114c867ac013",
+      "verified_complete_chunks": 7200
+    }
+  },
+  "finite_metric_verification_pass": true,
+  "homology_map": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/REP04_table11_correction_v01/postprocessing_bundle_v01/protocols/pocket_residue_homology_map_REP04_corrected_v03.tsv",
+  "homology_map_sha256": "b8c995975a037d3ab13a1b856bbe857755839dfb81e6d5d4c818cff2e332f071",
+  "manifest": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/REP04_table11_correction_v01/postprocessing_bundle_v01/source_data/MD_formal_manifest_REP04_corrected_hybrid_v02.tsv",
+  "manifest_sha256": "88ba0ca4b05909b5bb2ed515a8458d7855b610f517d9674f95672ad6b2b0c889",
+  "missing_trajectories": [],
+  "per_run_analysis_script": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/200ns_extension_v01/analysis_pipeline_v01/scripts/analyze_formal_DCD_whole_unwrapped_aligned_200ns_v01.py",
+  "per_run_analysis_script_sha256": "1205299d5ed065e1a79cd95d3a26b7257352bed04a0cbd62b306096d6af2e9e1",
+  "per_run_artifact_sha256": {
+    "REP01_HYDROXYL_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "7cef629cb7868611ecc2ddae3939d0cf682c18c4e15aa465c3b6d5a5d6542a85",
+      "frame_metrics_50ps_200ns_v01.tsv": "0211e32d32c64106de1e1339ea0a015d3e9d38aeff2ed734611531153f37ecd0",
+      "residue_contact_occupancy_200ns_v01.tsv": "009704d74f58caeb5aeabb457e44373e0e4e014c32d842686017204f9d4dc11b",
+      "source_DCD_provenance_200ns_v01.tsv": "88d6e87d9c51b2f5b22f59f3d37df0eccd2dc588d7733737d071e99f739c867e",
+      "trajectory_summary_200ns_v01.json": "506a012809fdc00b9508547e2ac9d072e0f87f4888ab41cdb09cb459b776a1e7"
+    },
+    "REP01_HYDROXYL_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "0fbebf46c3ac39c2e523c0146889fb4f506a36b6cc051c3e67ff8c428af88c3e",
+      "frame_metrics_50ps_200ns_v01.tsv": "9f7d1f4bdb7adc7c622769217e5021d2d600df67604d65c20201ba184fa44042",
+      "residue_contact_occupancy_200ns_v01.tsv": "19b81feb605a17fffe069a45e24a430898c0057f1463a677752786bc88ad22d1",
+      "source_DCD_provenance_200ns_v01.tsv": "63f23663fa190064858099acfa15332afee5958b50a1762475908d1fced681d8",
+      "trajectory_summary_200ns_v01.json": "16e99e305f68c530874c75e407ba2cdccf059a0c99a1a412472578e6773b05b8"
+    },
+    "REP01_HYDROXYL_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "630dfcf57663c3b08f5daaab466b3f7c627c53cee7045d949764bace64c8f3f3",
+      "frame_metrics_50ps_200ns_v01.tsv": "8a4f02f31d653fe60638d029d70f40165a658e51838e537183d151a5b967405f",
+      "residue_contact_occupancy_200ns_v01.tsv": "67cce8424f4a32f39ea12db9d11cbf8baa2afa32b5155ed958a734e6a23ea941",
+      "source_DCD_provenance_200ns_v01.tsv": "06a2497350872299b9687794300fd1e3fef2b59946c0db69a2a53f5733eae6be",
+      "trajectory_summary_200ns_v01.json": "816ffae31c1807b876507d7461da0148af7f29bfd44fb944ebe4c46ac2cdb132"
+    },
+    "REP01_NITRATE_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "50e976385977a112d70cbfbbb2e187eb10c43b854d4c6915c61ec20925f8aff6",
+      "frame_metrics_50ps_200ns_v01.tsv": "8da2c6dd5c7d1d8b5acdaeb412bc90811ff2d1ba8cf40804ab337e4351c81e3b",
+      "residue_contact_occupancy_200ns_v01.tsv": "36784fdab7cf934216739a0e60fd3b9e848621fdf14c29918d32ffdb3c056081",
+      "source_DCD_provenance_200ns_v01.tsv": "01f17b5f29d91344535da72595cfd602c68af5819f95cd784541d1acb7813787",
+      "trajectory_summary_200ns_v01.json": "15743e83a21ec5684e71b7601d560e80091b4c6159990d04c77c92e6dbd12857"
+    },
+    "REP01_NITRATE_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "c82cbc18c5783f753f49062a89238ce545e80c1d1982aa5942a69e49e09e76eb",
+      "frame_metrics_50ps_200ns_v01.tsv": "2ccf57800ed52da02df28fac4c109388b33234a26c70f516603095fea7f8e800",
+      "residue_contact_occupancy_200ns_v01.tsv": "6fc857512b7d55201ce6100eae2759d69056465b950e01dc2eacfcba0b11d46e",
+      "source_DCD_provenance_200ns_v01.tsv": "0aa9fe4ead8e2cb1697d80a3e8f88cf505a6308b9c100726df9c2cfeb7689160",
+      "trajectory_summary_200ns_v01.json": "b91976e641e878befd7de89ac8b94b4d026ae7d77ab7c4bdde6ad8e97565e1b2"
+    },
+    "REP01_NITRATE_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "9c885f834d23fa4069ca7ee76bd3f62d025aac08810d50026cb01747ac03bdc6",
+      "frame_metrics_50ps_200ns_v01.tsv": "eba72d4ba75cf07f89a62bdb622cf743356cb45e962fd752639d7bf7c8e76d02",
+      "residue_contact_occupancy_200ns_v01.tsv": "e40a0a485157c36adfa649f22d7a6f4fe2d4dc8abb6ac514caa9a06825ba87e6",
+      "source_DCD_provenance_200ns_v01.tsv": "016dc81e3a0efed21f505ce7836dcb59b774fbb09c34e36a86eef8cee4c0e306",
+      "trajectory_summary_200ns_v01.json": "e87f600105f7fd60df43a7e3fe4e98dc24d4ce778ef47ea144b8e0446b329f80"
+    },
+    "REP02_HYDROXYL_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "6e9bbd5146f293c27df1995a0f22bf227833ef04b36531ac7b991f07a84c28df",
+      "frame_metrics_50ps_200ns_v01.tsv": "d621f5be00fa0a2225b9e4f8b900f2bc10e61aa0ef2ff19d0aa825cce4cb94a8",
+      "residue_contact_occupancy_200ns_v01.tsv": "6af740e2de0acc27bae4ad2f823cdeb85605c04372c773e89438cb29f69c13c4",
+      "source_DCD_provenance_200ns_v01.tsv": "df3c979b078ea60e258a897722d9f490c6b0a9d6884a9616b16cae93fe33b13a",
+      "trajectory_summary_200ns_v01.json": "2eac3744e3f722b3a0b323d1b967f47f858a0867668ddd6afdd50abd39f04c49"
+    },
+    "REP02_HYDROXYL_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "bb8356e6cfc5b39907d10b13270e69194bb9d1590e527f2e87ffcd25a6f81005",
+      "frame_metrics_50ps_200ns_v01.tsv": "7c9a08ca00b0ff8b20d40ca70d9856f19e134d5faaaedd3faa670e7195f07cbc",
+      "residue_contact_occupancy_200ns_v01.tsv": "b8eaaf5e7c468ff5e188b4989fdfae13ef53de4c60e17ff86d8c7dc2a2f419c5",
+      "source_DCD_provenance_200ns_v01.tsv": "a68033639f6c3b9962c9c431dacd6cbaeaa553b851442305785d8c9d49fa667b",
+      "trajectory_summary_200ns_v01.json": "b7758b041f3d8b9418a38ac6fb7a7e577d36d6fabff7f8c40e726008d9b01395"
+    },
+    "REP02_HYDROXYL_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "d175237fd760ee92afff3446309ecfce885d478a0a59d977a415456e5c47de18",
+      "frame_metrics_50ps_200ns_v01.tsv": "f365d6cccc401e8cb2082ab547049bd2120082c22ab7f79073f66aa441a7ff60",
+      "residue_contact_occupancy_200ns_v01.tsv": "4c25c5016fdb6e9429e66805cb579f21c4efc8097e7801144fd31f48b2a9d031",
+      "source_DCD_provenance_200ns_v01.tsv": "0b40953c7696c12bbe8436b594d1966a4fa233a8ccf97364e61a08e1586e9127",
+      "trajectory_summary_200ns_v01.json": "4f130da08ecae7854cbceb02a88f0a042a6827d27ba3072053b181a62475a22a"
+    },
+    "REP02_NITRATE_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "5cbc40ae8e0fb6ad77c49d18f8f55a5aa799191d1fff44807b9e79bf70c267ef",
+      "frame_metrics_50ps_200ns_v01.tsv": "57eda9f7d8c2eef9afd11ea6317d6c48731770761654e7c2de1407017938d37d",
+      "residue_contact_occupancy_200ns_v01.tsv": "b3eb7ef7923fd1632d742bd75081c8ad87ef44b190dc805452598d9c9a6abc6a",
+      "source_DCD_provenance_200ns_v01.tsv": "9fbe82fdf2f4b3c4aa8c6f2b249e5d39877a82480ac92df64fae6a4c239c8878",
+      "trajectory_summary_200ns_v01.json": "fed01e0572fea15e3232acaa04786f86ac20da9a49a7ec7980de8d6c8d7a4a93"
+    },
+    "REP02_NITRATE_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "6829357a607cf5260f18ffbe591bc9b5092a63f4b641e14181280c317d5f044a",
+      "frame_metrics_50ps_200ns_v01.tsv": "c754cc93cf8b26a46a9ed454a42f623d7aca5ffe3adb8a203e6cbceb821fba98",
+      "residue_contact_occupancy_200ns_v01.tsv": "93955e697011e778de9085b0ea31bbe2545c23bf59aab824456315b58a81e780",
+      "source_DCD_provenance_200ns_v01.tsv": "b70c658fca903876bfa9be532623558653cf313be2d72ccf733ced22a4732945",
+      "trajectory_summary_200ns_v01.json": "b08356a2240cdf2d49d27734f3932c5811966bcf5870dd0e98cbe367141a1d27"
+    },
+    "REP02_NITRATE_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "b1e67e69e16303969f44da2f2617b627676e0315c970e930645b98f8b41eaab5",
+      "frame_metrics_50ps_200ns_v01.tsv": "d067c16e5d9d9c371397ec3ea9bda475492aedc91784fd28de1ffb586a4aacdf",
+      "residue_contact_occupancy_200ns_v01.tsv": "047c3251cb1fd9d01b08dcb9a6d6cf03a384448d78980650ac73fb677727a2c4",
+      "source_DCD_provenance_200ns_v01.tsv": "8ed53c090ac5b63de712c399af766153d56d7e0f9dd61fe2092cd87e7b5db096",
+      "trajectory_summary_200ns_v01.json": "f297548e8b56642ff8c9c4f82d50cc4240666c1201d5ba49e01a21cb700338c5"
+    },
+    "REP03_HYDROXYL_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "064af372f26dbdb3c491293e70912eb15d339eedcfcc0491ee6dac78ba27d271",
+      "frame_metrics_50ps_200ns_v01.tsv": "fa6d9341deae5a376108f99ac77865c75c64c40ec38a311bcbac7d98ff14e04b",
+      "residue_contact_occupancy_200ns_v01.tsv": "7bb54a7ac0875dd5a0bf3bb8d2325cdd8df1f584e89dd4c61f787c1cc695289d",
+      "source_DCD_provenance_200ns_v01.tsv": "46b5b68e55940df166d33acba775464da6b0690f652cdd4ce57cec46bc9a410c",
+      "trajectory_summary_200ns_v01.json": "06d085b3d9964f829a68b499f40ba9b002ff3e295c72f0457c9f053b5c3017c7"
+    },
+    "REP03_HYDROXYL_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "796533699222376468a637c19ceb057ec968aea3f12b577a888ee90f86d15ae2",
+      "frame_metrics_50ps_200ns_v01.tsv": "b8d52b255e3c5480659f0f7ecbfbd3c4eec538a28d1bc8cb021575d3186f3802",
+      "residue_contact_occupancy_200ns_v01.tsv": "08cd589d9112485d02ab60500240233034dab48f8c3f94277a6c8f5df36f1146",
+      "source_DCD_provenance_200ns_v01.tsv": "def229eb835c85e9f446dc4b384796e490a4d4fb783adf001c12e337e5222c9c",
+      "trajectory_summary_200ns_v01.json": "3648c1daba1c80a9b038da50493fb58ebd6a4e208396fbb2b84527b0a9e7e606"
+    },
+    "REP03_HYDROXYL_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "91aaa8165a9774e346582f8420ac061bf945627fe834fffa1a3f6259c35b7ec0",
+      "frame_metrics_50ps_200ns_v01.tsv": "0c69fb229c7bea72ea6ddcd229242161c5e0414bb7eba51b4798c2a45cd150a1",
+      "residue_contact_occupancy_200ns_v01.tsv": "cd5e367e8471778eaab8d318c4be7c98ceae06a7b84b651a339279c09a3acb0c",
+      "source_DCD_provenance_200ns_v01.tsv": "82ddb0158093840ac1fdbf08b0163df1934ce325ebff01f03ee1844ff1f4f1bf",
+      "trajectory_summary_200ns_v01.json": "2da4d0f17b48eabd9e06078d16013792ba9a9b4c3231d89375e2c160496a9a1a"
+    },
+    "REP03_NITRATE_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "a701100968e898e344633b19ba5aa2c659d33e7065d7997f1af72137da1027ff",
+      "frame_metrics_50ps_200ns_v01.tsv": "03177fc29737fd6398a9449d8a316261275d5ac3fece3ca6c46e83ae8c37f0f8",
+      "residue_contact_occupancy_200ns_v01.tsv": "9d04fb7a75ecf2f9775a73f199dd49a12bedc2836e692478eb76859c1de806b1",
+      "source_DCD_provenance_200ns_v01.tsv": "2e96645aea8e258be52ed209318a0428a72439b63a8e3f53585d0f406bf9a1aa",
+      "trajectory_summary_200ns_v01.json": "d9d6d5a72ef5fa686b881812ab40ee5a70e7d9c23fbea7a93223d831bb7a3d7a"
+    },
+    "REP03_NITRATE_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "37006aed3aebe4bc409346f3cf27034ea7d706a4be0925f916171ad8b45d2ebb",
+      "frame_metrics_50ps_200ns_v01.tsv": "9c9ba487a11fb48dd0ca331a44c32fc4623444d56e87dedf814ec1e94a3fab7c",
+      "residue_contact_occupancy_200ns_v01.tsv": "6818fa8383c9b0c89ae04c743ff09a5a9f69e67e514d33d82c427fcf976f4b36",
+      "source_DCD_provenance_200ns_v01.tsv": "d623e13eba10ac2a3dc8f581235b46c0d4ce4cc63d7d2040e0d00855e099efab",
+      "trajectory_summary_200ns_v01.json": "f8758dbcb1865172778fce4235f2fed78b7c7ee2aa95403b9dedec8fa680fd3b"
+    },
+    "REP03_NITRATE_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "d3cc0c14cd4d79d08209ec67b649b794a511dd8301024c4e2f3e134700bf9218",
+      "frame_metrics_50ps_200ns_v01.tsv": "a8d3ae800cad55855b4630ad4681e8999e11df537677838731a9c7df2e8a2aaa",
+      "residue_contact_occupancy_200ns_v01.tsv": "b06d254210ccf666a354a06b82424acfb5abb54d4f8959e3e7dac024fa51fb29",
+      "source_DCD_provenance_200ns_v01.tsv": "d043d8a70a93fc04256e882b2969c6163a740cc0c2824b55342b8932dfcd2fce",
+      "trajectory_summary_200ns_v01.json": "12fa26f81a014ef2fb60c4799a0349f57f24d4116756fa5ce38bd72f4303b67c"
+    },
+    "REP04_HYDROXYL_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "5f66ba1d1624b031839738eda358e7393a218bb9d3142a8283237b402da92a04",
+      "frame_metrics_50ps_200ns_v01.tsv": "afa1f794256ba9b6501d5348c42b0445f11d3eaf58041acdc51a8e99b810ecea",
+      "residue_contact_occupancy_200ns_v01.tsv": "3b1477075f452f481d93e78bb79321ab887ed754d9654d62a84e94db48f1b39f",
+      "source_DCD_provenance_200ns_v01.tsv": "8a2422975891a35a247ec43bf6c2229561bfdd76a102df31073434d91774d3db",
+      "trajectory_summary_200ns_v01.json": "1c4f64456f4adb0f8432581b4bd52c61fb3a6c10e297effa419c49229bc5a289"
+    },
+    "REP04_HYDROXYL_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "c07bf9050193791b4696582abef6818488c0c7730e331ffd9f5fd5fe3df7012d",
+      "frame_metrics_50ps_200ns_v01.tsv": "86e91a0785e698ff068ece69baae2415f50959f97fce7bbd0a72cb45730dec44",
+      "residue_contact_occupancy_200ns_v01.tsv": "088135c9f38f5e66b6aa856ed30d20cc61b617f430de4806771b4e510c2c3dba",
+      "source_DCD_provenance_200ns_v01.tsv": "0415ce3fecbbed64783d4917e1d0d2f7ae93d85327e0f07df64c35892e02fb26",
+      "trajectory_summary_200ns_v01.json": "9849b1f7ffb9325cd3d7967cd1ac495ccc4e0e944ce53c2952143a1498035376"
+    },
+    "REP04_HYDROXYL_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "6efda942643933f6ebc9d4eb56d05a2d327df5fcba28031c91cbafe9cb2dbc53",
+      "frame_metrics_50ps_200ns_v01.tsv": "71e48c833bf1d5a6ba1dc548bae87d7637a44a64526b90e5fdb8bd25a4674eed",
+      "residue_contact_occupancy_200ns_v01.tsv": "56c6c6c5c9f8d18628c95cb8af269f941430d00160f03aa437dfe608a5a05982",
+      "source_DCD_provenance_200ns_v01.tsv": "65bfa2e6362d8558c440b24debc662787e01b854b22971b0982c1a24b6517b46",
+      "trajectory_summary_200ns_v01.json": "9730b64e036ef605da1d64e931d47ba6248d02b305b4c62717b9fc147e0a5016"
+    },
+    "REP04_NITRATE_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "b140f509bf219a9acc4409cf3fc23af71c500feaa7810f6cee689b1fd3b9a941",
+      "frame_metrics_50ps_200ns_v01.tsv": "833f990e176d7c16a2d6db91e25e0deb3310d7ac4d32a6a41092ae6b39068638",
+      "residue_contact_occupancy_200ns_v01.tsv": "9c3ba0c776cf72bf3e99a584b85cdf283e8a3b619ebae3c6b225b0179663529e",
+      "source_DCD_provenance_200ns_v01.tsv": "e8fc5882888374061a60cd61959f5364e55fb1c315b4e3c061178042cab1ce2c",
+      "trajectory_summary_200ns_v01.json": "9902f08d853213cf3e181a7d2844c29fdd520aacdcac168350f7bba81c8c3673"
+    },
+    "REP04_NITRATE_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "18d06b6f63737a4a2098f6b2c032c691f4488523f2fc8b161203cb75cbf805fa",
+      "frame_metrics_50ps_200ns_v01.tsv": "8db2b0406eccbfd3112b1debd5e623440a58a4a018ea8c893a6c1736fece1f89",
+      "residue_contact_occupancy_200ns_v01.tsv": "a269c676e13557b6210e63718b348a603bdf7b3008be65fec6af16d615aa0da6",
+      "source_DCD_provenance_200ns_v01.tsv": "72b9fd2629e4b855d3ad51bdf708aba4b6ced808124926fd29c1dd677b53b047",
+      "trajectory_summary_200ns_v01.json": "b0b1a4a9c15bdb841738a8baab6fab24103de447928f2f978e6fe43a1c462cff"
+    },
+    "REP04_NITRATE_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "29e61c62b3fb896b6903b2e6c807b1bc6ee900b988d0a38668ee51ef9d285fe1",
+      "frame_metrics_50ps_200ns_v01.tsv": "a4261fefb432006ff3cad4f625a0e92cf5a9c697760443bfa01afb642c468400",
+      "residue_contact_occupancy_200ns_v01.tsv": "289c3e7da9cc820b55439be44cf9539d4b7be5f06c7da3c6eb4a27e9f684fed9",
+      "source_DCD_provenance_200ns_v01.tsv": "e24e5327b8ea338e43b2604b0924b3b09ae0be8343c0af53bb6b7e2b8704a79a",
+      "trajectory_summary_200ns_v01.json": "466c82ea27ac0553f609b731ebb93f50923cbae672b097cf5a211f86f6e97d0c"
+    },
+    "REP05_HYDROXYL_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "ad2ee41834e63ca27dd9d880f5d23455107b5352120cae1444137793823d61bb",
+      "frame_metrics_50ps_200ns_v01.tsv": "992599f080a6bd929963fbac83fd7f4a72a8ef0627f60389fc4869ed76a4bf54",
+      "residue_contact_occupancy_200ns_v01.tsv": "6016d4002700dc5ba3e229e3116fc27beb54f9260884664a168f461771d5fa24",
+      "source_DCD_provenance_200ns_v01.tsv": "5d10a839ce5b195fba6d613a9852aabc10920630862fab3bd7c6736db752d7a5",
+      "trajectory_summary_200ns_v01.json": "911ab1005211a4686674b3e812f155c140e3d294a1dbe8f1ff1aaa46e2f79ebe"
+    },
+    "REP05_HYDROXYL_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "8ebd516742a132d79b68e1d8faadfb7d6d7031578006936f41bc0fcc7673b15c",
+      "frame_metrics_50ps_200ns_v01.tsv": "b8914f86f761f421372ef0efce9672c67ec7cb58bee2a0d1d6414378d569f79a",
+      "residue_contact_occupancy_200ns_v01.tsv": "571f765a0e51829facb8326d84a268c0ccd5a3a7da3270fd50a024454fe290cc",
+      "source_DCD_provenance_200ns_v01.tsv": "3d11188776722a73f29b7538a2ebb1d34ac835e2443eaefff49b1ddca486ffe6",
+      "trajectory_summary_200ns_v01.json": "b15ff7198a01ebf9a6235c017940cb5556890e093de7edcdbd0d6825f9e3c23a"
+    },
+    "REP05_HYDROXYL_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "bb5299855c9785768dd725df8031b0a547acbdf66154129689f3aee7530f355c",
+      "frame_metrics_50ps_200ns_v01.tsv": "5c3ddec6166227f3dbf591d7e6f5f61a466287ff9e47eefe00368b9ce9ea3d5b",
+      "residue_contact_occupancy_200ns_v01.tsv": "ae7aee3be964615fa4ac58d214a51fbefd821540a72749501b328cab1c5bcb53",
+      "source_DCD_provenance_200ns_v01.tsv": "ce87c76dfad9e8c9d11f787217816e186d621fc5aa813ee887329b3efc0c58aa",
+      "trajectory_summary_200ns_v01.json": "534e6f8f6d778859e00c1ec309fcb4a656ae05d1d9787bd59bfa869c5473f3e5"
+    },
+    "REP05_NITRATE_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "f1ae1b02ca71eaa6fad6419fcc8e09b6f7ffcf13e2674de4d2f3d9926f6fb190",
+      "frame_metrics_50ps_200ns_v01.tsv": "2dcd4a5c990aa83db57c5fe6adda34332ed3b42cd5e4f1585b4cd73293a672e5",
+      "residue_contact_occupancy_200ns_v01.tsv": "8b78c26d27974cef70f9d3e635a1908765de92162ad2bba6cc59b1e608f23302",
+      "source_DCD_provenance_200ns_v01.tsv": "943487bcc15c72ceb63d080edcbfe4384b9ad6f38bcaec7a3360ee3a1602b51e",
+      "trajectory_summary_200ns_v01.json": "aaed396d1271ee2d733633b7a3d10d9238d967e8559a575cb94d05107db266be"
+    },
+    "REP05_NITRATE_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "e843650d9fa6fe810a668f7ae6a32033dbf5ef2e27473d6509db2eba4e930b4b",
+      "frame_metrics_50ps_200ns_v01.tsv": "fe73b9ebe5b3618c95e15854654ee4f6d5622e7b672022a2c13740ffa8f4f84c",
+      "residue_contact_occupancy_200ns_v01.tsv": "b0900f5fcb77aacaa12ea07883886add086132e3c2a84b134194c51524401aa0",
+      "source_DCD_provenance_200ns_v01.tsv": "93f2b404f7e9954c71c6db79194ee61bd7798b1de0fcc81647e71752dcfd4606",
+      "trajectory_summary_200ns_v01.json": "fa810faa51cbe30755ac618150bc19af29b3935d93d4ff6f1d2f3114e53ac274"
+    },
+    "REP05_NITRATE_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "38f2d940ebfd1b7a78d3dab6a9352a733b0a7b545b7529a24e56a73e9ce15c8c",
+      "frame_metrics_50ps_200ns_v01.tsv": "656b75185c273a569905d0195a3a5b20483fe5945ef4c9a0f11c8eb0dfa51c00",
+      "residue_contact_occupancy_200ns_v01.tsv": "96aaadf33198070cf6b0329b2163fff98025d480a844d748b3f5e2ee1931ce50",
+      "source_DCD_provenance_200ns_v01.tsv": "be951dd5b7df3e83635bbca4248e968097894876386a7081fa817f798bcf3627",
+      "trajectory_summary_200ns_v01.json": "9ee01842104429c7e49eda3e64886c25448c0f736b1db4c48f266608abe4232e"
+    },
+    "REP06_HYDROXYL_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "d8dbbd3844552fc10d365b26c1a4f1f43260c24e5654b20785abe8443e780210",
+      "frame_metrics_50ps_200ns_v01.tsv": "536751c18d01919edff004dfde85c0bcc8a2076b7c5c59b0e9023b1a64aaea4c",
+      "residue_contact_occupancy_200ns_v01.tsv": "81233211f06afb32d5fc281c904a9a586608dbaeac8f804f16f6183b1c867380",
+      "source_DCD_provenance_200ns_v01.tsv": "0fe5d99032d41c7a3318f1e353b0165e7cacb3475c0f11feb3063d2de149d3b4",
+      "trajectory_summary_200ns_v01.json": "204826eadd03081cd9b4f3c2ec51fed95b1f62145f1d93a672d8341f956e70f7"
+    },
+    "REP06_HYDROXYL_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "a174b321f3149fbd23c91e41c29fe74e31e345624e44c35ddf6e8078c01ae332",
+      "frame_metrics_50ps_200ns_v01.tsv": "710e3ed3bac57b3bbea374c8d63c67f1e2d2b2d4ec59dbefb3664c80bcc35cc5",
+      "residue_contact_occupancy_200ns_v01.tsv": "527cc17f06282949417b229c89afb1ac0e07129115436ce6ffcc1bd43102f8db",
+      "source_DCD_provenance_200ns_v01.tsv": "2718883724a16e57e2d6e7d64ab34a14559f22f3e35c089ab348647751ae3524",
+      "trajectory_summary_200ns_v01.json": "652e698deaa9eccf04315190bb93bee87cc1e86b2b2e01ebcdc2349747b6deef"
+    },
+    "REP06_HYDROXYL_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "8bbea85de142ef1f9e4136a842f6f2ddbefa94a05023c20910613b9530422365",
+      "frame_metrics_50ps_200ns_v01.tsv": "191b3bce314a9b938bf7687492f24dbc49d6d54d6cd1528b1f2585efd7fb898b",
+      "residue_contact_occupancy_200ns_v01.tsv": "32a70ec71f8e62da889878d20b81ebbba0d382924f3b74b7ffca1de4074e03f7",
+      "source_DCD_provenance_200ns_v01.tsv": "58ad35416b155a5bd79ca74f74f8afdef36dd9cda5aba00b7a5632da3f6b0901",
+      "trajectory_summary_200ns_v01.json": "ba1d4c7acb72b8f7916e1bc276efc450e78c6630af9110a7c75f03e8433dd069"
+    },
+    "REP06_NITRATE_PROD_R1": {
+      "analysis_complete_200ns_v01.json": "31443a87825878be0606da2a55156e3a2023638a4e9a07c099b6776ba08d60fe",
+      "frame_metrics_50ps_200ns_v01.tsv": "5ca58a4209ccc2b210b73ad7f1ad5e036cdfc8eb3185f72609c4f6333d5b2fec",
+      "residue_contact_occupancy_200ns_v01.tsv": "9d9780535588ad2c8a8219beaa3d17f16d7100b1d1d717540ac8fe3a401c20a4",
+      "source_DCD_provenance_200ns_v01.tsv": "93b87389042b954a473b64eaef0d16cd33e4f888d8eabea7bb86b53b6d52109a",
+      "trajectory_summary_200ns_v01.json": "6e63e5d8d1b1385600635233ba1fe4d3dd016ccb83053e0297f1f50625348653"
+    },
+    "REP06_NITRATE_PROD_R2": {
+      "analysis_complete_200ns_v01.json": "6f469057cd30e069fa36a9974e234d3abeb1615187fd80d980b899f63883086c",
+      "frame_metrics_50ps_200ns_v01.tsv": "d2b692c95d655cfd793e62d7616dd873532591a7cdc33fe592ff1bac53ccdb2a",
+      "residue_contact_occupancy_200ns_v01.tsv": "992a43bcf04f3e1e4b8f4ad3416c055cb307e910b9e87b147a3c5488e3f6797d",
+      "source_DCD_provenance_200ns_v01.tsv": "b27c9a87cbc9ecb88ea64b4859af2c4d44df98d33406020b5f7ef55699f53571",
+      "trajectory_summary_200ns_v01.json": "344856af5715654c8901c8a8442a4484470aaa8b85955ac2b1d1228aae72a5cb"
+    },
+    "REP06_NITRATE_PROD_R3": {
+      "analysis_complete_200ns_v01.json": "628e0b95dcbed38ef4a2e0ae762ad33d8761a3d50841615150076df58254c7b0",
+      "frame_metrics_50ps_200ns_v01.tsv": "c158b57aeaf6fcc1d3771b4e3513a9f5d7ca43b716fb0f807a1b1c11bc508053",
+      "residue_contact_occupancy_200ns_v01.tsv": "004cb1fbd0deb809ba5dd02f6be13218771b6bd18830b32172dd44dadc4d25f0",
+      "source_DCD_provenance_200ns_v01.tsv": "9f4e5352932f6516060f2814b45537616b08a9afbdb7bc1d0c948500acb476b6",
+      "trajectory_summary_200ns_v01.json": "3293427b7571d11bccd1d27287148555610b6c3f85ec295d273b13577d0eabf1"
+    }
+  },
+  "production_source_DCD_hash_verification_pass": true,
+  "protocol": "${MBMCR_PROJECT_ROOT}/06_MD_refinement/REP04_table11_correction_v01/postprocessing_bundle_v01/protocols/formal_DCD_whole_unwrapped_aligned_analysis_protocol_v01.tsv",
+  "protocol_sha256": "0432a20e587dd1438fd4db63f4ec5fff28cd6f4cc42c16aa12b8d67c4a9357b2",
+  "registered_trajectories": 36,
+  "release_status": "FINAL_36_OF_36",
+  "schema_version": "formal-MD-200ns-analysis-audit-v01",
+  "timestamp_utc": "2026-08-20T15:08:36.090590+00:00",
+  "transformations_verified_for_every_completed_trajectory": true,
+  "verified_completed_trajectories": 36,
+  "verified_frame_count": 144000,
+  "verified_source_DCD_chunks": 7200
+}

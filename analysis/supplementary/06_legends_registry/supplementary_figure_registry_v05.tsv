@@ -6,6 +6,6 @@ S4	Corrected six-state static channel and homologous gate architecture	Figure 6	
 S5	F430-explicit local refinement and dual-score retention	Figure 7	READY_CORRECTION_AWARE	SupplementaryFigureS5_F430_local_refinement_v05	Imposed local poses; not global docking, affinity or free energy
 S6	Matched F430/3-NOP pocket atlas	Figure 7	READY_CORRECTION_AWARE	SupplementaryFigureS6_corrected_F430_3NOP_pocket_atlas_v05	Representative static local geometries; REP01 is diagnostic only
 S7	Residue-level shifts and state-sensitive gating	Figure 7	READY_CORRECTION_AWARE	SupplementaryFigureS7_residue_level_gating_v05	Static side-chain geometry; REP01 selected pose is diagnostic only
-S8	REP04 translation-table correction and release audit	Figures 3, 6-8	READY_WITH_DYNAMIC_RELEASE_WITHHELD	SupplementaryFigureS8_REP04_correction_release_audit_v05	Legacy REP04 MD excluded pending corrected local release audit
+S8	REP04 translation-table correction and release audit	Figures 3, 6-8	READY_CORRECTED_200NS_RELEASE	SupplementaryFigureS8_REP04_correction_release_audit_v05	Legacy REP04 MD excluded; corrected 200-ns Figure 8 and ED8 are active
 S9	Pitta marker recruitment, estimability and sensitivity diagnostics	Figure 9	READY	SupplementaryFigureS9_Pitta_recruitment_estimability_diagnostics_v05	Strict endpoint non-estimable; all-sample models are sensitivity analyses
 S10	Pitta fine MCR-state identifiability	Figure 9	READY_NEGATIVE_RESOLUTION_RESULT	SupplementaryFigureS10_Pitta_fine_state_identifiability_v05	No six-state treatment model fitted because fine-state gates failed

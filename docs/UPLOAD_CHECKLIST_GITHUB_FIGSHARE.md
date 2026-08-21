@@ -3,7 +3,7 @@
 ## Scientific freeze
 
 - [ ] Confirm Figures 1-7 and 9 against the manuscript legends.
-- [ ] Complete corrected 200-ns MD analysis and replace the Figure 8 placeholder.
+- [x] Complete corrected 200-ns MD analysis and replace the Figure 8 placeholder.
 - [ ] Confirm REP04 is labelled HAP0127 dual-background MCRII everywhere active.
 - [ ] Run `python scripts/reproduce_figures.py --figures all` in a clean environment.
 - [ ] Run `python scripts/audit_release.py`; require overall `PASS`.

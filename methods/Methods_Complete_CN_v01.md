@@ -98,19 +98,19 @@ strict consensus 要求两种 score 均 <=0、无 ligand-F430 non-Ni <1.8 A、in
 
 设计为 6 receptors x 2 registered starting orientations x 3 independent seed sets = 36 trajectories。两枚 F430 均保留，site 1 放一分子 3-NOP，site 2 作为空置 F430 integrity control。体系 pH 7.4 加氢，矩形周期盒每侧至少 1.0 nm padding，0.15 M ions 并中和；PME cutoff 1.0 nm，Ewald tolerance 5e-4，bonds-to-H constrained，water rigid。
 
-OpenMM v8.4.0.dev-4768436 使用 Langevin-middle integrator，310 K、collision rate 1 ps^-1；Monte Carlo barostat 为 1 atm、每 25 steps 尝试一次。minimization 最多 5,000 iterations，tolerance 50 kJ/mol/nm。初始 backbone/F430 core/ligand restraints 为 1,000 kJ/mol/nm2；在 1 fs 下依次 50、100、150、200、250、310 K，每段 10 ps NVT。随后 4 x 25 ps NPT，把 restraints 依次降到 250、100、25、0。production 使用 2 fs、CUDA mixed precision、1 ns restartable chunks 到 100 ns；10 ps metrics、50 ps solute DCD、1 ns full-system coordinates、100 ps checkpoint。总采样 3.60 microseconds。
+OpenMM v8.4.0.dev-4768436 使用 Langevin-middle integrator，310 K、collision rate 1 ps^-1；Monte Carlo barostat 为 1 atm、每 25 steps 尝试一次。minimization 最多 5,000 iterations，tolerance 50 kJ/mol/nm。初始 backbone/F430 core/ligand restraints 为 1,000 kJ/mol/nm2；在 1 fs 下依次 50、100、150、200、250、310 K，每段 10 ps NVT。随后 4 x 25 ps NPT，把 restraints 依次降到 250、100、25、0。production 使用 2 fs、CUDA mixed precision 和 1 ns restartable chunks，先运行至登记的 100-ns decision point；因任一单元未通过完整收敛门控，按预注册规则将全部 36 条轨迹统一延长至 200 ns。10 ps metrics、50 ps solute DCD、1 ns full-system coordinates、100 ps checkpoint。最终总采样为 7.20 microseconds。
 
 `REP02_NITRATE_PROD_R1` 的 CUDA minimization NaN 经实现审计发现与 addHydrogens 前未登记 Python random seed 有关。修复在 addHydrogens 前设置登记 seed、addSolvent 前重设同一 seed，并在 single-thread CPU 完成确定性严格 minimization，再回到原 CUDA equilibration/production；velocity 和 barostat seeds 不变，其他 35 条不修改。
 
 ## 15. whole/unwrapped/aligned 轨迹处理与收敛门控
 
-每条轨迹 100 个 solute DCD chunks 逐个核验 run ID、序号、累计时间、byte size 和 SHA-256。按 topology bond graph make whole，再相对相邻帧用 nearest lattice translation 连续 unwrap；按 protein backbone N/CA/C/O 全局 Kabsch 对齐到 equilibrated time-zero structure。ligand RMSD 另在 site-1 F430 heavy atoms 上局部对齐。全部 3,600 个 chunks 和 72,000 frames 独立重哈希或回读，首末帧指标在 0.01 A 内复现。
+每条轨迹 200 个 solute DCD chunks 逐个核验 run ID、序号、累计时间、byte size 和 SHA-256。按 topology bond graph make whole，再相对相邻帧用 nearest lattice translation 连续 unwrap；按 protein backbone N/CA/C/O 全局 Kabsch 对齐到 equilibrated time-zero structure。ligand RMSD 另在 site-1 F430 heavy atoms 上局部对齐。全部 7,200 个 chunks 和 144,000 frames 独立重哈希或回读，首末帧指标在 0.01 A 内复现。
 
-主窗口为 20-100 ns，10-100 和 30-100 ns 为敏感性窗口。hydroxyl start 的 target 为 O3，nitrate start 为 O7/O8 中较近者。主 pose retained 定义为 ligand RMSD<=4 A 且 target O-Ni<=5 A；3/5、4/6、5/8 A 为敏感性。O-Ni<=4 A 只标记 classical pre-reactive geometry。连续至少 1 ns 不满足主状态定义为 initialized-pose loss，不等同真实解离。residue contact cutoff 为 4 A，5 A 为敏感性；同源位点使用校正后 48-row map，REP04 McrG wall/gate 为 F120/F123。
+最终主窗口为 20-200 ns；100-200 ns 用作 extension-validation window，20-100 ns 保留为原始 decision-point 比较窗口。hydroxyl start 的 target 为 O3，nitrate start 为 O7/O8 中较近者。主 pose retained 定义为 ligand RMSD<=4 A 且 target O-Ni<=5 A；3/5、4/6、5/8 A 为阈值敏感性。O-Ni<=4 A 只标记 classical pre-reactive geometry。连续至少 1 ns 不满足主状态定义为 initialized-pose loss，不等同真实解离。residue contact cutoff 为 4 A，5 A 为敏感性；同源位点使用校正后 48-row map，REP04 McrG wall/gate 为 F120/F123。
 
-每帧检查两枚 F430 的 Ni-N1/N2/N3/N6，共 8 条距离；joint 1.75-2.35 A occupancy>=0.99 才通过。within-trajectory convergence 比较 60-80 和 80-100 ns：RMSD 与 O-Ni median difference<=0.75 A，pose occupancy difference<=0.20。between-replicate gate 使用 final-half summaries：三个重复 RMSD/O-Ni range<=2 A，occupancy range<=0.35。任何 receptor-pose cell 未通过完整非完整性门控，就必须统一延长全部 36 条到 200 ns，禁止选择性延长。冻结的 100-ns 检查点中 F430 QA 全通过，但 0/12 cells 通过全部收敛门控，因此 100-ns 只能报告 provisional initialized-pose accommodation，不能给最终受体排序。
+每帧检查两枚 F430 的 Ni-N1/N2/N3/N6，共 8 条距离；joint 1.75-2.35 A occupancy>=0.99 才通过。100-ns decision point 的 within-trajectory convergence 比较 60-80 和 80-100 ns；最终 200-ns release 比较 160-180 和 180-200 ns，均要求 RMSD 与 O-Ni median difference<=0.75 A、pose occupancy difference<=0.20。between-replicate gate 使用最终 100-200 ns summaries：三个重复 RMSD/O-Ni range<=2 A，occupancy range<=0.35。任何 receptor-pose cell 未通过完整非完整性门控，就必须统一延长全部 36 条到 200 ns，禁止选择性延长。最终 release 中 36/36 通过 F430 QA，26/36 通过轨迹内门控；只有 REP05 hydroxyl 单元通过重复间门控，但该单元并非三条轨迹均通过轨迹内门控，因此仍为 0/12 cells 通过全部收敛标准。冻结判定为 `200NS_CONVERGENCE_NOT_ESTABLISHED`。
 
-统计以 trajectory-level 20-100 ns summary 为单位。`endpoint ~ receptor * pose` 的 receptor effect 使用 Freedman-Lane residual permutation 控制 pose，pose effect 控制 receptor，interaction 从 additive model 残差置换。每个正式检验 99,999 次 deterministic permutations，并在预定义 endpoint family 内 BH。代表结构不凭视觉挑选：先按 4 项 cell endpoint 的 range-scaled distance 选 central trajectory，再选最接近该 trajectory RMSD/O-Ni median 且与多数 pose state 一致的 20-100 ns frame。
+统计以 trajectory-level 20-200 ns summary 为单位，并将每种受体状态的一件代表结构作为条件限定。`endpoint ~ receptor * pose` 的 receptor effect 使用 Freedman-Lane residual permutation 控制 pose，pose effect 控制 receptor，interaction 从 additive model 残差置换。每个正式检验 99,999 次 deterministic permutations，并在预定义 endpoint family 内 BH。20-100 与 100-200 ns cell means 的 Spearman 系数和描述性 rank shift 用于窗口稳定性审计，不定义亲和力排序。代表结构不凭视觉挑选：先按 4 项 cell endpoint 的 range-scaled distance 选 central trajectory，再选最接近该 trajectory RMSD/O-Ni median 且与多数 pose state 一致的 20-200 ns frame。
 
 ## 16. Pitta PRJNA666417 体内验证
 
@@ -128,4 +128,4 @@ fine genomic context、representative haplotype、六 receptor-linked states 和
 
 Figure 7 冻结环境包括 NumPy 1.26.4、pandas 2.3.3、SciPy 1.17.1、RDKit 2025.09.5、Matplotlib 3.10.9、PyMOL 3.1.0。Figure 9 发布包使用 NumPy 1.26.4、pandas 2.3.3、Matplotlib 3.10.9 和 Pillow 12.3.0。每张图均保留 source tables、render scripts、QA 和 checksums。
 
-投稿前仍需补充最终 repository URL/DOI、完整 accession table、个别运行环境的精确 patch version，以及校正 REP04 后重新生成的 MD 主图/ED8-ED10。大体积 MD 轨迹应公开存档；至少要公开 topology、restart、representative coordinates、trajectory-level source data 和可复算全部 endpoint 的脚本。
+投稿前仍需补充最终 repository URL/DOI、完整 accession table 和个别运行环境的精确 patch version。校正 REP04 后的 200-ns MD 主图、Extended Data 8、源数据和复算脚本已经冻结。大体积 MD 轨迹应公开存档；至少要公开 topology、restart、representative coordinates、trajectory-level source data 和可复算全部 endpoint 的脚本。

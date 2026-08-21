@@ -6,11 +6,9 @@ The analytical logic and thresholds are frozen. The following bibliographic or a
 2. Final accession table and citation for each of the ten source genome resources, including direct ENA/WGS records within the ruminant gut archaeome group.
 3. Final repository URL and archival DOI for scripts, source data, environment files, and figure panels.
 4. Public archive identifier for the 36 MD trajectories or a documented reduced-data deposit if complete DCD files cannot be hosted with the article repository.
-5. Final corrected REP04 MD figure release. Local ED8-ED10 files predate the REP04 table-11 correction and must not be submitted as corrected evidence.
-6. Final decision on the 200-ns extension. At the frozen 100-ns checkpoint, the registered decision was `EXTEND_ALL_36_TRAJECTORIES_TO_200_NS`; final receptor ranking must remain withheld until that rule is satisfied or the article explicitly frames the simulations as a 100-ns checkpoint study.
-7. Ethics wording for secondary use of PRJNA666417 should follow the journal's exact form. The present study generated no new animal samples, but the original Pitta study's ethical approval should be cited from that publication.
-8. Verify the public study metadata wording and units for 3-NOP dose (`60 mg kg-1 dry matter`) against the original sample sheet and paper at final reference insertion.
-9. Insert definitive citations for CheckM2, GTDB-Tk/GTDB R232, skani, Prodigal, KOfam/KofamScan, HMMER, OrthoFinder, MAFFT, ClipKIT, IQ-TREE, ColabFold/AlphaFold2, Shrake-Rupley/Bio.PDB, minimap2, SAMtools, Meeko, AutoDock Vina/Vinardo, CHARMM36m, OpenMM, GAFF/AmberTools, and the F430 parameter source.
+5. Ethics wording for secondary use of PRJNA666417 should follow the journal's exact form. The present study generated no new animal samples, but the original Pitta study's ethical approval should be cited from that publication.
+6. Verify the public study metadata wording and units for 3-NOP dose (`60 mg kg-1 dry matter`) against the original sample sheet and paper at final reference insertion.
+7. Insert definitive citations for CheckM2, GTDB-Tk/GTDB R232, skani, Prodigal, KOfam/KofamScan, HMMER, OrthoFinder, MAFFT, ClipKIT, IQ-TREE, ColabFold/AlphaFold2, Shrake-Rupley/Bio.PDB, minimap2, SAMtools, Meeko, AutoDock Vina/Vinardo, CHARMM36m, OpenMM, GAFF/AmberTools, and the F430 parameter source.
 
 ## Claim checks before submission
 

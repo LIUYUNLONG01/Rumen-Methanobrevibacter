@@ -13,13 +13,19 @@ the selected 3-NOP (41.05 A), and the 5-A F430 protein shell
 Consequently, direct static active-site geometry may prove robust after correction, but the
 old REP04 trajectories cannot support receptor-level inference without a corrected rerun.
 
-## Required publication action
+## Publication-action resolution
 
-1. Retain the five unaffected receptor datasets.
-2. Replace REP04 with `HAP0127 dual-background MCRII` and a corrected McrA2B2G2 receptor.
-3. Recompute REP04 channel/static-refinement metrics and quantify old-versus-corrected changes.
-4. Rerun the six REP04 production trajectories (two poses x three registered seeds x 100 ns).
-5. Refit Figure 7 statistics after substituting corrected REP04 trajectories.
+1. The five unaffected receptor datasets were retained.
+2. REP04 was replaced by `HAP0127 dual-background MCRII` and a corrected McrA2B2G2 receptor.
+3. REP04 channel and static-refinement metrics were recomputed and revalidated.
+4. All 36 production trajectories, including the six corrected REP04 trajectories, were run uniformly to 200 ns using the registered seeds.
+5. Corrected whole/unwrapped/aligned trajectories were reanalysed for the final Figure 8 and Extended Data 8 release.
 
-The PDB files in `corrected_candidates/` are geometry-preserving truncation candidates, not
-final inferential structures; they require relaxation and all original receptor/F430 QA gates.
+The final release contains 36 complete trajectories, 144,000 analysed frames and
+36/36 passing F430 integrity QA. No receptor-pose cell passed every registered
+convergence criterion; therefore the result is interpreted as initialized-pose
+accommodation and survival, not an equilibrium affinity ranking.
+
+The PDB files in `corrected_candidates/` remain historical geometry-preserving
+truncation candidates and are not the final inferential structures. The active
+release uses the corrected, relaxed and revalidated REP04 model.

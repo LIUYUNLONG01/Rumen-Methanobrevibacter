@@ -1,0 +1,28 @@
+{
+  "F430_all_trajectories_pass": true,
+  "F430_global_Ni_N_max_A": 2.2044526040554047,
+  "F430_global_Ni_N_min_A": 1.9460728764533997,
+  "aggregate_hash_failures": [],
+  "aligned_DCD_audit_pass": true,
+  "cells_passing_all_convergence_gates": 0,
+  "cells_passing_between_replicate_gate": 1,
+  "claim_boundary": "Initialized-pose accommodation and survival, not affinity, physical off-rate, redox chemistry, bond cleavage or in-vivo efficacy.",
+  "completion_decision": "PASS_36_OF_36",
+  "convergence_decision": "200NS_CONVERGENCE_NOT_ESTABLISHED",
+  "maximum_recalculated_cell_difference": 1.3322676295501878e-15,
+  "maximum_recalculated_trajectory_difference": 1.1102230246251565e-16,
+  "registered_aggregate_hashes_verified": 12,
+  "release_status": "FINAL_36_OF_36",
+  "schema_version": "figure8-200ns-independent-audit-v01",
+  "source_paths": {
+    "aggregate": "analysis/figures/Figure08/source_data/aggregate_200ns_v01",
+    "aligned_DCD_audit": "analysis/figures/Figure08/provenance/formal_aligned_DCD_output_audit_200ns_v01.json",
+    "completion_audit": "analysis/figures/Figure08/provenance/formal_MD_200ns_completion_audit_v01.json"
+  },
+  "status": "PASS",
+  "trajectories_passing_within_convergence": 26,
+  "verified_aligned_DCDs": 36,
+  "verified_frames": 144000,
+  "verified_source_DCD_chunks": 7200,
+  "verified_trajectories": 36
+}
