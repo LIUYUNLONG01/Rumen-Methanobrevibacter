@@ -65,7 +65,7 @@
           "height_px": 1791,
           "width_px": 1296
         },
-        "text_characters": 2078,
+        "text_characters": 2113,
         "width_points": 518.4
       },
       "png": {
@@ -80,13 +80,13 @@
         "width_px": 4320
       },
       "sha256": {
-        "pdf": "8917f95479b1278f4cac6699e558ba845b9760792c11b9d11ebc05bb83994bbb",
-        "png": "ea15282828c97e19bb669c027b22dc35c130c68445adceb65d7e96c2c4858838",
-        "svg": "b6a7e79b3ec001e36084c7605961760a26e5b232b2f135349efa9196c035cde7",
-        "tiff": "6ea474904304a346c283fc029b0b09fb2b055cbe126fe95c7554ff3447dc3b5b"
+        "pdf": "018375d58922b68945a61f4317a6389632a474625355bb356a4b586f39d2d100",
+        "png": "9ca030f248d5bd2ce8a57c4727dbeeb4f12250e3e8ef32be4ebc4864255c47fc",
+        "svg": "154bb42fe7fb17dbe71ca46b1e863f3b65eeb45eef46b76fa0c899ab3e4f076c",
+        "tiff": "e4c758a360a888c39a10cf480e0946057af811c8bb3aa145913ca4538491b229"
       },
       "svg": {
-        "characters": 508484
+        "characters": 517304
       },
       "tiff": {
         "dpi_x": 600.0,

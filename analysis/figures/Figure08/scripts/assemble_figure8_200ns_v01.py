@@ -71,6 +71,19 @@ RED = "#B63845"
 AMBER = "#D99A17"
 PURPLE = "#7055A5"
 
+OCCUPANCY_CMAP = LinearSegmentedColormap.from_list(
+    "occupancy_high_contrast",
+    [
+        (0.00, "#F3F6F5"),
+        (0.10, "#DCECE8"),
+        (0.25, "#A8D7CE"),
+        (0.50, "#4FAE9D"),
+        (0.75, "#117C6F"),
+        (1.00, "#00483F"),
+    ],
+    N=256,
+)
+
 METRICS = {
     "ligand_RMSD": {
         "column": "primary_20_200ns_ligand_RMSD_median_A",
@@ -400,8 +413,14 @@ def draw_occupancy(
     show_ylabels: bool,
 ) -> mpl.image.AxesImage:
     matrix = occupancy_matrix(effects, metric)
-    cmap = LinearSegmentedColormap.from_list("occupancy", ["#F5F6F6", "#B0D2D6", "#087A78"])
-    image = ax.imshow(matrix, vmin=0, vmax=1, cmap=cmap, aspect="auto", interpolation="nearest")
+    image = ax.imshow(
+        matrix,
+        vmin=0,
+        vmax=1,
+        cmap=OCCUPANCY_CMAP,
+        aspect="auto",
+        interpolation="nearest",
+    )
     for row in range(6):
         for column in range(2):
             value = float(matrix[row, column])
@@ -413,11 +432,14 @@ def draw_occupancy(
                 va="center",
                 fontsize=6.2,
                 fontweight="bold",
-                color="white" if value >= 0.58 else INK,
+                color="white" if value >= 0.52 else INK,
             )
     ax.set_xticks([0, 1], ["Hydroxyl\ntoward Ni", "Nitrate\ntoward Ni"])
     ax.set_yticks(range(6), RECEPTORS if show_ylabels else [""] * 6)
-    ax.tick_params(length=0)
+    ax.set_xticks(np.arange(-0.5, 2, 1), minor=True)
+    ax.set_yticks(np.arange(-0.5, 6, 1), minor=True)
+    ax.grid(which="minor", color="white", linewidth=0.9)
+    ax.tick_params(which="both", length=0)
     ax.set_title(title, loc="left", fontweight="bold", color=INK, pad=6)
     ax.text(
         0.99,
@@ -582,6 +604,27 @@ def draw_main_figure(tables: dict[str, pd.DataFrame]) -> list[Path]:
     h = fig.add_subplot(grid[3, 1])
     heat = draw_occupancy(g, effects, tests, "pose_retained", "Initialized-pose occupancy", "g", True)
     draw_occupancy(h, effects, tests, "pre_reactive", "Pre-reactive O-Ni geometry", "h", False)
+    g_position = g.get_position()
+    h_position = h.get_position()
+    colorbar_width = 0.008
+    colorbar_x = (g_position.x1 + h_position.x0 - colorbar_width) / 2
+    colorbar_ax = fig.add_axes(
+        [
+            colorbar_x,
+            g_position.y0 + 0.05 * g_position.height,
+            colorbar_width,
+            0.90 * g_position.height,
+        ]
+    )
+    colorbar = fig.colorbar(
+        heat,
+        cax=colorbar_ax,
+        orientation="vertical",
+        ticks=[0, 0.25, 0.50, 0.75, 1.00],
+    )
+    colorbar.set_label("Occupancy", fontsize=4.9, labelpad=2.0)
+    colorbar.ax.tick_params(labelsize=4.6, length=2.0, width=0.5, pad=1.5)
+    colorbar.outline.set_linewidth(0.5)
     axes.update({"g": [g], "h": [h]})
 
     survival_grid = grid[4, :].subgridspec(1, 2, wspace=0.30)
@@ -623,7 +666,15 @@ def draw_main_figure(tables: dict[str, pd.DataFrame]) -> list[Path]:
     paths = save_figure(fig, MAIN_BASE)
     MAIN_PANELS.mkdir(parents=True, exist_ok=True)
     for letter, panel_axes in axes.items():
+        colorbar_visible = colorbar_ax.get_visible()
+        if letter in {"g", "h"}:
+            colorbar_ax.set_visible(False)
+        if letter == "h":
+            h.set_yticks(range(6), RECEPTORS)
         paths.extend(export_panel(fig, panel_axes, MAIN_PANELS / f"Figure8{letter}_200ns_v01"))
+        if letter == "h":
+            h.set_yticks(range(6), [""] * 6)
+        colorbar_ax.set_visible(colorbar_visible)
     plt.close(fig)
     return paths
 
